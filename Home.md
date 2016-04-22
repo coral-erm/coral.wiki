@@ -2,7 +2,7 @@ Welcome to the CORAL-Main wiki!
 
 # The team
 * The Steering Committee: https://github.com/Coral-erm/Coral/wiki/Steering-Committee
-* The web committee: https://github.com/Coral-erm/Coral/wiki/Web-Committee
+* The Web Committee: https://github.com/Coral-erm/Coral/wiki/Web-Committee
 
 # Technical documentation
 * https://github.com/Coral-erm/Coral/wiki/Authentication-Module-Technical-Documentation
