@@ -4,18 +4,16 @@ The web committee consists of the individuals and libraries that have decided to
 
 ### Who is on the committee?
 
-Current members are as follows. [as of 2/22/2016]
+Current members are as follows. [as of 6/29/2016]
 
 * Nathan Ahlstrom, Medtronic
 * Tuya Dutton, VCSU
-* Annie Erdmann, Simmons College
 * Ben Heet, TRLN
 * Katherine Landry, SHSU
-* David Malone, Wheaton College
 * Lauren Mueller, Rice
+* Louisa Choy, Wheelock College
 * Paul Poulain, BibLibre
 * Yan Song, NCSU
-* Pierre Vandekerckhove, BibLibre
 * Scott Vieira (Chair), Rice
 
 Anyone with a desire to contribute, and the time to do so, is welcome to join. Just email the [CORAL Web Committee](mailto:coral-web@listserv.nd.edu) or the [CORAL Admin List](mailto:coral-admin@listserv.nd.edu) and express your interest!
