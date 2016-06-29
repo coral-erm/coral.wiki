@@ -4,7 +4,7 @@ The steering committee consists of the individuals and libraries that have decid
 
 ### Who is on the committee?
 
-Current members: [as of 11/9/2015]
+Current members: [as of 6/29/2016]
 
 * Eric Hartnett, Texas A&M (Electronic Resources Librarian)
 * Doug Hahn, Texas A&M (Developer)
@@ -12,9 +12,10 @@ Current members: [as of 11/9/2015]
 * Katherine Swart, Calvin College (Collection Development Librarian)
 * Emma Cryer, Duke Medical Center Library (Associate Director)
 * Benjamin Heet, TRLN (Technology Program Officer)
-* Steve Oberg, Wheaton College (Assistant Professor of Library Science)
+* Steve Oberg, Wheaton College (Chair of Steering Committee, Assistant Professor of Library Science)
 * Jeffrey Mudge, Wheaton College (Developer)
-* Scott Vieira, Rice University (Chair of Web Committee)
+* Scott Vieira, Rice University (Chair of Web Committee, Electronic Resources Librarian)
+* Mang Sun, Rice University (Systems Librarian)
 
 Affiliate Members:
 
