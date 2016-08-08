@@ -264,9 +264,9 @@ side until both modules are installed.
 
 ## Resources Alerts Scheduling 
 The Resources module includes a script called `sendAlerts.php` that can be run nightly to send out 
-subscription alerts. To set it up via cron job, you will need to invoke php: 
+subscription alerts. To set it up via cron job, you will need to invoke php. You need to access the alerts page via curl or wget in order to generate emails with functional links:
 
-`0 0 * * * /usr/bin/php /YOUR_PATH…/coral/resources/sendAlerts.php`
+`0 0 * * * /usr/bin/wget http://YOUR_PATH…/coral/resources/sendAlerts.php`
 
 You will also need to verify that enableAlerts is set to Y in `/resources/admin/configuration.ini`
 
