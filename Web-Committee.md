@@ -7,7 +7,6 @@ The web committee consists of the individuals and libraries that have decided to
 Current members are as follows. [as of 6/29/2016]
 
 * Nathan Ahlstrom, Medtronic
-* Tuya Dutton, VCSU
 * Ben Heet, TRLN
 * Katherine Landry, SHSU
 * Lauren Mueller, Rice
