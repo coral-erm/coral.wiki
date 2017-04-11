@@ -4,7 +4,7 @@ The steering committee consists of the individuals and libraries that have decid
 
 ### Who is on the committee?
 
-Current members: [as of 1/6/2017]
+Current members: [as of 4/11/2017]
 
 * **Steve Oberg**, Wheaton College (Chair of Steering Committee, Assistant Professor of Library Science)
 * Tommy Keswick, CalTech (Digital Technologies Development Librarian)
@@ -16,7 +16,6 @@ Current members: [as of 1/6/2017]
 * Mang Sun, Rice University (Systems Librarian)
 * Eric Hartnett, Texas A&M (Electronic Resources Librarian)
 * Doug Hahn, Texas A&M (Developer)
-* Benjamin Heet, TRLN (Technology Program Officer)
 * Jeffrey Mudge, Wheaton College (Developer)
 
 Affiliate Members:
