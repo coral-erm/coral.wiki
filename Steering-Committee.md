@@ -63,6 +63,6 @@ Affiliates may volunteer or be invited by the Steering Committee. New affiliates
 
 The Steering Committee is the final authority for the CORAL project but will make every effort to encourage and include contributions from any party invested in CORAL as trusted partners.
 
-The following Steering Committee members joined the Committee prior to these rules and are granted ex officio status. Emma Cryer, Doug Hahn, Eric Hartnett, Ben Heet, Jeffrey Mudge, Steve Oberg, Remington Steed, Katherine Swart, Scott Vieira.
+The following Steering Committee members joined the Committee prior to these rules and are granted ex officio status. Emma Cryer, Doug Hahn, Eric Hartnett, Ben Heet (resigned from Committee as of February 2017), Jeffrey Mudge, Steve Oberg, Remington Steed, Katherine Swart, Scott Vieira.
 
 Each SC member will be granted admin and ownership rights to the GitHub repositories. Each Affiliate will be granted two accounts with admin rights to the GitHub repositories that will supply merge rights for code contributions (if they want them). Steering Committee members are responsible for policing GitHub and making sure that all members follow agreed upon procedures (which we still need to hammer out and make clear first, this will be extremely important). IT reps on the Steering Committee have primary responsibility for policing GitHub activity and may remove admin rights from accounts as necessary.
