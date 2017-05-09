@@ -29,13 +29,13 @@ Anyone with a desire to contribute, and the time to do so, is welcome to join. J
 ### What does the committee do?
 
 1. CORAL development
-  * submit any planned development to the email lists
-  * share finished development publicly for comment
-  * commit accepted features to CORAL module repositories on GitHub
+    * submit any planned development to the email lists
+    * share finished development publicly for comment
+    * commit accepted features to CORAL module repositories on GitHub
 1. Community Tech Support
-  * respond to technical emails so asker knows they are heard
-  * answer the question, or begin discussion on Admin list
-  * help answer questions posted on the forums
+    * respond to technical emails so asker knows they are heard
+    * answer the question, or begin discussion on Admin list
+    * help answer questions posted on the forums
 
 ### Project Governance
 
