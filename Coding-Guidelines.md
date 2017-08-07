@@ -1,10 +1,8 @@
-# Coding Guidelines
-
-This page lists the CORAL coding guidelines. It's shared between all modules, so these rules apply for all of them.
+This page lists the CORAL coding guidelines. It’s shared between all modules, so these rules apply for all of them.
 
 ## issue # & pull request
-Any pull request must be related to an issue. In the 1st line of the commit message, please add "(issue #nnn)" at the beginning of the message.
-For example : "(issue #23) Fixes this and that".
+Any pull request must be related to an issue. In the 1st line of the commit message, please add “(issue #nnn)” at the beginning of the message.
+For example : “(issue #23) Fixes this and that”.
 Ideally, the message is the same as the title of the issue.
 
 ## Database update
@@ -20,7 +18,7 @@ file by the merger.
   * For the code PHP:
     `_("string PHP to traslate")`
     
-    If you want translate the string "Hello", you can do this:
+    If you want translate the string “Hello”, you can do this:
     `<?php echo _("Hello"); ?>`
   
   * For the code JavaScript:
