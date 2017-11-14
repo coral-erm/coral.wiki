@@ -8,6 +8,7 @@ Agenda for the November 14, 2017 meeting of the CORAL Steering Committee.
 
 ## New Business
 1. Steering Committee Chair
+1. Technical FAQs
 
 ## Committee Reports
 1. Web Committee
