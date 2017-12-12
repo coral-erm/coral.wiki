@@ -10,5 +10,7 @@ Agenda for the December 12, 2017 meeting of the CORAL Steering Committee.
 1. Publicist(?) Role (Heather)
 1. Other Roles Needing Definition? (All)
 1. Survey (Steve)
+1. Presentation of Coral <> EDS integration plan (Carla ?)
+1. Merge process to avoid long term pending PRs
 
 ## Committee Reports/Other Updates
