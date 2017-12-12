@@ -30,6 +30,8 @@ NOTE: Up until now the SC used Google Hangouts to facilitate these meetings but 
 
      Steve asked for input on other roles that might need to be defined. One such role is Release Coordinator, which Tommy volunteered to do for the 2.1 release. Tommy will also write up a short description of this new role to be posted online. SC members agreed that this role should rotate so that a different person will be responsible for gathering together and coordinating each future release.
 
+     Another role, suggested by Matthias, is Translation Manager. This role will ensure that CORAL's language localization feature, an important but sometimes overlooked piece of functionality, is maintained over time. Paul/BibLibre volunteered to take on this role.
+
 1. Survey (Steve)
 
      The survey has already been reviewed and there was no further discussion. Heather will distribute the survey shortly.
