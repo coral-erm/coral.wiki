@@ -1,6 +1,6 @@
 Welcome to the CORAL-Main wiki!
 
-You can find additional information on the project website (http://coral-erm.org/). Members of the Steering Committee can request access to our Trello page (https://trello.com/coral_steering_committee).
+You can find additional information on the project website (http://coral-erm.org/).
 
 ## The team
 * The Steering Committee: https://github.com/Coral-erm/Coral/wiki/Steering-Committee
