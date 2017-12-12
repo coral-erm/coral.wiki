@@ -42,6 +42,4 @@ NOTE: Up until now the SC used Google Hangouts to facilitate these meetings but 
 
      This was already discussed as part of the agenda on testing PRs.
 
-## Committee Reports/Other Updates
-
-     None.
+After the meeting, Steve asked for a volunteer to take minutes in future.
