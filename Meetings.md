@@ -2,7 +2,7 @@ Agendas and Minutes for meetings of the CORAL Steering Committee.
 
 ## Meetings
 
-* 2017-12-12: [[Agenda|Steering Committee 201712 Agenda]]
+* 2017-12-12: [[Agenda|Steering Committee 201712 Agenda]] [[Minutes|Steering Committee 201712 Minutes]]
 * 2017-11-14: [[Agenda|Steering Committee 201711 Agenda]] [[Minutes|Steering Committee 201711 Minutes]]
 * 2017-10-10: [Agenda](https://github.com/Coral-erm/Coral/wiki/SC-2017-10-10-Agenda) [Minutes](https://docs.google.com/document/d/1qyHXblynY4Oka8MaLTgPl8qETiw3swr21veQe0zQrGI)
 * 2017-09-12: [Agenda](https://github.com/Coral-erm/Coral/wiki/SC-2017-09-12-Agenda)
