@@ -22,7 +22,7 @@ NOTE: Up until now the SC used Google Hangouts to facilitate these meetings but 
 
      Matthias provided a live demo of a cool sandbox solution for taking a PR and testing it. BibLibre uses a similar approach with work they do for Koha. This approach was enthusiastically welcomed and BibLibre will work on providing multiple sandboxes, perhaps then designating individual SC members for a particular sandbox to use for testing purposes in future.
 
-1. CORAL Communication Manager Role (Heather)
+1. CORAL Community Outreach Coordinator Role (Heather)
 
      Heather volunteered for this new role and will write up a short description to be posted online. The idea will be to provide more consistent and more transparent information to the CORAL community and beyond. She'd like to start in January with a regular (perhaps monthly?) newsletter that might feature different libraries' implementations of CORAL over time, among other things. She will also be sure that requests for help from CORAL users are tracked and responses coordinated, and she will take care of sending out a CORAL survey developed by Scott Vieira to various discussion lists.
 
