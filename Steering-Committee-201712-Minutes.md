@@ -1,4 +1,3 @@
-# **DRAFT**
 
 Present: Steve Oberg (Wheaton College), Jeff Mudge (Wheaton College), Heather Wilson (CalTech), Tommy Keswick (CalTech), Paul Poulain (BibLibre), Matthias Meusberger (BibLibre), Carla Clark (SirsiDynix), Luke Aeschleman (SirsiDynix), Eric Hartnett (Texas A&M), Doug Hahn (Texas A&M), Mang Sun (Rice University), Yan Song (NCSU)
 
