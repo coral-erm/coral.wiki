@@ -1,0 +1,10 @@
+Agenda for the January 9, 2018 meeting of the CORAL Steering Committee.
+
+## Old Business
+1. Survey Results (Scott - the plan is to delay this until March's meeting due to other new business)
+
+## New Business
+1. New Website (Scott)
+2. ER & L CORAL Users Group (Scott)
+
+## Committee Reports/Other Updates
