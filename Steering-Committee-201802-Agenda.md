@@ -5,6 +5,7 @@ Agenda for the January 9, 2018 meeting of the CORAL Steering Committee.
 
 ## New Business
 1. New Website (Scott)
+   -- CORAL Support page
 2. ER & L CORAL Users Group (Scott)
 
 ## Committee Reports/Other Updates
