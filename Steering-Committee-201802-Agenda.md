@@ -1,4 +1,4 @@
-Agenda for the January 9, 2018 meeting of the CORAL Steering Committee.
+Agenda for the February 13, 2018 meeting of the CORAL Steering Committee.
 
 ## Old Business
 1. Survey Results (Scott - the plan is to delay this until March's meeting due to other new business)
