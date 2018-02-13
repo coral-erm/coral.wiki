@@ -13,4 +13,6 @@ Agenda for the February 13, 2018 meeting of the CORAL Steering Committee.
 
 1. Handling New Releases
 
+1. Newsletter
+
 ## Committee Reports/Other Updates
