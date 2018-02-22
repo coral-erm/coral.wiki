@@ -4,5 +4,6 @@
 * [Web Committee](https://github.com/coral-erm/coral/wiki/Web-Committee)
   * [Meetings and Minutes](https://github.com/coral-erm/coral/wiki/WC-Meetings-and-Minutes)
 * [Development Team](https://github.com/coral-erm/coral/wiki/Development-Team)
-  * [DT Meetings](https://github.com/coral-erm/coral/wiki/DT-Meetings)
+  * [Meetings](https://github.com/coral-erm/coral/wiki/DT-Meetings)
 * [Translation Team](https://github.com/coral-erm/coral/wiki/Translation-Team)
+* [Creating Releases](https://github.com/coral-erm/coral/wiki/Creating-Releases)
