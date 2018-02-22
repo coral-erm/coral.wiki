@@ -1,0 +1,1 @@
+Steps for creating new versioned releases of CORAL.
