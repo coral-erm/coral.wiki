@@ -9,5 +9,6 @@
 5. CORAL Funding (Louisa, Heather)?
 
 6. Anything else?
+* Comments on blog posts? -Hw
 
 7. Next meeting Thursday, April 5, 2018
