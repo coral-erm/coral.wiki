@@ -7,7 +7,8 @@ Agenda for the April 10, 2018 meeting of the CORAL Steering Committee.
 
 ## New Business
 
-1. "SC Review Needed" label on GitHub
-1. UCLA UX class project pitch for CORAL (Tommy)
+1. "SC Review Needed" label on GitHub (Jeff)
+2. UCLA UX class project pitch for CORAL (Tommy)
+3. Biblibre database merge project ???
 
 ## Committee Reports/Other Updates
