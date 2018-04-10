@@ -4,15 +4,15 @@ Minutes
 
 April 10, 2018
 
-In attendance:
+## In attendance:
 
 Xiaoyan Song, Heather Wilson,  Jeffrey Mudge, Scott Viera, Remington Steed, Tommy Keswick; Eric Hartnett; Carla Clark
 
-Old Business
+## Old Business
 
-Survey Results was tabled until the next call
+### Survey Results was tabled until the next call
 
-Progress on CORAL 3.0 release
+### Progress on CORAL 3.0 release
 
 There are three remaining pull requests, that need to be merged.  Committee members were unsure how they might test the Oauth story.  Agreement was that Jeff would read through the code, and the main concern is that this does not break anything.
 
@@ -34,9 +34,9 @@ The committee agreed to have a review call two weeks after beta is released.  As
 
 Carla asked if Texas A&M would update the demo instance on the web site and point people to that one for testing.  Matthias observed that without an API key, it will be difficult to test the EBSCO integration.  Carla will ask EBSCO for a temp key.
 
-New Business
+## New Business
 
-“SC Review Needed” label on GitHub
+### “SC Review Needed” label on GitHub
 
 The committee also discussed the labels on issues.  Are the labels “SC Review” and “SC Approved” still providing value?  The consensus was that if you are a developer/creator, then you should add the tag when the story merits SC review, and you are responsible for alerting the SC.  If an issue was created by a non-developer, then the devs who are active in GitHub may decide to add the “SC Review” label, and once you add the label you are also responsible for alerting the SC.  The committee agreed that the labels are still desirable if a process for reviewing and approving is defined and followed.  
 
@@ -46,15 +46,18 @@ The committee agreed that we should continue to refine the roadmap, and to encou
 
 BibLibre and SD are working on ILS processes to move acquisitions data to and from an ILS.  BibLibre is focused on Koha, SirsiDynix is working on Symphony and Horizon.  SirsiDynix is considering an integration with the ProQuest KB, but Carla will need to get approval from her executives, so no promises yet.
 
-UCLA UX class project pitch for CORAL
+### UCLA UX class project pitch for CORAL
 
 Tommy is going to pitch a project to a UX class at Cal Tech to look at CORAL. If you have any comments or questions that might be useful for Tommy when he visits the class, please contact him.
 
-BibLibre database merge project
+### BibLibre database merge project
 
 ___*My notes are too sketchy to add anything meaningful here___
 
-New SC members
+(From Remington) On April 9, 2018, Paul Poulain emailed the coral-admin list that BibLibre will be hiring an intern to work on CORAL from June to August of this year.  The focus will be merging the separate module databases into a single CORAL database (removing duplicate tables, etc.). (There is a related GitHub issue: https://github.com/coral-erm/coral/issues/65)
+
+
+### New SC members
 
 Yan reported that Eastern Carolina University is interested in joining the Steering Committee.  They have a new e-resources librarian, and they have IT staff, and would like to have the e-resources librarian and one dev on the SC if possible.  They do use CORAL currently.
 
