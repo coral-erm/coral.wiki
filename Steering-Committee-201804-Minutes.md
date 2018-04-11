@@ -6,7 +6,7 @@ April 10, 2018
 
 ## In attendance:
 
-Xiaoyan Song, Heather Wilson,  Jeffrey Mudge, Scott Viera, Remington Steed, Tommy Keswick; Eric Hartnett; Carla Clark
+Xiaoyan Song, Heather Wilson,  Jeffrey Mudge, Scott Viera, Remington Steed, Tommy Keswick; Eric Hartnett; Carla Clark, Matthias Meusburger
 
 ## Old Business
 
