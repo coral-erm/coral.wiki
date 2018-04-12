@@ -6,7 +6,7 @@ April 10, 2018
 
 ## In attendance:
 
-Xiaoyan Song, Heather Wilson,  Jeffrey Mudge, Scott Viera, Remington Steed, Tommy Keswick; Eric Hartnett; Carla Clark, Matthias Meusburger
+Xiaoyan Song, Heather Wilson,  Jeffrey Mudge, Scott Vieira, Remington Steed, Tommy Keswick; Eric Hartnett; Carla Clark, Matthias Meusburger
 
 ## Old Business
 
@@ -14,9 +14,9 @@ Xiaoyan Song, Heather Wilson,  Jeffrey Mudge, Scott Viera, Remington Steed, Tomm
 
 ### Progress on CORAL 3.0 release
 
-There are three remaining pull requests, that need to be merged.  Committee members were unsure how they might test the Oauth story.  Agreement was that Jeff would read through the code, and the main concern is that this does not break anything.
+There are three remaining pull requests, that need to be merged.  Committee members were unsure how they might test the Oauth feature.  An agreement made that Jeff would read through the code, and the main concern is that this does not break anything.
 
-Tommy volunteered to test the story regarding licensing.
+Tommy volunteered to test the feature regarding licensing.
 
 The goal is to announce that the beta release is available after these three requests are merged, on Wednesday, April 11.
 The release notes are still being refined.  The draft release notes will be available on GitHub.  Once beta is released, Heather will create a press release and post on the CORAL site.  We will not post a link to download beta, anyone interested download through GitHub.  The link to download will be posted after GA.
