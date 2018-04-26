@@ -1,5 +1,5 @@
-- Old Business
-- New Business
-* Authentication (Heather/Tommy)
+* - Old Business
+* - New Business
+* * Authentication (Heather/Tommy)
 
--Discuss upcoming EBSCO API Meeting
+* -Discuss upcoming EBSCO API Meeting
