@@ -7,3 +7,4 @@
 1. Discuss upcoming EBSCO API Meeting
 
 ## Announcements / Other
+https://blog.github.com/2018-05-02-issue-template-improvements/
