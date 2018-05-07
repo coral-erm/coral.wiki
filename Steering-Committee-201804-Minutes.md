@@ -63,6 +63,8 @@ Yan reported that Eastern Carolina University is interested in joining the Steer
 
 Yan will send a letter of introduction to Steve for the SC to consider.
 
+### Announcements
+
 Scott added that we should need new members on the Web Committee, so please consider serving.
 
 Yan mentioned the NASIG webinar on April 26th.
