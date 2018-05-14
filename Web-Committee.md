@@ -12,7 +12,7 @@ Current members are as follows. [as of 5/14/2018]
 * Yan Song, North Carolina State University (Electronic Resources Librarian) - Steering Committee Member
 * Rebecca Tatterson, East Carolina University (Electronic Resources Librarian)
 * Scott Vieira, Rice University (Electronic Resources Librarian) - Chair, Steering Committee Member
-* Heather Wilson, Caltech (Acquisitions and Electronic Resources Librarian) - Steering Committee Member
+* Heather Wilson, Caltech (Acquisitions & Electronic Resources Librarian) - Steering Committee Member
 
 Anyone with a desire to contribute, and the time to do so, is welcome to join. Just email the [CORAL Web Committee](mailto:coral-web@listserv.nd.edu) or the [CORAL Admin List](mailto:coral-admin@listserv.nd.edu) and express your interest!
 
