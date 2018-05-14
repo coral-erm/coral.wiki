@@ -4,16 +4,15 @@ The web committee consists of the individuals and libraries that have decided to
 
 ### Who is on the committee?
 
-Current members are as follows. [as of 6/29/2016]
+Current members are as follows. [as of 5/14/2018]
 
-* Nathan Ahlstrom, Medtronic
-* Ben Heet, TRLN
-* Katherine Landry, SHSU
-* Lauren Mueller, Rice
-* Louisa Choy, Wheelock College
-* Paul Poulain, BibLibre
-* Yan Song, NCSU
-* Scott Vieira (Chair), Rice
+Kelsey Brett, Texas A&M University (Electronic Resources Librarian)
+Louisa Choy, Wheelock College (Digital Services Librarian)
+Laurel Narizny, Caltech (Systems Librarian)
+Yan Song, North Carolina State University (Electronic Resources Librarian) - Steering Committee Member
+Rebecca Tatterson, East Carolina University (Electronic Resources Librarian)
+Scott Vieira, Rice University (Electronic Resources Librarian) - Chair, Steering Committee Member
+Heather Wilson, Caltech (Acquisitions and Electronic Resources Librarian) - Steering Committee Member
 
 Anyone with a desire to contribute, and the time to do so, is welcome to join. Just email the [CORAL Web Committee](mailto:coral-web@listserv.nd.edu) or the [CORAL Admin List](mailto:coral-admin@listserv.nd.edu) and express your interest!
 
