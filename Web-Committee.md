@@ -13,7 +13,7 @@ Current members are as follows. [as of 6/13/2018]
 * Scott Vieira, Rice University (Electronic Resources Librarian) - Chair, Steering Committee Member
 * Heather Wilson, Caltech (Acquisitions & Electronic Resources Librarian) - Steering Committee Member
 
-Anyone with a desire to contribute, and the time to do so, is welcome to join. Just email the committee [CORAL Web Committee](mailto:feedback@coral-erm.org) and express your interest!
+Anyone with a desire to contribute, and the time to do so, is welcome to join. Just email the [committee](mailto:feedback@coral-erm.org) and express your interest!
 
 ### What does the committee do?
 
