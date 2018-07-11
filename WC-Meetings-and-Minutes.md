@@ -2,6 +2,8 @@ Agendas and Minutes for meetings of the CORAL Web Committee.
 
 ## Meetings
 
+* 2018-07-13 [[Agenda|Web Committee 201807 Agenda]] [[Minutes|Web Committee 201807 Minutes]]
+
 * 2018-06-07 [[Agenda|Web Committee 201806 Agenda]] [[Minutes|Web Committee 201806 Minutes]]
 
 * 2018-05-10: [[Agenda|Web Committee 201805 Agenda]] [[Minutes|Web Committee 201805 Minutes]]
