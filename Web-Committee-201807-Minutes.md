@@ -5,7 +5,7 @@
 * We should be able to launch the YouTube channel by October with our existing content, and a goal to add one video per month going forward
 * This will overlap with social media initiatives, we can highlight new and existing video content 
 * All Committee members can contribute video content to highlight the various functionalities in CORAL
-* Once we have content, we can link to videos within the documentation `</br>`
+* Once we have content, we can link to videos within the documentation `<br>`
 **Look into funding options**
 * We need funding for website hosting fees and domain registration
 * Scott discovered an organization, the Open Collective, that is specifically for raising money for open source projects, which may be a potential option
