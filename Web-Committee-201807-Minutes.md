@@ -1,5 +1,5 @@
 * CORAL Recording for EIFL/Youtube channel (HW)
--EIFL (Electronic Information for Libraries) a European organization that provides library training resources asked if we had training videos/tutorials or webinars
+-EIFL (Electronic Information for Libraries) a European organization that provides library training resources asked if we had training videos/tutorials or webinar </b>
 -The Web Committee would like to create some content for them and also launch a YouTube channel with existing videos and new content
 -Heather and Rebecca are already working on this; Heather will put together a shared document together to flesh out details
 -We should be able to launch the YouTube channel by October with our existing content, and a goal to add one video per month going forward
