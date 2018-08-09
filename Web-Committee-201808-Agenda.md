@@ -1,4 +1,4 @@
 - Buffer and social media approach ideas from Laurel and Heather
 - Newsletter
-- Video update from Kelsey and Heather
+- Video update from Rebecca and Heather
 - OLF and community engagement
