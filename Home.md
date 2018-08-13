@@ -7,8 +7,9 @@ You can find additional information on the project website (http://coral-erm.org
 * The Web Committee: https://github.com/Coral-erm/Coral/wiki/Web-Committee
 
 ## Technical documentation
-* https://github.com/Coral-erm/Coral/wiki/Authentication-Module-Technical-Documentation
-* https://github.com/Coral-erm/Coral/wiki/CORAL-Technical-Documentation
+* CORAL Release Procedure: https://github.com/coral-erm/coral/wiki/CORAL-Release-Procedure
+* Authentication Module Technical Doc: https://github.com/Coral-erm/Coral/wiki/Authentication-Module-Technical-Documentation
+* CORAL Technical Doc: https://github.com/Coral-erm/Coral/wiki/CORAL-Technical-Documentation
 
 ## Technical documentation for developers
 * Coral coding guidelines: https://github.com/Coral-erm/Coral/wiki/Coding-guidelines
