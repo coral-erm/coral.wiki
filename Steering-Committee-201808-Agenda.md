@@ -3,3 +3,4 @@
 * README file (XS)
 * Pull request #459 (EH)
 * TAMU development work (EH)
+* Move of Terms Tool and PIG to main repository (SO)
