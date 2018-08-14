@@ -5,7 +5,7 @@ Minutes
 April 10, 2018
 ## In attendance:
 
-Xiaoyan Song, Heather Wilson, Scott Vieira, Tommy Keswick; Eric Hartnett; Doug Hahn, James Goodman
+Steve Oberg, Xiaoyan Song, Heather Wilson, Scott Vieira, Tommy Keswick; Eric Hartnett; Doug Hahn, James Goodman
 
 ## New Business
 * **Update on CORAL release procedure document (XS)** - The [release procedure document](https://github.com/coral-erm/coral/wiki/CORAL-Release-Procedure) has been added to github. Yan welcomes edits/comments.
@@ -37,5 +37,5 @@ Heather would like to create an open space for community discussion about this t
 * Clone record - This functionality adds a new icon within a resource record which will allow the user to clone the record.
 Doug will put together technical notes for each of these features and Eric will put together descriptions of the functional side so that the SC can decide whether any of it should be incorporated into the base code.
 
-* **Move of Terms Tool and PIG to main repository (SO) **- there have been some questions about updating the Terms Tool and PIG for 3.0 and moving them to the main repository. The PIG has been updated for 3.0 but there isn't any documentation for it. Doug is going to document it and move it into CORAL proper. After the call James stated that SirsiDynix is hoping to update the Terms Tool.
+* **Move of Terms Tool and PIG to main repository (SO) **- there have been some questions about updating the Terms Tool and PIG for 3.0 and moving them to the main repository. The PIG has been updated for 3.0 but there isn't any documentation for it. Doug is going to document it and move it into the main CORAL repository. After the call James stated that SirsiDynix is hoping to update the Terms Tool.
 
