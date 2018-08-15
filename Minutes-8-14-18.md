@@ -5,7 +5,7 @@ Minutes
 April 10, 2018
 ## In attendance:
 
-Steve Oberg, Xiaoyan Song, Heather Wilson, Scott Vieira, Tommy Keswick; Eric Hartnett; Doug Hahn, James Goodman, Jeffrey Mudge
+Steve Oberg, Xiaoyan Song, Heather Wilson, Scott Vieira, Tommy Keswick; Eric Hartnett; Doug Hahn, James Goodman, Jeffrey Mudge, Rebecca Tatterson
 
 ## New Business
 **Update on CORAL release procedure document (XS)** - The [release procedure document](https://github.com/coral-erm/coral/wiki/CORAL-Release-Procedure) has been added to github. Yan welcomes edits/comments.
