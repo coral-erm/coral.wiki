@@ -24,7 +24,8 @@ Heather is going to follow up with Winkler with a list of questions:
 * What happens to the IP if OLF is dissolved?
 * How would it affect proprietary partners such as Sirsi Dynix?
 * What is the expectation of integration with FOLIO?
-* How might this affect CORAL users outside of the U.S.? The SC thought getting some feedback from BibLibre on this would be helpful.
+
+Another question was how might this affect CORAL users outside of the U.S.? The SC thought getting some feedback from BibLibre on this would be helpful.
  
 Heather would like to create an open space for community discussion about this topic.
 
