@@ -24,6 +24,8 @@ Heather is going to follow up with Winkler with a list of questions:
 * What happens to the IP if OLF is dissolved?
 * How would it affect proprietary partners such as Sirsi Dynix?
 * What is the expectation of integration with FOLIO?
+* How might this affect CORAL users outside of the U.S.? The SC thought getting some feedback from BibLibre on this would be helpful.
+ 
 Heather would like to create an open space for community discussion about this topic.
 
 **README file (XS)** - Does it need to be updated? Yes, as it's not currently helpful. Tommy suggested adding in documentation, or at least a shortened version of the documentation, to the readme. Yan suggested links to the documentation. Tommy will look for some examples of good readme files and Yan will put together a draft.
