@@ -4,6 +4,7 @@ Attendees (please add your own names):
 - Heather Wilson
 - Yan Song
 - Tommy Keswick
+- Mang Sun
 
 Discussion Items:
 
