@@ -14,5 +14,6 @@ Discussion Items:
 - Release Procedure
   - Add step to address different footers on Master and Development branches
   - Adjust or add notes for difference between bugfix/patch releases and major releases
-- Webinar for Lithuania
-  - Heather will be running this
+- EIFL Webinar - Wed 9/19
+ - Rebecca Tatterson and Heather Wilson lead
+ - slides will be turned into a video for the new CORAL Youtube channel 
