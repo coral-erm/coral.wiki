@@ -3,5 +3,5 @@
 * Discussed topics for CORAL videos, CORAL Installation and EBSCO integration
 * It was suggested when available to add link to website for CORAL Youtube Channel
 * Rebecca and Heather will meet to further discuss ideas for videos 
-* Website will be updated with any publications and presentations
+* Website will be updated with publications and presentations
 * Next newsletter will profile Scott Vieira
