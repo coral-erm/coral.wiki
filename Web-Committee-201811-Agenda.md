@@ -1,5 +1,8 @@
 *Announcements
+
 *training videos/channel
-*Webpage additions? 
+
+*Webpage additions?
+ 
 *enhancement testing procedures
 
