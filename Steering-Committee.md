@@ -12,6 +12,8 @@ Current members: [as of 4/11/2017]
 * Remington Steed, Calvin College (Developer)
 * Katherine Swart, Calvin College (Collection Development Librarian)
 * Emma Cryer, Duke Medical Center Library (Associate Director)
+* Michael Reese, East Carolina University (Lead Developer)
+* Rebecca Tatterson, East Carolina University (Electronic Resources Librarian)
 * Xiaoyan Song, North Carolina State University (E-Resource Librarian (Monographs))
 * Scott Vieira, Rice University (Chair of Web Committee, Electronic Resources Librarian)
 * Mang Sun, Rice University (Systems Librarian)
