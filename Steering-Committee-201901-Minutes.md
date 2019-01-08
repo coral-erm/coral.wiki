@@ -7,9 +7,9 @@
 
 **OLF Discussion**
 * Kristin Antelman sent an email to address questions but it really just reiterates what we already knew:
-+ An Apache license is not a dealbreaker
-+ The exit strategy is addressed
-+ The fee/due structure is still unresolved
+    + An Apache license is not a dealbreaker
+    + The exit strategy is addressed
+    + The fee/due structure is still unresolved
 * Paul is going to Miami to meet with EBSCO to discuss Koha integration with FOLIO. He will keep us updated on the discussion.
 * In regards to the exit strategy, we need to work in that we can withdraw if we cannot pay for the fees. We also need to be clear that the IP reverts back to the Steering Committee if we withdraw.
 * **Action Item: Steve will set up a poll so that the Committee can vote on OLF's offer**
