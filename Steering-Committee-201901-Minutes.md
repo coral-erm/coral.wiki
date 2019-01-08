@@ -18,12 +18,11 @@
 **Roadmap**
 * It was suggested that once we set some priorities we let the community know and also gather feedback from the community to help guide development. This will be set up in the github wiki.
 Priorities include:
-* Steve and Heather are interested in updating the usage statistics module.
-+ There are two different but related open usage statistics projects - a FOLIO usage app and CCPlus which may leverage the FOLIO usage app - so we may want to see where those go before reinventing the wheel. An early version of the usage app should be released in the next week or so.
-* **Action Item: Eric will update the Committee when the usage app is available.**
-* Tommy would like to consolidate the seven databases into a single database. In addition to making development work easier it would also help with automated testing, another bit of development he'd like to work on. It was also suggested that we switch the whole system database from ________ to _________.
-* Steve would like to create functionality to support batch updating and deleting. This would be a lot easier if the databases were consolidate.
-* Steve would also like to be able to copy records. TAMU has already developed this functionality and will write up some documentation on it for the next meeting.
-* **Action Item: Eric will share documentation on recent TAMU development work and will share it with the Committee. It will also be presented at the CORAL User Group Meeting at ER&L to try to gauge which parts of the functionality the community would be interested in.**
-* Yan would like to split up the order request form between monographs and serials in order to capture different metadata that they use in their workflow.
-* Steve would like to see more integration with other ILS systems. Matthias is continuing to work on Koha integration - connecting acquisitions with CORAL in order to manage the budget between the two systems. At a minimum, we would like CORAL to be more integratable with other systems. It would also be nice to see integration with other KBs.
+    * Steve and Heather are interested in updating the usage statistics module.There are two different but related open usage statistics projects - a FOLIO usage app and CCPlus which may leverage the FOLIO usage app - so we may want to see where those go before reinventing the wheel. An early version of the usage app should be released in the next week or so.
+    * **Action Item: Eric will update the Committee when the usage app is available.**
+    * Tommy would like to consolidate the seven databases into a single database. In addition to making development work easier it would also help with automated testing, another bit of development he'd like to work on. It was also suggested that we switch the whole system database from ________ to _________.
+    * Steve would like to create functionality to support batch updating and deleting. This would be a lot easier if the databases were consolidate.
+    * Steve would also like to be able to copy records. TAMU has already developed this functionality and will write up some documentation on it for the next meeting.
+    * **Action Item: Eric will share documentation on recent TAMU development work and will share it with the Committee. It will also be presented at the CORAL User Group Meeting at ER&L to try to gauge which parts of the functionality the community would be interested in.**
+    * Yan would like to split up the order request form between monographs and serials in order to capture different metadata that they use in their workflow.
+    * Steve would like to see more integration with other ILS systems. Matthias is continuing to work on Koha integration - connecting acquisitions with CORAL in order to manage the budget between the two systems. At a minimum, we would like CORAL to be more integratable with other systems. It would also be nice to see integration with other KBs.
