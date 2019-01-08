@@ -1,6 +1,6 @@
 **CORAL Steering Committee Meeting Minutes, January 8, 2018**
 
-**Status of 3.1**
+**Status of 3.0.1**
 * there are still a couple things that need testing but the majority of pull requests, especially the critical release are all in
 * upward translations still need to get added in. Matthias will coordinate and will handle the French language translation. Yan has offered to help with Mandarin.
 * there is a security issue - the admin folders have outdated htaccess files that are exposing configuration data -that needs to get in but this requires some coordination because it needs to go in just prior to release so the when the announcement goes out, the fix is in place
