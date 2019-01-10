@@ -7,8 +7,8 @@ Agenda
 Notes
 
 1. Publications page is available at http://coral-erm.org/publications/
-    a. Laurel will work on updating it to make citations machine-readable
-    b. Laurel will move it and Presentations into the About Us menu
+- Laurel will work on updating it to make citations machine-readable
+- Laurel will move it and Presentations into the About Us menu
 2. Discussed Bywater rep joining the team
 3. What docs need updating? 
 4. Discussed Steering Committee's vote regarding OLF
