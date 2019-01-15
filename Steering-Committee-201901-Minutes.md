@@ -20,7 +20,7 @@
 Priorities include:
     * Steve and Heather are interested in updating the usage statistics module.There are two different but related open usage statistics projects - a FOLIO usage app and CCPlus which may leverage the FOLIO usage app - so we may want to see where those go before reinventing the wheel. An early version of the usage app should be released in the next week or so.
     * **Action Item: Eric will update the Committee when the usage app is available.**
-    * Tommy would like to consolidate the seven databases into a single database. In addition to making development work easier it would also help with automated testing, another bit of development he'd like to work on. It was also suggested that we switch the whole system database from ________ to _________.
+    * Tommy would like to consolidate the seven databases into a single database. In addition to making development work easier it would also help with automated testing, another bit of development he'd like to work on. It was also suggested that we switch the whole system database from MyISAM to InnoDB.
     * Steve would like to create functionality to support batch updating and deleting. This would be a lot easier if the databases were consolidate.
     * Steve would also like to be able to copy records. TAMU has already developed this functionality and will write up some documentation on it for the next meeting.
     * **Action Item: Eric will share documentation on recent TAMU development work and will share it with the Committee. It will also be presented at the CORAL User Group Meeting at ER&L to try to gauge which parts of the functionality the community would be interested in.**
