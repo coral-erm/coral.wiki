@@ -15,6 +15,7 @@ Eric and EBSCO
 - No documentation needed - bug fixes updated in the release notes
 - By the end of next week, bug fixes updated, htaccess file updated - should automatic deploy from those changes
 - Matthias will send communication
+
 PHP/MySQL
 - see Tommy’s email from last week
 - Jeff mentioned variations between MySQL and Mariadb - do we understand how to Mariadb alongside? Unsure
@@ -22,6 +23,7 @@ PHP/MySQL
 - daunting developer task
 - Jeff: may need to schedule a regular developer call to attack the problem of database consolidation - Tommy agrees - Task force 
 - Notre Dame gave us a docker that can be included 
+
 ER&L
 - OLF
 - Translations
