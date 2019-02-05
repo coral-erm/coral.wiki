@@ -1,4 +1,4 @@
-* Chinese (Simplified): Xiaoyan Song xsong9@ncsu.edu
+* Chinese (Simplified): Xiaoyan Song (NCSU E-Resources Librarian)
 * Chinese (Traditional):
 * English: United Kingdom
 * French:
