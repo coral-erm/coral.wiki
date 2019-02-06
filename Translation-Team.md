@@ -1,6 +1,6 @@
 * Chinese (Simplified): Xiaoyan Song (NCSU E-Resources Librarian)
 * Chinese (Traditional):
-* English (United Kingdom):
-* French:
+* English (United Kingdom):Jon Mcgowan
+* French: Matthias Meusburger
 * German:
 * Turkish (Turkey):
