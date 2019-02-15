@@ -5,5 +5,7 @@
 3. Laurel shared an update on the ScholarlyArticle (schema.org) functionality added to the articles page on the CORAL website.  She plans to do some testing for this with Zotero.
 4.  Yan discussed the need for updating the CORAL User Map.  Google is planning to drop Google Fusion Tables by the end of the year.  We may see functionality issues earlier than this.  The committee will investigate alternatives.  Yan suggested Google Maps may work.
 5.  Scott is going to review the 3.0.1 release notes for any possible documentation needs.
+
+Attendance: Scott Vieira, Laurel Narizny, Heather Wilson, Rebecca Tatterson, Yan Song, and Kelsey Brett.
   
 
