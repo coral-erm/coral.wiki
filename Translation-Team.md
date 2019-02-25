@@ -2,5 +2,5 @@
 * Chinese (Traditional):
 * English (United Kingdom):Jon Mcgowan
 * French: Matthias Meusburger
-* German:
+* German: Katrin Fischer / Claire Gravely
 * Turkish (Turkey):
