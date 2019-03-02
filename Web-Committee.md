@@ -4,14 +4,14 @@ The web committee consists of the individuals and libraries that have decided to
 
 ### Who is on the committee?
 
-Current members are as follows. [as of 6/13/2018]
+Current members are as follows. [as of 3/2/2019]
 
-* Kelsey Brett, Texas A&M University (Electronic Resources Librarian)
 * Laurel Narizny, Caltech (Systems Librarian)
 * Yan Song, North Carolina State University (Electronic Resources Librarian) - Steering Committee Member
 * Rebecca Tatterson, East Carolina University (Electronic Resources Librarian)
 * Scott Vieira, Rice University (Electronic Resources Librarian) - Chair, Steering Committee Member
 * Heather Wilson, Caltech (Acquisitions & Electronic Resources Librarian) - Steering Committee Member
+* Jessica Zairo, ByWater Solutions (Marketing & Outreach Coordinator)
 
 Anyone with a desire to contribute, and the time to do so, is welcome to join. Just email the [committee](mailto:feedback@coral-erm.org) and express your interest!
 
