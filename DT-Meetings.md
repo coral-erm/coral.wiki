@@ -1,6 +1,7 @@
 Reports from meetings of the CORAL Development Team.
 
-## [2019 April 29](https://github.com/coral-erm/coral/wiki/Developer-Call-2019-04-29)
+## 2019
+*[2019 April 29](https://github.com/coral-erm/coral/wiki/Developer-Call-2019-04-29)
 
 ## 2017 December 14
 
