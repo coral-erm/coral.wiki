@@ -16,4 +16,4 @@ Heather mentioned that she is waiting on further input from the current chair of
 
 3. Two PRs that need SC input
 
-Jeff led discussion on two PRs that need SC input. One had to do with whether we should remove any appearance of support/functionality for SUSHI stats loads for COUNTER R3. SC members agreed that this should be removed.
+Jeff led discussion on two PRs that need SC input. One had to do with whether we should remove any appearance of support/functionality for SUSHI stats loads for COUNTER R3. SC members agreed that this should be removed. The other included the GPL license in a license file in the repository. SC members agreed that was the correct license and that it was appropriate to include it in the repository. 
