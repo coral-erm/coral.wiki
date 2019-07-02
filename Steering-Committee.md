@@ -25,7 +25,7 @@ Affiliate Members:
 
 * Paul Poulain, BibLibre
 * Matthias Meusburger, BibLibre (Developer)
-* James Goodman, SirsiDynix (Product Manager)
+* Andy Panayiotou, SirsiDynix (Product Manager)
 
 Anyone with a desire to contribute, and the time to do so, is welcome to join. Just [email the Admin List](mailto:coral-admin@listserv.nd.edu) and express your interest!
 
