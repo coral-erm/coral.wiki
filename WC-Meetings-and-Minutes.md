@@ -2,7 +2,7 @@ Agendas and Minutes for meetings of the CORAL Web Committee.
 
 ## Meetings
 
-* 2019-07-11 [[Agenda|Web Committee 201907 Agenda]] [[Minutes|Web Committee 201907 Minutes]]
+* 2019-08-08 [[Agenda|Web Committee 201907 Agenda]] [[Minutes|Web Committee 201908 Minutes]]
 * 2019-03-14 [[Agenda|Web Committee 201903 Agenda]] [[Minutes|Web Committee 201903 Minutes]]
 * 2019-02-14 [[Agenda|Web Committee 201902 Agenda]] [[Minutes|Web Committee 201902 Minutes]]
 * 2019-01-10 [[Agenda|Web Committee 201901 Agenda]] [[Minutes|Web Committee 201901 Minutes]]
