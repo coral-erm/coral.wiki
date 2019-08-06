@@ -1,4 +1,4 @@
-
+[Shared Notes](https://docs.google.com/document/d/1he3q2YwwCrkOa0N4ZVmcbDJgRQ9yOJyDXYJTowBIgRM/edit?usp=sharing)
 # early business
 * Eric VanGorden from EBSCO - affiliate member interest
 # old Business
