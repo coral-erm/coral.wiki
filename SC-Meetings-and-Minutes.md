@@ -1,6 +1,7 @@
 Agendas and Minutes for meetings of the CORAL Steering Committee.
 
 ## Meetings
+* 2019-11-05: [[Agenda|Steering Committee 20191105 Agenda]]
 * 2019-10-01: [[Agenda|Steering Committee 20191001 Agenda]] [[Minutes|Steering Committee-201910-Minutes]]
 * 2019-09-03: Canceled
 * 2019-08-06: [[Agenda|Steering Committee 20190806 Agenda]] [[Minutes|Steering Committee-201908-Minutes]]
