@@ -27,7 +27,7 @@ Affiliate Members:
 * Matthias Meusburger, BibLibre (Developer)
 * Andy Panayiotou, SirsiDynix (Product Manager)
 
-Anyone with a desire to contribute, and the time to do so, is welcome to join. Just [email the Admin List](mailto:coral-admin@listserv.nd.edu) and express your interest!
+Anyone with a desire to contribute, and the time to do so, is welcome to join. Just [email the Admin List](mailto:coral-admin@lists.coral-erm.org) and express your interest!
 
 ### What does the committee do?
 
