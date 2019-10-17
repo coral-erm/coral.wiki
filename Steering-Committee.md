@@ -26,6 +26,7 @@ Affiliate Members:
 * Paul Poulain, BibLibre
 * Matthias Meusburger, BibLibre (Developer)
 * Andy Panayiotou, SirsiDynix (Product Manager)
+* Eric VanGorden, EBSCO (Product Manager)
 
 Anyone with a desire to contribute, and the time to do so, is welcome to join. Just [email the Admin List](mailto:coral-admin@lists.coral-erm.org) and express your interest!
 
