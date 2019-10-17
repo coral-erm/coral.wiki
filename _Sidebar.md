@@ -9,3 +9,4 @@
 * [Translation Team](https://github.com/coral-erm/coral/wiki/Translation-Team)
 * [Creating Releases](https://github.com/coral-erm/coral/wiki/Creating-Releases)
 * [Suggestions for the Website](https://github.com/coral-erm/coral/wiki/Suggestions-for-the-Website)
+* [On-Boarding for New Committee Members](https://github.com/coral-erm/coral/wiki/On-Boarding-for-New-Committee-Members)
