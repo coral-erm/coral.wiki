@@ -4,22 +4,21 @@ The steering committee consists of the individuals and libraries that have decid
 
 ### Who is on the committee?
 
-Current members: [as of 4/11/2017]
-
-* **Steve Oberg**, Wheaton College (Chair of Steering Committee, Assistant Professor of Library Science)
+Current members: [as of 1/15/2020]
+* **Xiaoyan Song**, NC State University (Chair of Steering Committee, Electronic Resources Librarian)
+* Steve Oberg, Wheaton College (Past Chair of Steering Committee, Assistant Professor of Library Science)
 * Tommy Keswick, CalTech (Digital Technologies Development Librarian)
-* Heather Wilson, CalTech (Acquisitions and Electronic Resources Librarian)
-* Remington Steed, Calvin College (Developer)
-* Katherine Swart, Calvin College (Collection Development Librarian)
+* Heather Wilson, CalTech (Past Chair of Steering Committee, Acquisitions and Electronic Resources Librarian)
 * Emma Cryer, Duke Medical Center Library (Associate Director)
 * Michael Reese, East Carolina University (Lead Developer)
 * Rebecca Tatterson, East Carolina University (Electronic Resources Librarian)
 * Xiaoyan Song, North Carolina State University (E-Resource Librarian (Monographs))
-* Scott Vieira, Rice University (Chair of Web Committee, Electronic Resources Librarian)
 * Mang Sun, Rice University (Systems Librarian)
 * Eric Hartnett, Texas A&M (Electronic Resources Librarian)
 * Doug Hahn, Texas A&M (Developer)
 * Jeffrey Mudge, Wheaton College (Developer)
+* Andreas Hedström Mace, Stockholm University Library (Business Developer)
+* Maria Ahlbäck, Stockholm University Library (e-resources librarian)
 
 Affiliate Members:
 
@@ -27,6 +26,11 @@ Affiliate Members:
 * Matthias Meusburger, BibLibre (Developer)
 * Andy Panayiotou, SirsiDynix (Product Manager)
 * Eric VanGorden, EBSCO (Product Manager)
+
+Past members:
+* Scott Vieira, Rice University (Past Chair of Web Committee, Electronic Resources Librarian)
+* Remington Steed, Calvin College (Developer)
+* Katherine Swart, Calvin College (Collection Development Librarian)
 
 Anyone with a desire to contribute, and the time to do so, is welcome to join. Just [email the Admin List](mailto:coral-admin@lists.coral-erm.org) and express your interest!
 
