@@ -5,7 +5,7 @@ The steering committee consists of the individuals and libraries that have decid
 ### Who is on the committee?
 
 Current members: [as of 1/15/2020]
-* **Xiaoyan Song**, NC State University (Chair of Steering Committee, Electronic Resources Librarian)
+* **Xiaoyan Song**, North Carolina State University (Chair of Steering Committee, Electronic Resources Librarian)
 * Steve Oberg, Wheaton College (Past Chair of Steering Committee, Assistant Professor of Library Science)
 * Tommy Keswick, CalTech (Digital Technologies Development Librarian)
 * Heather Wilson, CalTech (Past Chair of Steering Committee, Acquisitions and Electronic Resources Librarian)
