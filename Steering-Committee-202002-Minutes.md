@@ -5,7 +5,8 @@ CORAL is moving to a new release every 6 months February and August. Rebecca and
 * Feb. 10: having the project board ready for SC to review. 
 * Feb. 11-Feb. 25: translation work
 * Feb. 28: announce the release to the public
-The committee also discussed about using the release date as the version number.   
+
+The committee also discussed about using the release date as the version number.    
 3. Issue 570: Workflows and the "any" problem (might be a good idea to read the issue before the meeting)
 SC members will look at the issue and add comments on Github.
 4. Web committee and website administration/maintenance
