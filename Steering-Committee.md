@@ -9,7 +9,6 @@ Current members: [as of 1/15/2020]
 * Steve Oberg, Wheaton College (Past Chair of Steering Committee, Assistant Professor of Library Science)
 * Tommy Keswick, CalTech (Digital Technologies Development Librarian)
 * Heather Wilson, CalTech (Past Chair of Steering Committee, Acquisitions and Electronic Resources Librarian)
-* Emma Cryer, Duke Medical Center Library (Associate Director)
 * Michael Reese, East Carolina University (Lead Developer)
 * Rebecca Tatterson, East Carolina University (Electronic Resources Librarian)
 * Eric Hartnett, Texas A&M (Electronic Resources Librarian)
@@ -30,6 +29,7 @@ Past members:
 * Remington Steed, Calvin College (Developer)
 * Mang Sun, Rice University (Systems Librarian)
 * Katherine Swart, Calvin College (Collection Development Librarian)
+* Emma Cryer, Duke Medical Center Library (Associate Director)
 
 Anyone with a desire to contribute, and the time to do so, is welcome to join. Just [email the Admin List](mailto:coral-admin@lists.coral-erm.org) and express your interest!
 
