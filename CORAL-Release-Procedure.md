@@ -1,5 +1,5 @@
 ### CORAL Release Day
-CORAL is released on a non-Friday weekday
+CORAL is released on a non-Friday weekday. Starting in 2020, CORAL is planned to be released twice a year: February and August. 
 ### CORAL Release Checklist
 1. Branches
    * Master: reflect what’s in the production environment, only tagged release
