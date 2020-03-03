@@ -17,8 +17,8 @@
 * User map is not working now. Need to look into the alternatives.  
 
 * Action items: 
-** XS/Rebecca: recruit new Web committee members on listserv and at ER&L. 
-** User map: Andrews will work on the user map.
+* * XS/Rebecca: recruit new Web committee members on listserv and at ER&L. 
+* * User map: Andrews will work on the user map.
 
 3. CORAL User Group meeting at ER&L
 * RH and XS will be at the user group meeting on March 10 at ER&L. Streaming option might be available. XS will check with ER&L if CORAL will be streamed. 
