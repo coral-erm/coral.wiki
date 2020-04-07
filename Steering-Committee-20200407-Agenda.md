@@ -2,11 +2,11 @@
 * Installer testing: Andreas tested the installer from 3.0.1 and it worked with no issue. Jeff commented that the installer started from 2.0 and it should be sequential. Testing on 3.0.1 should suffice. SC agreed we can go ahead and merge the installer. Matthias confirmed translation is ready to go. Rebecca confirmed documentation is done. SC decided to publish the release as soon as possible. 
 
 * Remaining action items:
-** Jeff: update footer and merge it
-** Jeff/Andreas: Merge from development to Master
-** Jeff: Publish the release on Github
-** Yan: announce the release on listserv
-** Eric/Texas A&M: update CORAL demo after the release
+  * Jeff: update footer and merge it
+  * Jeff/Andreas: Merge from development to Master
+  * Jeff: Publish the release on Github
+  * Yan: announce the release on listserv
+  * Eric/Texas A&M: update CORAL demo after the release
 
 2. CORAL Web committee: Yan sent call for volunteers and received no response. SC will absorb web responsibilities. Two new roles are created: Web master - Andrews; Documentation manager - Rebecca. 
  
