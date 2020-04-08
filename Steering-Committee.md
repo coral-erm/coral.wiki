@@ -15,7 +15,6 @@ Current members: [as of 1/15/2020]
 * Doug Hahn, Texas A&M (Developer)
 * Jeffrey Mudge, Wheaton College (Developer)
 * Andreas Hedström Mace, Stockholm University Library (Business Developer)
-* Maria Ahlbäck, Stockholm University Library (e-resources librarian)
 * Nathan Newey, Stockwell Street Library, University of Greenwich (Collections Services Librarian)
 
 Affiliate Members:
