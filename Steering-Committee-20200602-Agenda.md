@@ -1,1 +1,1 @@
-* COUNTER COPS reports Update (Andy)
+* COUNTER COPS reports in the Usage module update (Andy)
