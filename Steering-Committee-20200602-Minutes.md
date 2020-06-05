@@ -11,6 +11,13 @@ Andreas discussed a feature request to allow CORAL to display the orginal curren
 
 The current term ends at the end of July. The committee discussed options to fund the hosting site fee and the domain fee. 
 
+* Documentation issue
+
+Rebecca pointed out there had been some technical difficulty with ReadtheDoc, which is used for CORAL documentation. The group discussed the advantage of ReadtheDoc is to allow the community contribution to CORAL documentation and the possibility to use other documentation tools if the problem cannot be solved.   
+
 * Update from the group
 
-Rebecca pointed out there had been some technical difficulty with ReadtheDoc, which is used for CORAL documentation. The group discussed the advantage of ReadtheDoc is to allow the community contribution to CORAL documentation and the possibility to use other documentation tools if the problem persists.    
+Two members on the committee have updated to the most recent release 2020.02. One member encountered an issue with the date picker,  which seems to be an old issue. 
+
+
+ 
