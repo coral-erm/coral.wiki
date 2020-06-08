@@ -1,4 +1,4 @@
-* COUNTER COP5 reports in the Usage module update (Andy)
+* COUNTER reports in the Usage module update (Andy)
 
 Andy demoed the work SirsiDynix has been working on to enhance the usage module. They fixed some bugs and added several new functionalities including the ability to delete files and the ability to view metadata on usage. The development was largely finished and was working on testing. They plan to finish testing within the next 4-6 weeks. For more details, check out the code  in SirsiDynix branch here:
 https://github.com/coral-erm/coral/tree/sirsidynix
