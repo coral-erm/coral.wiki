@@ -8,13 +8,11 @@ Current members: [as of 1/15/2020]
 * **Xiaoyan Song**, North Carolina State University (Chair of Steering Committee, Electronic Resources Librarian)
 * Steve Oberg, Wheaton College (Past Chair of Steering Committee, Assistant Professor of Library Science)
 * Tommy Keswick, CalTech (Digital Technologies Development Librarian)
-* Heather Wilson, CalTech (Past Chair of Steering Committee, Acquisitions and Electronic Resources Librarian)
 * Michael Reese, East Carolina University (Lead Developer)
 * Rebecca Tatterson, East Carolina University (Electronic Resources Librarian)
 * Eric Hartnett, Texas A&M (Electronic Resources Librarian)
 * Doug Hahn, Texas A&M (Developer)
 * Jeffrey Mudge, Wheaton College (Developer)
-* Andreas Hedström Mace, Stockholm University Library (Business Developer)
 * Nathan Newey, Stockwell Street Library, University of Greenwich (Collections Services Librarian)
 
 Affiliate Members:
