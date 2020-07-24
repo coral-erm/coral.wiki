@@ -6,7 +6,6 @@ The steering committee consists of the individuals and libraries that have decid
 
 Current members: [as of 1/15/2020]
 * **Xiaoyan Song**, North Carolina State University (Chair of Steering Committee, Electronic Resources Librarian)
-* Steve Oberg, Wheaton College (Past Chair of Steering Committee, Assistant Professor of Library Science)
 * Tommy Keswick, CalTech (Digital Technologies Development Librarian)
 * Michael Reese, East Carolina University (Lead Developer)
 * Rebecca Tatterson, East Carolina University (Electronic Resources Librarian)
@@ -28,6 +27,7 @@ Past members:
 * Mang Sun, Rice University (Systems Librarian)
 * Katherine Swart, Calvin College (Collection Development Librarian)
 * Emma Cryer, Duke Medical Center Library (Associate Director)
+* Steve Oberg, Wheaton College (Past Chair of Steering Committee, Assistant Professor of Library Science)
 
 Anyone with a desire to contribute, and the time to do so, is welcome to join. Just [email the Admin List](mailto:coral-admin@lists.coral-erm.org) and express your interest!
 
