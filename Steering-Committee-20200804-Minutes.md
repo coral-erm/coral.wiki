@@ -8,5 +8,5 @@ SC discussed the need to get more committee volunteers but may need to review th
 Yan will follow up with Andy from SirsiDynix about Statistics module enhancements.  
 
 ### Github tickets
-1. NC State reported a bug with the export function in Resources Module. See Github issue [#659](https://github.com/coral-erm/coral/issues/659)
+1. NC State reported a bug with the export function in Resources Module. See Github issue [#659](https://github.com/coral-erm/coral/issues/659). Call for developers to fix the bug. 
 2. TAMU reported the icon is confusing in the Licensing module, suggesting replacing it with text. SC members agreed with the recommendation. TAMU will work on the change. 
