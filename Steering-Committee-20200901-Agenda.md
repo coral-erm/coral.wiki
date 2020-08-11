@@ -1,0 +1,1 @@
+1. CORAL documentation new proposal (Rebecca)
