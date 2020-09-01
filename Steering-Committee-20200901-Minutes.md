@@ -1,7 +1,7 @@
 ## 1. Documentation
 
 Currently we use ReadtheDoc for documentation, which has some issues. RT recommended switching to Github Wiki for documentation, which is easier to work with. SC approved the recommendation. 
-### Action item 
+### Action item: 
 * RT - look into the migration process and report back to the group at the next meeting.
 
 ## 2. 2020.08 release 
@@ -22,5 +22,5 @@ XS led the discussion on what changes need to be made in order to allow more mem
 ## 4. Listservs
 
 TK brought up that emails sent to help@coral-erm.org were only forwarded to CORAL Admin. He suggested they should go to the user list as a way to show community activity and for publicity. SC reviewed all CORAL listservs and agreed to do a cleanup on existing listservs. 
-### Action item
+### Action item:
 * XS - work on the cleanup. 
