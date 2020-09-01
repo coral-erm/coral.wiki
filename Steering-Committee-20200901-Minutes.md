@@ -9,7 +9,7 @@ Currently we use ReadtheDoc for documentation, which has some issues. RT recomme
 ECU/RT tested the Usage module Counter5 connection and found no issue. It's ready to merge along with a couple of issues related to downtime that AP had fixed. 
  
 ### Action items: 
-* AP - merge the code 
+* AP - merge the code to Development
 * TK - check on the release version to see if there is any complication if  changing to 2020.09
 * RT/AP - work on documentation
 * EH/TAMU - update public instance with the merged code
