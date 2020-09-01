@@ -13,7 +13,7 @@ RT/AP - work on documentation
 EH/TAMU - update public instance with the merged code
 
 ## 3. SC membership
-XS led the discussion on what changes need to be made in order to allow more members joining SC. SC agreed that the current requirement of having two members from one institution needed to be relaxed to allow more people to join. Each institution only needs to provide one member - either someone with e-resources experience or someone with IT background - instead of both. 
+XS led the discussion on what changes need to be made in order to allow more members joining SC. SC agreed that the current requirement of having two members from one institution needed to be relaxed to allow more people to join. Each institution only needs to provide one member - either someone with e-resources experience or someone with IT background - instead of both. XS will update the SC governance document.  
 
 ## 4. Listservs
 
