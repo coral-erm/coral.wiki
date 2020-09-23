@@ -1,0 +1,1 @@
+CORAL is an electronic resources management system consisting of interoperable modules designed around the core components of managing electronic resources for libraries and other organizations.  CORAL is available as a free, open source program. Here you can find information on installing and using each module of the software.
