@@ -7,6 +7,7 @@ You can find additional information on the project website (http://coral-erm.org
 * The Web Committee: https://github.com/Coral-erm/Coral/wiki/Web-Committee
 
 ## General Documentation and Help
+* CORAL Documentation and Procedures: https://github.com/coral-erm/coral/wiki/CORAL-Documentation
 
 ## Technical documentation
 * CORAL Release Procedure: https://github.com/coral-erm/coral/wiki/CORAL-Release-Procedure
