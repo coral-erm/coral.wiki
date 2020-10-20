@@ -11,7 +11,7 @@ TK is looking into using Github to host the website.Domain fee still needs to be
 * TK - set up a basic frame and bring it to SC for discussion at a future meeting  
 
 ## 3. 2020.09 Release update (AP/TK/RT/EH)
-SC reviewed, approved and merged the code. Thank you everyone for the hard work! 
+SC reviewed, approved and merged the code. Thanks everyone for the hard work! 
 
 ### Action Items:
 * Andy/XS: Add release notes here: https://github.com/coral-erm/coral/releases/tag/v2020.09
