@@ -72,7 +72,7 @@ another record with the same resource name already exists.
 #### The Resource Record
 ##### Product
 
-![Screenshot of Product](img/resources/resourcesProduct.PNG)
+[[https://github.com/coral-erm/wiki-images/blob/main/resources/resourcesProduct.PNG]]
 
 The resource record contains nine tabs where the information about the
 resource is logically grouped. The first tab, *Product*, contains the
@@ -81,7 +81,7 @@ identifies and defines the resource.
 
 ##### Edit product details
 
-![Screenshot of Edit Resource](img/resources/resourcesEditResource.PNG)
+[[https://github.com/coral-erm/wiki-images/blob/main/resources/resourcesEditResource.PNG]]
 
  The information on the *Product* tab can be edited by following the
  *Edit Product Details* link or by using the edit icon on the tab. The
@@ -112,7 +112,7 @@ that were no longer available but for which there was value in retaining
 a record in CORAL.
 
 ##### Add new note 
-![Screenshot of Add New Note](img/resources/resourcesAddNewNote.PNG)
+[[https://github.com/coral-erm/wiki-images/blob/main/resources/resourcesAddNewNote.PNG]]
 
 
 An additional notes feature has been added to the *Product*,
@@ -122,12 +122,12 @@ provide context to the note. The values for the Note Type field can be
 customized through the *Admin* page.
 
 ##### Orders
-![Screenshot of Orders](img/resources/resourcesOrders.PNG)
+[[https://github.com/coral-erm/wiki-images/blob/main/resources/resourcesOrders.PNG]]
 
 The Orders information allows for tracking of multiple orders for each resource.  Users can choose between "create new order," "clone order," and "edit order information."  
 
 ##### Create and Edit order information
-![Screenshot of Edit Orders](img/resources/resourcesEditOrder.PNG)
+[[https://github.com/coral-erm/wiki-images/blob/main/resources/resourcesEditOrder.PNG]]
 
  The order information can be created, cloned, or edited by using the create, clone, or edit order links located under Orders. The orders information is meant to provide description to local acquisitions. The *Acquisition Type* field is the same as was entered on
  the add new resource form.  
@@ -156,21 +156,21 @@ System Number fields are meant to provide match points with the ILS.
 
 
 ##### Acquisitions
-![Screenshot of Acquisition](img/resources/resourcesAcquisition.PNG)
+[[https://github.com/coral-erm/wiki-images/blob/main/resources/resourcesAcquisition.PNG]]
 
  The Acquisitions tab contains details of the libraries’ acquisition of
  the resource such as order number, cost, fund, license status, etc.
 
 ##### Edit Cost History
-![Screenshot of Edit Cost History](img/resources/resourcesEditCostInformation.PNG)
+[[https://github.com/coral-erm/wiki-images/blob/main/resources/resourcesEditCostInformation.PNG]]
 
 Additional cost history can be added through the *Edit Cost History* link. This allows to track cost history for the same resource. 
 
 Note: If enhanced cost history is enabled, then the user will see the following additional fields.
-![Screenshot of Enhanced Cost History View](img/resources/resourcesEnhancedCostHistory.PNG)
+[[https://github.com/coral-erm/wiki-images/blob/main/resources/resourcesEnhancedCostHistory.PNG]]
 
 ##### Edit license and status
-![Screenshot of Edit Licenses](img/resources/resourcesEditLicenses.PNG)
+[[https://github.com/coral-erm/wiki-images/blob/main/resources/resourcesEditLicenses.PNG]]
 
  The *Acquisitions* tab includes information about the relevant
  license. Use the *Edit license and status* link or the matching icon to
@@ -187,7 +187,7 @@ Note: If enhanced cost history is enabled, then the user will see the following 
  of the resource record for quick navigation between modules.
 
 ##### Access
- ![Screenshot of Access](img/resources/resourcesAccess.PNG)
+ [[https://github.com/coral-erm/wiki-images/blob/main/resources/resourcesAccess.PNG]]
 
 The *Access* tab includes the information about how the resource is
 accessed including things such as IP versus username/password
@@ -196,7 +196,7 @@ access information can be edited by using the edit access information
 link or the matching edit icon.
 
 ##### Edit access information
- ![Screenshot of Edit Access](img/resources/resourcesEditAccess.PNG)
+ [[https://github.com/coral-erm/wiki-images/blob/main/resources/resourcesEditAccess.PNG]]
 
  The values for all fields on the *Access* tab except for username and
  password can be customized through the *Admin* page. The Authorized Site
@@ -222,7 +222,7 @@ link or the matching edit icon.
  *Accounts* tab.
 
 ##### Cataloging
- ![Screenshot of Cataloging](img/resources/resourcesCataloging.PNG)
+ [[https://github.com/coral-erm/wiki-images/blob/main/resources/resourcesCataloging.PNG]]
 
  The *Cataloging* tab includes data and workflow information related to
  cataloging the resource, including things such as the URL of where the
@@ -233,7 +233,7 @@ link or the matching edit icon.
 
 ##### Edit Cataloging Details
 
-![Screenshot of Edit Cataloging](img/resources/resourcesEditCataloging.PNG)
+[[https://github.com/coral-erm/wiki-images/blob/main/resources/resourcesEditCataloging.PNG]]
 
  The Cataloging Status and Cataloging Type fields can be customized
  through the *Admin* page. The Identifier can be an ILS bib record ID. 
