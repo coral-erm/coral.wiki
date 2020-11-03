@@ -31,7 +31,7 @@ CORAL Resources Module User Guide
 
 #### Home
 
-![https://github.com/coral-erm/wiki-images/blob/main/resources/Resources_Module_Home_3.0.png]
+[https://github.com/coral-erm/wiki-images/blob/main/resources/Resources_Module_Home_3.0.png]
 
 Home provides both search and A-Z browse access to the resource records.
 The *Name (contains)* field searches against resource name, resource
