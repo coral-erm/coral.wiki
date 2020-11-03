@@ -247,7 +247,7 @@ link or the matching edit icon.
 
 ##### Contacts
 
-![Screenshot of Contacts](img/resources/resourcesContacts.PNG)
+[[https://github.com/coral-erm/wiki-images/blob/main/resources/resourcesContacts.PNG]]
 
 The *Contacts* tab is the same as is found on an organization record in
 the Organizations Module. It is intended as a directory of contact
@@ -262,7 +262,7 @@ Resources Module includes a Contact Role field for each contact
 through the *Admin* page.
 
 ##### Account
- ![Screenshot of Accounts](img/resources/resourcesAccount.PNG)
+ [[https://github.com/coral-erm/wiki-images/blob/main/resources/resourcesAccount.PNG]]
 
 The *Accounts* tab is the same as is found on an organization record in
 the Organizations Module. It is intended to store the login credentials
@@ -277,35 +277,36 @@ Organizations, the Resources Module includes a Login Type field. The
 values for Login Type can be edited through the *Admin* page.
 
 ##### Issues
- ![Screenshot of Attachments](img/resources/resourcesIssues.PNG)
+ [[https://github.com/coral-erm/wiki-images/blob/main/resources/resourcesIssues.PNG]]
 
 Issues related to a resource can be recorded in the *Issues* tab. Users can report an issue, view open issues or view archived issues. Downtime can also be recorded under Downtime section, where users may report a new downtime, or view current/upcoming downtime or view archived downtime.    
 
- ![Screeshot of Report New Problem](img/resources/resourcesReportNewProblem.PNG)
+ [[[https://github.com/coral-erm/wiki-images/blob/main/resources/resourcesReportNewProblem.PNG]]
 
 The *Report New Issue* link allows users to enter a new issue. There are several required fields marked with a red star. To add a contact, use the *Add Contact* link. Users may choose to CC themselves or add additional CCs. All contacts and CCs will receive an email alert about the issue. Fill in the Subject field and a brief description about the issue in the Body field. The *Applies to* check box has three options and users can select only one of them. For the *Applies to all Project Euclid resources* option (shown in the example here), the issues will be recorded for all Project Euclid resource records in CORAL. If *Applies to selected Project Euclid resources* option is selected (as shown in the figure), a list of the available resources from the same organization will show up and users can select one or multiple items on the list. In the example shown, both items on the list are selected. 
 
- ![Screenshot of View Open Issues](img/resources/resourcesViewOpenIssues.PNG)
+ [[https://github.com/coral-erm/wiki-images/blob/main/resources/resourcesViewOpenIssues.PNG]]
 
 To look at all open issues, users can click on *View Open Issues* link and all open issues will be expanded below the linking text. Open issues can be closed by clicking on the *Close* link in the same view. See screenshot above. Open issues can be downloaded in a csv file by clicking on the excel icon beside the text View Open Issues. 
 
 The *View Archived Issues* link will display all archived/closed issues. Users can also download closed issues in a csv file by clicking on the excel icon. 
- ![Screenshot of Resource Downtime Report](img/resources/resourcesResourceDowntimeReport.PNG)
+ 
+[[https://github.com/coral-erm/wiki-images/blob/main/resources/resourcesResourceDowntimeReport.PNG]]
 
 Users can record downtime related to the resource record via the *Report New Downtime* link. The downtime report includes downtime start date, downtime resolution date, problem type and some notes. Please note, when it reaches the downtime resolution date, the downtime report will be archived automatically. If the Downtime Resolution date is not entered here, a *Resolve* link will show in the *View Current/Upcoming Downtime* link shown the figure below. Problem Type can be configured in *Admin* Downtime Type tab. New downtime can also be entered in the Organizations Module. Please note Report New Downtime in Organizations module is an optional feature, which can be turned on by updating the Organization module configuration file (resourceIssues=Y).
  
- ![Screenshot of View current Downtime](img/resources/resourcesViewCurrentDowntime.PNG)
+ [[https://github.com/coral-erm/wiki-images/blob/main/resources/resourcesViewCurrentDowntime.PNG]]
 
 The *View Current/Upcoming Downtime* will display all current or upcoming downtime reports, either organizational level or resource level. To archive/close a downtime report, click on the *resolve* link and the archived downtime should appear in the *View Archived Downtime* section. Please note, there is a bug here, resolved downtime reports are not displaying in the designated section. A bug fix is in progress. Organization related downtime should be entered in the *Organization* module. 
 
 ##### Attachments
 
-![Screenshot of Attachment](img/resources/resourcesAttachments.PNG)
+[[https://github.com/coral-erm/wiki-images/blob/main/resources/resourcesAttachments.PNG]]
 
 Additional documents relevant to the resource can be uploaded and made
 available through the *Attachments* tab. Multiple attachments are grouped and sorted by attachment type.
 
- ![Screenshot of Add New Attachment](img/resources/resourcesAddNewAttachment.PNG)
+[[[https://github.com/coral-erm/wiki-images/blob/main/resources/resourcesAddNewAttachment.PNG]]
 
  New attachments are added using the *Add New Attachment* link. The Name
  field is intended to be a descriptive name for the attachment. The
@@ -316,7 +317,7 @@ available through the *Attachments* tab. Multiple attachments are grouped and so
 
 ##### Workflow
 
-![Screenshot of Routing](img/resources/resourcesWorkflow.PNG)
+[[https://github.com/coral-erm/wiki-images/blob/main/resources/resourcesWorkflow.PNG]]
 
 The *Workflow* tab shows the workflow through which the resource needs to
 follow. The workflow and routing rules can be customized through the
