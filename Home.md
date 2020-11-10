@@ -7,7 +7,6 @@ You can find additional information on the project website (http://coral-erm.org
 * The Web Committee: https://github.com/Coral-erm/Coral/wiki/Web-Committee
 
 ## General Documentation and Help
-* CORAL Documentation and Procedures: https://github.com/coral-erm/coral/wiki/CORAL-Documentation
 * [Resources Module Help](https://github.com/coral-erm/coral/wiki/CORAL-Resources)
 * [Organizations Module Help](https://github.com/coral-erm/coral/wiki/CORAL-Organizations)
 * Licensing Module Help
