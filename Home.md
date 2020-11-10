@@ -8,6 +8,10 @@ You can find additional information on the project website (http://coral-erm.org
 
 ## General Documentation and Help
 * CORAL Documentation and Procedures: https://github.com/coral-erm/coral/wiki/CORAL-Documentation
+* Resources Module Help
+* Organizations Module Help
+* Licensing Module Help
+* Usage Statistics Module Help
 
 ## Technical documentation
 * CORAL Release Procedure: https://github.com/coral-erm/coral/wiki/CORAL-Release-Procedure
