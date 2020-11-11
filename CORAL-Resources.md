@@ -1,11 +1,6 @@
-CORAL is an electronic resources management system consisting of interoperable modules designed around the core components of managing electronic resources for libraries and other organizations.  CORAL is available as a free, open source program. Here you can find information on installing and using each module of the software.
-
----------------------------------
-
 ### About CORAL Resources
 
- A component of Hesburgh Libraries locally developed ERM, CORAL
- Resources aids in the management of the electronic resource workflow
+ CORAL Resources aids in the management of the electronic resource workflow
  from the initial request through the acquisition process and into
  ongoing support and maintenance. CORAL Resources supports the
  completion of these workflow processes with a convenient task-based
