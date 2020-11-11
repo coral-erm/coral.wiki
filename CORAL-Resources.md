@@ -357,7 +357,7 @@ All completed workflows will be archived automatically and can be viewed
 through the *Display Archived Workflows* link. The *mark entire workflow complete* link marks the
 entire workflow as complete even if there are unfinished tasks.
 
-![Screenshot of Routing](img/resources/resourcesEditWorkflow.PNG)
+[[https://github.com/coral-erm/wiki-images/blob/main/resources/resourcesRouting.PNG]]
 
 The *Edit The Current Workflow* link will open a Edit Workflow window, where users can make changes to the workflow. Available edit options include: add a new step, delete a step, assign a group to a step, assign parent step, move a step up or down and configure the number of days for the email reminder for any step.
 Task reminders are often seen in task management software. The email reminder function will remind users after the configured number of days when the step is assigned to the assigned group/member. It's worth noting that the edits made here will not overwrite the workflow configuration in *Admin* tab. 
@@ -365,7 +365,7 @@ Task reminders are often seen in task management software. The email reminder fu
 
 #### My Queue
 
-![Screenshot of My Queue](img/resources/resourcesMyQueue.PNG)
+[[https://github.com/coral-erm/wiki-images/blob/main/resources/resourcesMyQueue.PNG]]
 
 The *My Queue* page shows the user their recent activity and their
 outstanding tasks. The page is divided into three tabs: Outstanding Tasks, Saved Requests,
@@ -386,14 +386,14 @@ the user’s queue once the outstanding workflow task on the resource’s
 
 #### File Import
 
-![Screenshot of File Import](img/resources/resourcesFileImport.PNG)
+[[https://github.com/coral-erm/wiki-images/blob/main/resources/resourcesFileImport.PNG]]
 
 File Import allows users to import a file into CORAL. Users may choose a file from a local drive. The file has to be a delimited CSV file with any of the three delimiter options: comma, semicolon or pipe delimited.
 The upload button loads the CSV into CORAL.  
 
 ##### File Import Configuration
 
-![Screenshot of File Import](img/resources/resourcesDelimitedFileImport.PNG)
+[[https://github.com/coral-erm/wiki-images/blob/main/resources/resourcesDelimitedFileImport.PNG]]
 
 Next users need to configure the import settings in the Delimited File Import window. Users can select an existing import configuration, which is configured in *Admin* (see Admin section below for more details). Once selected, the column number will be populated in the form automatically. If users have not previously created an Import Configuration, then for each of the resource fields, users need to input the column number for each corresponding column in the CSV file. The column number for each column can be found right above the mapping fields in the top portion of the interface. For columns with multiple values that are character-delimited, indicate the delimiter using *If delimited, delimited by field*. For fields with values across multiple columns, add additional sets using the *+Add another* links. Use the *Dedupe on this column* option for ISBN/ISSN sets to ignore any duplicate values that might occur across those columns. The Alias Types, Note Types, and Organization Roles that you can assign to your mapped columns can be configured on the Admin page.
 Users can also map a set of order related fields in the Acquisitions section, which contains Fund Code, Cost, Order Type and Currency. Lastly, users have the option to enable sending emails when starting workflows, which can be triggered automatically if records imported have the fields (Resource Format, Resource Type and Acquisition) matching with any existing workflows. If users don't want to bothered with the email notification, then leave this option unchecked.  
@@ -402,7 +402,7 @@ Once submit, users will be taken to the import preview window. (shown in the scr
 
 ##### File Import Report Preview
 
-![Screenshot of Admin](img/resources/resourcesImportReportPreview.PNG)
+[[https://github.com/coral-erm/wiki-images/blob/main/resources/resourcesImportReportPreview.PNG]]
 
 The preview allows users to look at the import summary and choose to either proceed with the import or go back to the field mapping windows if anything goes wrong. 
 
@@ -410,7 +410,7 @@ After the import is finally submitted, it'll take users to the final results pag
 
 #### Admin
 
-![Screenshot of Admin](img/resources/resourcesAdmin.PNG)
+[[https://github.com/coral-erm/wiki-images/blob/main/resources/resourcesAdmin.PNG]]
 
 The *Admin* page is available only to users with admin privileges. It is
 the page through which field values are customized and through which
@@ -419,9 +419,7 @@ user privilege and access is set.
 ##### Edit User
 
 
-
-
-![Screenshot of Edit User](img/resources/resourcesEditUser.PNG)
+[[https://github.com/coral-erm/wiki-images/blob/main/resources/resourcesEditUser.PNG]]
 
 The first tab on the page is for editing user accounts. There are three
 privilege levels for the Resources Module; add/edit, view only, and
@@ -434,7 +432,7 @@ all other users the *Accounts* tab will be hidden.
 
 ##### Workflow / User Group
 
-![Screenshot of Workflow User Group](img/resources/resourcesWorkflowUserGroup.PNG)
+[[https://github.com/coral-erm/wiki-images/blob/main/resources/resourcesWorkflowUserGroup.PNG]]
 
 The *Workflow / User Group* tab contains the settings which control the
 workflow routing features. The Resources Module allows for the creation
@@ -443,7 +441,7 @@ shows three workflows including one for paid electronic resources, one for free 
 
 ##### Edit workflow
 
-![Screenshot of Admin Edit Workflow](img/resources/resourcesAdminEditWorkflow.PNG)
+[[https://github.com/coral-erm/wiki-images/blob/main/resources/resourcesAdminEditWorkflow.PNG]]
 
  The above figure shows the form through which workflows are created
  and edited. Here again the workflow being edited is for resources
@@ -469,7 +467,7 @@ submitted. Workflow steps that have an assigned parent step will become
 active once the parent step is marked as complete.
 
 ##### Edit user group
- ![Screenshot of Admin Edit User Group](img/resources/resourcesAdminEditUserGroup.PNG)
+ [[https://github.com/coral-erm/wiki-images/blob/main/resources/resourcesAdminEditUserGroup.PNG]]
 
 Each step or task in a workflow must be assigned to a user group. Enter
 a group name and a group email address. An email alert will be sent to
@@ -480,7 +478,7 @@ Queue* pages.
 
 ##### Import Configuration
 
-![Screenshot of Admin Edit User Group](img/resources/resourcesAdminImportConfiguration.PNG)
+[[https://github.com/coral-erm/wiki-images/blob/main/resources/resourcesAdminImportConfiguration.PNG]]
 
 Here, users can add a new import configuration or edit an existing configuration. 
 
@@ -498,7 +496,7 @@ the *Admin* page which needs to be described in more detail; Alert
 Settings.
 
 ##### Alert settings
- ![Screenshot of Admin Alert Settings](img/resources/resourcesAdminAlertSettings.PNG)
+ [[https://github.com/coral-erm/wiki-images/blob/main/resources/resourcesAdminAlertSettings.PNG]]
 
 These alert settings determine the functionality of the alert feature
 associated with the subscription period end date on the *Acquisitions*
