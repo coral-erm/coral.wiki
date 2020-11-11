@@ -5,7 +5,6 @@ Statistics provides a solution for storing and managing electronic
 journal full text download statistic reports. CORAL Usage Statistics
 allows you to import and store Counter 5 reports for your electronic resources. 
 Using this module, you can import Counter reports manually or setup SUSHI connections to import reports on a scheduled basis. 
-.
 
 ### Component Overview
 
