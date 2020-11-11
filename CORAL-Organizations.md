@@ -42,7 +42,7 @@ Select *New Organization* from the main navigation to begin adding new organizat
 
 * **Company URL:**  The URL of the organization’s homepage.
 
-* **Role(s):** The organization’s role. The values for this field can be customized through the Admin page.
+* **Role(s):** The organization’s role. The values for this field can be customized through the [Admin](https://github.com/coral-erm/coral/wiki/CORAL-Resources#admin) page.
 
 * **Account Details:** Account numbers or general descriptive info about a library’s account with the organization.
 
