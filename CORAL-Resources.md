@@ -5,7 +5,7 @@
  ongoing support and maintenance. CORAL Resources supports the
  completion of these workflow processes with a convenient task-based
  queue in which automated email alerts indicate to staff when new tasks
- are available.
+ are available. There is an option to integrate the EBSCO KB if your library uses this product. For information on how to integrate the EBSCO KB see this help document.
 
 ### Component Overview
 
