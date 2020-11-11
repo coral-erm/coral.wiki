@@ -42,7 +42,7 @@ Select *New Organization* from the main navigation to begin adding new organizat
 
 * **Company URL:**  The URL of the organization’s homepage.
 
-* **Role(s):** The organization’s role. The values for this field can be customized through the [Admin](#bookmark=id.26in1rg)[ ](#bookmark=id.26in1rg)page.
+* **Role(s):** The organization’s role. The values for this field can be customized through the Admin page.
 
 * **Account Details:** Account numbers or general descriptive info about a library’s account with the organization.
 
