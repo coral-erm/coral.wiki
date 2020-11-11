@@ -342,7 +342,7 @@ through the use of template files. The templates exist in the
 /admin/emails/ directory. See the technical documentation and
 installation guide for more information on editing the email templates.
 
-![Screenshot of Edit Resource Step](img/resources/resourcesReassignResourceStep.PNG)
+[[https://github.com/coral-erm/wiki-images/blob/main/resources/resourcesEditResource.PNG]]
 
 Workflow steps can be reassigned to a group by clicking on the pencil icon beside the group name.
 As shown in the figure above, selecting a group from the dropdown list will assign the step to a selected group. 
