@@ -274,7 +274,7 @@ values for Login Type can be edited through the *Admin* page.
 
 Issues related to a resource can be recorded in the *Issues* tab. Users can report an issue, view open issues or view archived issues. Downtime can also be recorded under Downtime section, where users may report a new downtime, or view current/upcoming downtime or view archived downtime.    
 
- [[[https://github.com/coral-erm/wiki-images/blob/main/resources/resourcesReportNewProblem.PNG]]
+ [[https://github.com/coral-erm/wiki-images/blob/main/resources/resourcesReportNewProblem.PNG]]
 
 The *Report New Issue* link allows users to enter a new issue. There are several required fields marked with a red star. To add a contact, use the *Add Contact* link. Users may choose to CC themselves or add additional CCs. All contacts and CCs will receive an email alert about the issue. Fill in the Subject field and a brief description about the issue in the Body field. The *Applies to* check box has three options and users can select only one of them. For the *Applies to all Project Euclid resources* option (shown in the example here), the issues will be recorded for all Project Euclid resource records in CORAL. If *Applies to selected Project Euclid resources* option is selected (as shown in the figure), a list of the available resources from the same organization will show up and users can select one or multiple items on the list. In the example shown, both items on the list are selected. 
 
@@ -299,7 +299,7 @@ The *View Current/Upcoming Downtime* will display all current or upcoming downti
 Additional documents relevant to the resource can be uploaded and made
 available through the *Attachments* tab. Multiple attachments are grouped and sorted by attachment type.
 
-[[[https://github.com/coral-erm/wiki-images/blob/main/resources/resourcesAddNewAttachment.PNG]]
+[[https://github.com/coral-erm/wiki-images/blob/main/resources/resourcesAddNewAttachment.PNG]]
 
  New attachments are added using the *Add New Attachment* link. The Name
  field is intended to be a descriptive name for the attachment. The
