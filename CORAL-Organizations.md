@@ -1,6 +1,3 @@
-CORAL Organizations User Guide
-------------------------------
-
 ### About CORAL Organizations
 
 CORAL Organizations provides a way to manage contact and account information for variety of organizations customized by the user.  Some out-of-the-box organizations include publishers, providers, vendors and consortia.
@@ -19,7 +16,7 @@ CORAL Organizations has three major components in the main navigation at the top
 
 The home screen contains a search on the left and a list of organizations on the right.  The up and down arrows in the table header can be used to sort the organizations by name, alias, parent, or role.
 
- ![Screenshot of Organizations Home Page](img/organizations/organizationsHomePage.png)
+ [[https://github.com/coral-erm/wiki-images/blob/main/organizations/organizationsHomePage.png]]
 
 There are four facets for search.  These facets can be used in conjunction.
 
@@ -35,7 +32,7 @@ There are four facets for search.  These facets can be used in conjunction.
 
 #### New Organization
 
-![Screenshot of Add New Organizations window](img/organizations/organizationsAddNewOrganization.png)
+[[https://github.com/coral-erm/wiki-images/blob/main/organizations/organizationsAddNewOrganization.png]]
 
 Select *New Organization* from the main navigation to begin adding new organization records.
 
@@ -53,7 +50,7 @@ Select *New Organization* from the main navigation to begin adding new organizat
 
 #### The Organization Record
 
-![Screenshot of Organizations record](img/organizations/organizationsRecordView.png)
+[[https://github.com/coral-erm/wiki-images/blob/main/organizations/organizationsRecordView.png]]
 
 Here is an organization record for 'Cambridge Scientific Abstracts'. The information on the record is split among six tabs.
 
@@ -80,13 +77,13 @@ In this example 'Cambridge Scientific Abstracts' has been assigned ProQuest as t
 
 ##### Aliases
 
-![Screenshot of Aliases view](img/organizations/organizationsAliasesView.png)
+[[https://github.com/coral-erm/wiki-images/blob/main/organizations/organizationsAliasesView.png]]
 
 The Aliases tab allows the user to add multiple aliases for the organization.  The default alias types are Alternative Name, Name Change, and Acronym.  These fields can be customized using the [Admin](#bookmark=id.26in1rg)[ ](#bookmark=id.26in1rg)page
 
 ##### Contacts
 
-![Screenshot of Contact view](img/organizations/organizationsContactView.png)
+[[https://github.com/coral-erm/wiki-images/blob/main/organizations/organizationsContactView.png]]
 
 
 
@@ -99,7 +96,7 @@ Contact information can be entered in either CORAL Organizations or CORAL Resour
 
 ##### Accounts
 
-![Screenshot of accounts view](img/organizations/organizationsAccountView.png)
+[[https://github.com/coral-erm/wiki-images/blob/main/organizations/organizationsAccountView.png]]
 
 The Accounts tab is used for storing login information that library personnel use for site administration, gathering usage statistics, etc.
 
@@ -116,13 +113,13 @@ Most of the fields are self-explanatory, with the exception of
 
 ##### Issues
 
-![Screenshot of issues view](img/organizations/organizationsIssuesView.png)
+[[https://github.com/coral-erm/wiki-images/blob/main/organizations/organizationsIssuesView.png]]
 
 The Issues tab is meant for recording general information about an organization that may be valuable over time. One example would be recording when an organization has frequent breaks in access or significant server downtimes. Another example would be having an organization that is often slow when it comes to sending out renewal invoices. The *add new issue* link opens a new window which includes a date and notes field. This field can be handy for recording the institutional knowledge that exists among various personnel.
 
 ##### Licenses
 
-![Screenshot of licenses view](img/organizations/organizationsLicensesView.png)
+[[https://github.com/coral-erm/wiki-images/blob/main/organizations/organizationsLicensesView.png]]
 
 The Licenses tab provides links to the license records entered into [CORAL Licensing](http://coral-documentation.readthedocs.io/en/latest/licensing.html) for all licenses where the organization has been identified as the Publisher/Provider. The hyperlinked license name will open the license record in a new window.
 
@@ -134,7 +131,7 @@ The Admin page is where you can manage the module's user privileges as well as e
 The *add new user* link on the Admin page opens the following window.  
 
 
-![Screen shot for adding new user](img/organizations/organizationsAddNewUser.png)
+[[https://github.com/coral-erm/wiki-images/blob/main/organizations/organizationsAddNewUser.png]]
 
 If you utilize your institution's existing authentication system, the *Login ID* would be the user’s campus ID.
 
