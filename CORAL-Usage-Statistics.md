@@ -26,7 +26,7 @@ navigation at the top of each page.
 ![image alt text](img/usage_stats/usageHomeScreen.png "Home Screen")
 
 New statistics reports are uploaded through the Home page. CORAL Usage
-Statistics currently supports JR1 and JR1a reports or any report that
+Statistics currently supports JR1 and TR_J1 reports or any report that
 has been formatted according to JR1 standards. All reports must first be
 saved as tab delimited text files before being loaded into CORAL. The
 heading for the month columns should be formatted as MMM-YY.
