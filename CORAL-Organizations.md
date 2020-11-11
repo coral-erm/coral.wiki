@@ -79,7 +79,7 @@ In this example 'Cambridge Scientific Abstracts' has been assigned ProQuest as t
 
 [[https://github.com/coral-erm/wiki-images/blob/main/organizations/organizationsAliasesView.png]]
 
-The Aliases tab allows the user to add multiple aliases for the organization.  The default alias types are Alternative Name, Name Change, and Acronym.  These fields can be customized using the [Admin](#bookmark=id.26in1rg)[ ](#bookmark=id.26in1rg)page
+The Aliases tab allows the user to add multiple aliases for the organization.  The default alias types are Alternative Name, Name Change, and Acronym.  These fields can be customized using the [Admin](https://github.com/coral-erm/coral/wiki/CORAL-Resources#admin) page
 
 ##### Contacts
 
@@ -89,7 +89,7 @@ The Aliases tab allows the user to add multiple aliases for the organization.  T
 
 The Contacts tab allows the user to add contact information for both specific personnel and general support.  None of the fields are required except for Role(s).
 
-The values for the *Role(s)* field can be customized through the [Admin](#bookmark=id.26in1rg)[ ](#bookmark=id.26in1rg)page. When the contact is no longer accurate, it can either be deleted (deletion is restricted to users with admin privileges) or archived for historical tracking purposes. Contacts that have the *Archived* box checked are kept in the system but are collapsed beneath a *Show Archived Contacts* link so that all users know that the contact information is out of date.
+The values for the *Role(s)* field can be customized through the [Admin](https://github.com/coral-erm/coral/wiki/CORAL-Resources#admin) page. When the contact is no longer accurate, it can either be deleted (deletion is restricted to users with admin privileges) or archived for historical tracking purposes. Contacts that have the *Archived* box checked are kept in the system but are collapsed beneath a *Show Archived Contacts* link so that all users know that the contact information is out of date.
 
 Contact information can be entered in either CORAL Organizations or CORAL Resources. Contact information which is resource specific may be entered in [CORAL Resources](http://coral-documentation.readthedocs.io/en/latest/resources.html#contacts). Information stored at the organization level will be inherited by individual resources within CORAL Resources.
 
@@ -107,7 +107,7 @@ Add new login information by selecting the *Add New External Login* link.
 
 Most of the fields are self-explanatory, with the exception of
 
-* **Login Type:** Category of login.  Default values are Admin, FTP, Marc, Statistics, Support, Other. You create additional login types using through the [Admin](#bookmark=id.26in1rg)[ ](#bookmark=id.26in1rg)page
+* **Login Type:** Category of login.  Default values are Admin, FTP, Marc, Statistics, Support, Other. You create additional login types using through the [Admin](https://github.com/coral-erm/coral/wiki/CORAL-Resources#admin) page
 
 * **Local Account Email:** The address of the library personnel registered on the account.
 
@@ -125,7 +125,7 @@ The Licenses tab provides links to the license records entered into [CORAL Licen
 
 ##### Admin
 
-The Admin page is where you can manage the module's user privileges as well as edit the values for organization role, contact role, alias type, external login type, and issue type.
+The [Admin](https://github.com/coral-erm/coral/wiki/CORAL-Resources#admin) page is where you can manage the module's user privileges as well as edit the values for organization role, contact role, alias type, external login type, and issue type.
   
 #### Adding New Users
 The *add new user* link on the Admin page opens the following window.  
