@@ -64,7 +64,7 @@ Here is an organization record for 'Cambridge Scientific Abstracts'. The informa
 
 * **Issues:** Information about an organization that may be valuable over time such as notes about frequent breaks in access or an oddity in an organization's invoicing process. 
 
-* **Licenses:** Links to the records in [CORAL Resources](http://coral-documentation.readthedocs.io/en/latest/licensing.html) for all licenses from the organization. 
+* **Licenses:** Links to the records in CORAL Resources for all licenses from the organization. 
 
 ##### Organization
 
