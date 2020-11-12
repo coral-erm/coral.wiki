@@ -1,9 +1,8 @@
 ### About CORAL Usage Statistics
 
-CORAL Usage Statistics provides a solution for storing and managing your electronic
-resources Counter reports. CORAL Usage Statistics
-allows you to import and store Counter 4 and 5 reports for your electronic resources and also provides functionality to setup SUSHI harveting. 
-You have the option to import Counter reports manually or set up SUSHI connections to import reports on a scheduled basis. 
+CORAL Usage Statistics provides a solution for storing and managing usage reports for your electronic
+resources. The module allows you to import and store Counter 4 and 5 reports and also provides functionality to setup SUSHI harvesting. 
+You have the option to import Counter reports manually into CORAL, or set up SUSHI connections to run imports on a scheduled basis. 
 
 ### Component Overview
 
