@@ -1,10 +1,9 @@
 ### About CORAL Usage Statistics
 
-A component of Hesburgh Libraries locally developed ERM, CORAL Usage
-Statistics provides a solution for storing and managing electronic
-journal full text download statistic reports. CORAL Usage Statistics
-allows you to import and store Counter 5 reports for your electronic resources. 
-Using this module, you can import Counter reports manually or setup SUSHI connections to import reports on a scheduled basis. 
+CORAL Usage Statistics provides a solution for storing and managing your electronic
+resources Counter reports. CORAL Usage Statistics
+allows you to import and store Counter 4 and 5 reports for your electronic resources and also provides functionality to setup SUSHI harveting. 
+You have the option to import Counter reports manually or set up SUSHI connections to import reports on a scheduled basis. 
 
 ### Component Overview
 
