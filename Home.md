@@ -12,8 +12,7 @@ You can find additional information on the project website (http://coral-erm.org
 * [Organizations Module Help](https://github.com/coral-erm/coral/wiki/CORAL-Organizations)
 * [Licensing Module Help](https://github.com/coral-erm/coral/wiki/CORAL-Licensing)
 * [Usage Statistics Module Help](https://github.com/coral-erm/coral/wiki/CORAL-Usage-Statistics)
-* Translation for CORAL
-
+* [Translation for CORAL](https://github.com/coral-erm/coral/wiki/Translation-for-CORAL)
 ## Technical documentation
 * CORAL Release Procedure: https://github.com/coral-erm/coral/wiki/CORAL-Release-Procedure
 * Authentication Module Technical Doc: https://github.com/Coral-erm/Coral/wiki/Authentication-Module-Technical-Documentation
