@@ -12,6 +12,7 @@ You can find additional information on the project website (http://coral-erm.org
 * [Organizations Module Help](https://github.com/coral-erm/coral/wiki/CORAL-Organizations)
 * [Licensing Module Help](https://github.com/coral-erm/coral/wiki/CORAL-Licensing)
 * [Usage Statistics Module Help](https://github.com/coral-erm/coral/wiki/CORAL-Usage-Statistics)
+* [Using EBSCO’s Knowledge Base with CORAL](https://github.com/coral-erm/coral/wiki/Using-EBSCO's-Knowledge-Base-with-CORAL)
 * [Translation for CORAL](https://github.com/coral-erm/coral/wiki/Translation-for-CORAL)
 * [Glossary](https://github.com/coral-erm/coral/wiki/Glossary) 
 
