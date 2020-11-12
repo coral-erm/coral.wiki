@@ -21,19 +21,16 @@ navigation at the top of each page.
 
 #### Home
 
-![image alt text](img/usage_stats/usageHomeScreen.png "Home Screen")
+[[https://github.com/coral-erm/wiki-images/blob/main/usage_stats/usageHomeScreen.png]]
 
 New statistics reports are uploaded through the Home page. CORAL Usage
 Statistics currently supports JR1 and TR_J1 reports or any report that
-has been formatted according to JR1 standards. All reports must first be
-saved as tab delimited text files before being loaded into CORAL. The
-heading for the month columns should be formatted as MMM-YY.
+has been formatted according to Counter standards. All reports must first be
+saved as tab delimited text files before being loaded into CORAL.
 
 On the left column of the page are the options for loading the
 statistics reports. Notice that there are two checkboxes which accompany
-the Upload feature. Be sure to check the box next to ‘This is an Archive
-Report (JR1a)’ for all JR1a archive reports. Failure to check this box
-will result in CORAL assuming the report is a typical JR1 file.
+the Upload feature. Be sure to check the box indicating which type of file you are uploading. 
 
 When processing a new file, CORAL will try and determine whether the
 statistics being loaded already exist in the system. For example, if
@@ -57,11 +54,11 @@ it is committed to the database. This allows the user a chance to scan
 the data for errors before deciding to either confirm the upload or to
 cancel.
 
-![image alt text](img/usage_stats/usageFileUploadSuccessful.png "Successful Upload")
+[[https://github.com/coral-erm/wiki-images/blob/main/usage_stats/usageFileUploadSuccessful.png]]
 
 #### File Import / SUSHI
 
-![image alt text](img/usage_stats/usageNewPlatform.png "New Platform")
+[[https://github.com/coral-erm/wiki-images/blob/main/usage_stats/usageNewPlatform.png]]
 
 When a new file is loaded an entry for each Platform and Publisher
 combination listed in the file is created. It is through the Publisher /
@@ -75,7 +72,7 @@ been expanded to show the corresponding publishers. The ‘view/edit’ link
 brings the user to the following detailed information page for the
 publisher or platform selected.
 
-![image alt text](img/usage_stats/usageLoginsTab.png "Logins Tab")
+[[https://github.com/coral-erm/wiki-images/blob/main/usage_stats/usageLoginsTab.png]]
 
 Seen here is the platform record for MetaPress. The information is
 separated among four tabs; Logins, Notes, Statistics and Titles. The
@@ -97,7 +94,7 @@ point of entry for all account logins within CORAL Organizations. Logins
 can however still be entered directly within CORAL Usage Statistics if
 preferred.
 
-![image alt text](img/usage_stats/usageInterfaceNotes.png "Add Interface Notes")
+[[https://github.com/coral-erm/wiki-images/blob/main/usage_stats/usageInterfaceNotes.png]]
 
 The Notes tab allows the user to identify the years for which statistics
 are available as well as identifying which years are COUNTER compliant
@@ -106,7 +103,7 @@ field. This field is displayed to library personnel within the Usage
 Reporting Add-On page explained later in this document. It is meant for
 public notes that give added context to the statistics.
 
-![image alt text](img/usage_stats/usageTitlesTab.png "Titles")
+[[https://github.com/coral-erm/wiki-images/blob/main/usage_stats/usageTitlesTab.png]]
 
 The Titles tab displays all of the titles that were included in the
 uploaded reports for each Platform and Publisher. A quick scan of this
@@ -123,7 +120,7 @@ order to see the full list of holdings. The link resolver base url is
 set in a configuration file. See the Usage Reporting Add-On Technical
 Documentation for instructions.
 
-![image alt text](img/usage_stats/usageStatsManagementTab.png "Statistics Management")
+[[https://github.com/coral-erm/wiki-images/blob/main/usage_stats/usageStatsManagementTab.png]]
 
 The Statistics tab shows all the statistics which have been loaded for
 the specific Platform or Publisher sorted with most recent year first.
@@ -153,7 +150,7 @@ and red with red being the worst and most extreme outliers.
 
 #### Admin
 
-![image alt text](img/usage_stats/usageAdminMain.png "Admin Main Screen")
+[[https://github.com/coral-erm/wiki-images/blob/main/usage_stats/usageAdminMain.png]]
 
 There are three sections on the CORAL Usage Statistics Admin page;
 Users, Email Addresses and Outlier Parameters. When adding new users to
@@ -187,7 +184,7 @@ of the percentage increase from the previous twelve month average.
 
 #### Report Options
 
-![image alt text](img/usage_stats/usageReportUpdate.png "Platform Reporting Administrative Update")
+[[https://github.com/coral-erm/wiki-images/blob/main/usage_stats/usageReportUpdate.png]]
 
 If the Usage Reporting Add-on is installed, the Report Options page will
 appear. This page allows editing of the values that display in the
