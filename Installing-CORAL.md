@@ -1,5 +1,5 @@
 ### Installation 
-Installation can occur in one of two ways – either through the web installation script or manually. For a manual installation see [Installing CORAL Manually](https://github.com/coral-erm/coral/wiki/Installing-CORAL-Manually)]. The web 
+Installation can occur in one of two ways – either through the web installation script or manually. For a manual installation see [Installing CORAL Manually](https://github.com/coral-erm/coral/wiki/Installing-CORAL-Manually). The web 
 installation will provide advantages over manual installation because it will check MySQL privileges and PHP version and directory permissions.
 
 #### Software Requirements
