@@ -1,10 +1,7 @@
-CORAL Licensing User Guide
----------------------------
- 
+
 ### About CORAL Licensing ###
 
-A component of Hesburgh Libraries locally developed ERM, CORAL
-Licensing provides a way to store and access digital copies of current
+CORAL Licensing provides a way to store and access digital copies of current
 and expired license agreements and related documents as well as
 associated agreement metadata. The licensing module helps make library
 license agreements more accessible to personnel through select
@@ -14,9 +11,7 @@ CORAL Licensing is a flexible document management system, useful in
 anticipating a variety of agreements and institutional goals for
 managing agreements. The module allows users to identify license
 clauses most important to record and track from an institutional point
-of view. With related features like a clause comparison function, and
-ILL and course pack Terms Tool that can be implemented to deliver
-terms through other systems such as SFX, or EBSCO Full Text Finder, and potentially for Ex Libris (formerly Serials Solutions) the CORAL Licensing module
+of view. With related features like a clause comparison function, and functionality to integrate the Terms Tool with your library's resource discovery system or OpenURL link resolver, licensing terms can be setup to display in other systems such as SFX, or EBSCO Full Text Finder, and Ex Libris (formerly Serials Solutions). The CORAL Licensing module
 the CORAL Licensing module provides a way to make better use of permissions included in the
 license agreement.
 
