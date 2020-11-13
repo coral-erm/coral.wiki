@@ -42,7 +42,7 @@ Step 4: Go to the home directory via a web browser to initiate the United Instal
 
 You should see the following.
 
-![Screenshot of Unified Installer](img/install/installUnifiedInstaller.png)
+[[https://github.com/coral-erm/wiki-images/blob/main/install/installUnifiedInstaller.png]]
 
 Step 5: All the modules are selected by default.  De-select any modules not required for your installation and then click the "Continue Installing" button.
 
@@ -50,7 +50,7 @@ Step 6: Follow the instructions for any messages received.
 
 For example, you may receive a message asking to change the folder and file permissions similar to the following.
 
-![Screenshot of Instructions for using chmod command to change file and folder permissions](img/install/installInstructions.png)
+[[https://github.com/coral-erm/wiki-images/blob/main/install/installInstructions.png]]
 
 
 For example, to correct the file and folder permissions in Linux you would do something similar to the this via your terminal.  Be sure to to run these commands in your Coral folder on the web server.
@@ -71,41 +71,40 @@ delete, and create table privileges). This user will not be remembered after the
 
 However, if you don't want to give the installer user credentials with create database permissions, you can provide one with permission only for specific databases, but you will need to manually create a database for each module and use the Advance MySQL Database Setup form to provide the database names to the installer. After providing the necessary information click the "Continue Installing" button. 
 
-![Screenshot of MySQL Database Setup](img/install/installDatabaseSetup.png)
+[[https://github.com/coral-erm/wiki-images/blob/main/install/installDatabaseSetup.png]]
 
 
 Optional - Advance MySQL Database Setup form as seen below will allow you to customize your database names.
 
-![Screenshot of MySQL Database Setup Advanced](img/install/installDatabaseSetupAdvanced.png)
+[[https://github.com/coral-erm/wiki-images/blob/main/install/installDatabaseSetupAdvanced.png]]
 
 
 Step 8: Set up a regular database user. As noted, this user will need SELECT, INSERT, UPDATE and DELETE privileges. If the MySQL username you already gave CORAL has permission to create a new user, it will create the name and password you provide here. Otherwise you will need to provide a username and password that you have manually configured in the database already. When finished adding the username and password, click the "Continue Installing" button. 
 
-![Screenshot of Database User Setup](img/install/installDatabaseUserSetup.png)
+[[https://github.com/coral-erm/wiki-images/blob/main/install/installDatabaseUserSetup.png]]
 
 
 Step 9: Set up default user. This account will be used to administer other users and features in CORAL.
 
-![Screenshot of Default User Setup](img/install/installSetupDefaultUser.png)
+[[https://github.com/coral-erm/wiki-images/blob/main/install/installSetupDefaultUser.png]]
 
 
 Step 10: Set up the Auth Module. This includes setting up the session timeout and whether or not to use [LDAP](https://en.wikipedia.org/wiki/Lightweight_Directory_Access_Protocol) for authentication. The session timeout represents seconds. When finished, click the "Continue Installing" button.
 
-![Screenshot of Default User Setup](img/install/installSetupAuthModule.png)
+[[https://github.com/coral-erm/wiki-images/blob/main/install/installSetupAuthModule.png]]
 
 Step 11: If not using LDAP, set up an admin password for the Auth Module. Passwords must be at least 8 characters long.
 
-![Screenshot of Default User Setup](img/install/installAuthPasswordSetup.png)
-
+[[https://github.com/coral-erm/wiki-images/blob/main/install/installAuthPasswordSetup.png]]
 
 Step 12: Choose whether or not to use the [Terms Tool](http://docs.coral-erm.org/en/latest/terms.html) functionality.
 
-![Screenshot of Terms Tool Setup](img/install/installTermsTool.png)
+[[https://github.com/coral-erm/wiki-images/blob/main/install/installTermsTool.png]]
 
 
 Step 13: Set up Link Resolver Base URL and Outlier Flagging Feature.
 
-![Screenshot of Link Resolver Base URL and Outlier Flagging setup](img/install/installLinkResolver.png)
+[[https://github.com/coral-erm/wiki-images/blob/main/install/installLinkResolver.png]]
 
 The Link Resolver Base URL provides a quick way to view complete holdings from within the Usage Module. Likewise, the Outlier Flagging is used in the Usage Module to help flag imported usage data that appears incorrect. See the [Usage Statistics Guide](http://docs.coral-erm.org/en/latest/usagestats.html) for more information.
 
@@ -113,15 +112,15 @@ Again, click the "Continue Installing" button when finished.
 
 Step 14: Set up the Resources Module.
 
-![Screenshot of setup for Resources Module](img/install/installResourcesModuleSetup.png)
+[[https://github.com/coral-erm/wiki-images/blob/main/install/installResourcesModuleSetup.png]]
 
 Step 15: Update your file permissions for better security.
 
-![Screenshot of Instructions for using chmod command to change file and folder permissions](img/install/installProtectFiles.png)
+[[https://github.com/coral-erm/wiki-images/blob/main/install/installProtectFiles.png]]
 
 When finished updating, click on the "Try Again" button. You should briefly see a message indicating what modules have been successfully installed. The message will redirect to the CORAL home page in 10 seconds.
 
-![Screenshot of Successful Installation](img/install/installCongratulations.png)
+[[https://github.com/coral-erm/wiki-images/blob/main/install/installCongratulations.png]]
 
 #### Upgrading CORAL
 
@@ -176,25 +175,25 @@ And change it to the following:
 
 Step 4: Open up a browser and type the URL pointing to your latest Resource module followed by `/install/update.php` and hit Enter. The v1.4.1 Resource update script can detect your current Resource module version. Let's assume your current Resource version is v1.0.0. If so, you should see the first screen below.
 
-![Screenshot of CORAL Resources update for Version 1.1](img/install/installResourcesUpdate1.png)
+[[https://github.com/coral-erm/wiki-images/blob/main/install/installResourcesUpdate1.png]]
 
 Step 5: Click the "Run Update 1.1" button.
 
-![Screenshot of CORAL Resources update for Version 1.2](img/install/installResourcesUpdate2.png)
+[[https://github.com/coral-erm/wiki-images/blob/main/install/installResourcesUpdate2.png]]
  
 Step 6: Click the "Run Update 1.2" button.
 
-![Screenshot of CORAL Resources update for Version 1.3](img/install/installResourcesUpdate3.png)
+[[https://github.com/coral-erm/wiki-images/blob/main/install/installResourcesUpdate3.png]]
 
 Step 7: Click the "Run Update 1.3" button.
 
-![Screenshot of CORAL Resources update for Version 1.4](img/install/installResourcesUpdate4.png)
+[[https://github.com/coral-erm/wiki-images/blob/main/install/installResourcesUpdate4.png]]
 
 Step 8: Click the "Run Update 1.4" button.
 
 You should now see the following:
 
-![Screenshot of CORAL Resources showing successful update up to Version 1.4.1](img/install/installResourcesUpdate4Successful.png)
+[[https://github.com/coral-erm/wiki-images/blob/main/install/installResourcesUpdate4Successful.png]]
 
 Step 9: Secure or move the install folder under the latest Resources module to a safer location.
 
@@ -219,15 +218,15 @@ Here is the line you are changing:
 
 Step 3: Open up a browser and enter the URL pointing to your latest Organizations module, followed by `/install/upgrade.php`, and hit Enter to see the screen below.
 
-![Screenshot of CORAL Organizations update for Version 1.3](img/install/installOrganizationsUpdate1.png)
+[[https://github.com/coral-erm/wiki-images/blob/main/install/installOrganizationsUpdate1.png]]
 
 Step 4: Click on the "Continue" button.  The next screen should look like the following:
 
-![Screenshot of CORAL Organizations MySQL permissions info](img/install/installOrganizationsMySQLSetup.png)
+[[https://github.com/coral-erm/wiki-images/blob/main/install/installOrganizationsMySQLSetup.png]]
 
 Step 5: Fill in the fields for hostname or IP address of the host where your CORAL database is running, the current Organizations database name, and the database username and password granted permissions to the Organizations database. Click on the "Continue" button when finished.
 
-![Screenshot of CORAL Organizations showing successful update up to Version 1.3.1](img/install/installOrganizationsSuccessful.png) 
+[[https://github.com/coral-erm/wiki-images/blob/main/install/installOrganizationsSuccessful.png]]
 
 Step 6: Secure or move the `install` folder under the latest Organizations module to a safer location.
 
@@ -243,15 +242,15 @@ Step 4: Copy the content of the `documents` folder from your Licensing module in
 
 Step 5: Open up a browser and enter the URL pointing to your v.1.4.2 Licensing module followed by `/install/update.php` and hit enter.  You should see the following:
 
-![Screenshot of CORAL Licensing update for Version 1.2](img/install/installLicensingUpdate1.png)
+[[https://github.com/coral-erm/wiki-images/blob/main/install/installLicensingUpdate1.png]]
 
 Step 6: Click the "Run Update 1.2" button.
 
-![Screenshot of CORAL Licensing update for Version 1.3](img/install/installLicensingUpdate2.png)
+[[https://github.com/coral-erm/wiki-images/blob/main/install/installLicensingUpdate2.png]]
 
 Step 7: Click the "Run Update 1.3" button.
 
-![Screenshot of CORAL Licensing showing successful update up to Version 1.3](img/install/installLicensingSuccessful.png)
+[[https://github.com/coral-erm/wiki-images/blob/main/install/installLicensingSuccessful.png]]
 
 Step 8: Since there are no database changes since v.1.3.0, your installation is updated to v.1.4.2. Secure your CORAL installation by moving the latest 1.x `install` folder for your Licensing module to another location.
 
@@ -267,7 +266,7 @@ Step 4: Copy the content of the `documents` folder of your current Management mo
 
 Step 5: Open up a browser and enter the URL pointing to your latest Management module followed by `/install/update.php` and hit Enter. You should see the following and have Management module v1.2.0 installed.
 
-![Screenshot of CORAL Management showing successful update](img/install/installManagementSuccessful.png) 
+[[https://github.com/coral-erm/wiki-images/blob/main/install/installManagementSuccessful.png]] 
 
 Step 6: Secure or move the `install` folder for the latest 1.x Management module to a safer location.
 
@@ -279,23 +278,23 @@ Step 2: Copy the `configuration.ini` file from the `admin` folder of your curren
 
 Step 3: Open up a browser and enter the URL pointing to your latest Usage module followed by `/install/update.php` and then hit Enter. You are on v.1.0.0 and should see the following:
 
-![Screenshot of CORAL Usage module update for Version 1.2](img/install/installUsageUpdate1.png)
+[[https://github.com/coral-erm/wiki-images/blob/main/install/installUsageUpdate1.png]]
 
 Step 4: Next we need to upgrade from v. 1.0.0 to v1.1.  [Download Usage Module v.1.1](https://github.com/ndlibersa/usage/archive/v1.1.zip) and unzip the file into a webserver folder. Or, if you use git, switch to v.1.1. Enter the URL pointing to the v1.1 Usage module followed by `/install/update.php` and hit enter to see the following:
 
-![Screenshot of CORAL Usage module update for Version 1.3](img/install/installUsageUpdate2.png)
+[[https://github.com/coral-erm/wiki-images/blob/main/install/installUsageUpdate2.png]]
 
 Step 5: Click the "Run Update 1.1".
 
-![Screenshot of CORAL Usage module showing successful update](img/install/installUsageSuccessful1.png)
+[[https://github.com/coral-erm/wiki-images/blob/main/install/installUsageSuccessful1.png]]
 
 Step 6: Now switch back to the v1.2.1 `update.php` file. Enter the URL pointing to your latest Usage module followed by `/install/update.php` and hit Enter.
 
-![Screenshot of CORAL Usage module update for Version 1.2](img/install/installUsageUpdate3.png)
+[[https://github.com/coral-erm/wiki-images/blob/main/install/installUsageUpdate3.png]]
 
 Step 7: Click the "Run Update 1.2" button. You should see the following and have v.1.2.1 installed.
 
-![Screenshot of CORAL Usage module showing successful update](img/install/installUsageSuccessful2.png)
+[[https://github.com/coral-erm/wiki-images/blob/main/install/installUsageSuccessful2.png]]
 
 Step 8: Secure or move the install folder for the latest 1.x Usage module to a safer location.
 
@@ -345,13 +344,13 @@ As long as your Apache server is setup to read by default the `index.php` file, 
 
 You should see the following:
 
-![Screenshot of Pre-installation Check](img/install/installUpgradePreviousVersion.png)
+[[https://github.com/coral-erm/wiki-images/blob/main/install/installUpgradePreviousVersion.png]]
 
 Step 13: Click the "CORAL ALREADY INSTALLED (UPGRADE/REPAIR)" button. 
 
 Following this, you should see the unified installer modules to use list:  
 
-![Screenshot of Unified Installer](img/install/installUnifiedInstaller.png)
+[[https://github.com/coral-erm/wiki-images/blob/main/install/installUnifiedInstaller.png]]
 
 Step 14: All the modules are selected by default. De-select any modules not required for your installation and then click the "Continue Installing" button. Remember you should only be selecting modules that you modified the `configuration.ini` for according to Step 12.
 
@@ -359,16 +358,16 @@ Step 15: Follow the instructions for any messages received.
 
 For example, you may receive a message asking to change the folder and file permissions, similar to the following:
 
-![Screenshot of Instructions for using chmod command to change file and folder permissions](img/install/installUpgradeFilePermissions.png)
+[[https://github.com/coral-erm/wiki-images/blob/main/install/installUpgradeFilePermissions.png]]
 
 Update the appropriate permissions on your folders and then proceed with the installation by clicking on "TRY AGAIN."
 
 You should receive the following:
 
-![Screenshot of Instructions to protect your configuration.ini file](img/install/installCheckingProtectedFiles.png)
+[[https://github.com/coral-erm/wiki-images/blob/main/install/installCheckingProtectedFiles.png]]
 
 Again, update your permissions to lock your `configuration.ini` file again and click on "TRY AGAIN."
 
 Once finished, you should see the successfully upgraded CORAL 3.0 message before being redirected to the CORAL homepage.
 
-![Screenshot of Successful Upgrade](img/install/installUpgradeSuccessful.png)
+[[https://github.com/coral-erm/wiki-images/blob/main/install/installUpgradeSuccessful.png]]
