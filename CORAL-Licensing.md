@@ -33,8 +33,7 @@ the top of each page.
 
 #### Home
 
-![image of home screen for Licensing modules.  Search features are on the left and a table of licenses on the right.](img/licensing/licensingHome.png)
-
+[[https://github.com/coral-erm/wiki-images/blob/main/licensing/licensingHome.png]]
 
 The home screen contains a search on the left and a list of license records on the right. The search runs against the following fields: license name, publisher/provider, consortium, license status, document type, and expression type.   
 
@@ -42,7 +41,7 @@ The home screen contains a search on the left and a list of license records on t
 
 Select *New License* from the main navigation to begin adding new licensing records.  This will open the License pop-up window. 
 
-![screenshot of Add License form. There are three fields.](img/licensing/licensingAddNewLicense.png)
+[[https://github.com/coral-erm/wiki-images/blob/main/licensing/licensingAddNewLicense.png]]
 
 - **License Name:** Name of the license record. A license record can group together all licenses that are either related to each other or related to the same resource. If you have licensed a package of electronic journals from Springer and have over the years collected several licenses and amendments for that package, you can place all of those documents on the same license record.  Then, you need to give the license record a name which gives some indication as to the documents found on that record. In this example ‘Springer Online Journals’ may be a valid license name. If you have license documents for Springer eBooks, you can rename the license to something like 'Springer Online Products'
 
@@ -54,7 +53,8 @@ Select *New License* from the main navigation to begin adding new licensing reco
 
 #### Adding / Editing New License Record
 
-![screenshot of the License Record.](img/licensing/licensingLicenseRecord.png)
+[[https://github.com/coral-erm/wiki-images/blob/main/licensing/licensingLicenseRecord.png]]
+
 Here is a license record which has been created for
 'Cambridge University Press Online Journals'. To the right of the
 license name are the options to remove the license or to edit the
@@ -96,7 +96,7 @@ document. Select *Upload New Document* to begin.
 
 The *Upload New Document* link opens the window in the below screenshot. Here you can fill out the initial details of the document and upload the actual file. Document Name is the only required field.
 
-![screenshot of Document Upload form.  There are 6 fields.](img/licensing/licensingUploadNewDocument.png)
+[[https://github.com/coral-erm/wiki-images/blob/main/licensing/licensingUploadNewDocument.png]]
 
 - **Effective date:**  The effective date of the agreement, if identified and available.
  
@@ -132,7 +132,8 @@ record.
 
 ##### Adding Expressions
 The *Add New Expression* link opens a pop-up window, where you can add expressions for the documents that have been previously loaded.
-![screenshot of the Expressions form.  There are 3 fields.](img/licensing/licensingAddNewExpression.png)
+
+[[https://github.com/coral-erm/wiki-images/blob/main/licensing/licensingAddNewExpression.png]]
 
 - **Document:** The document name for which you want to add a new expression. The drop-down is pre-populated from the existing document names in the specific license record. This is a required field.
  
