@@ -1,5 +1,5 @@
 ### Installation 
-Installation can occur in one of two ways – either through the web installation script or manually. For a manual installation see [[Installing CORAL Manually](https://github.com/coral-erm/coral/wiki/Installing-CORAL-Manually)]. The web 
+Installation can occur in one of two ways – either through the web installation script or manually. For a manual installation see Installing CORAL Manually (https://github.com/coral-erm/coral/wiki/Installing-CORAL-Manually)]. The web 
 installation will provide advantages over manual installation because it will check MySQL privileges and PHP version and directory permissions.
 
 #### Software Requirements
@@ -332,7 +332,7 @@ The following is a list of modules applicable:
 
 - Usage
 
-Note: If you want to add a new module to the upgrade, create a new `configuration.ini` under the module's respective `/admin` folder. Fill out the appropriate settings, such as the CORAL MySQL login info, module database names, URLs, etc. For a more in-depth description of the `configuration.ini` settings, see [Installing CORAL Manually](http://docs.coral-erm.org/en/latest/manual.html)
+Note: If you want to add a new module to the upgrade, create a new `configuration.ini` under the module's respective `/admin` folder. Fill out the appropriate settings, such as the CORAL MySQL login info, module database names, URLs, etc. For a more in-depth description of the `configuration.ini` settings, see Installing CORAL Manually (https://github.com/coral-erm/coral/wiki/Installing-CORAL-Manually)](http://docs.coral-erm.org/en/latest/manual.html)
 
 When finished updating the `configuration.ini` file under all the applicable `/admin` module folders for the new version of CORAL, you are ready to start the unified installer script.
 
