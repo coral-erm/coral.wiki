@@ -14,7 +14,6 @@ You can find additional information on the project website (http://coral-erm.org
 * [Licensing Module Help](https://github.com/coral-erm/coral/wiki/CORAL-Licensing)
 * [Usage Statistics Module Help](https://github.com/coral-erm/coral/wiki/CORAL-Usage-Statistics)
 * [Using EBSCO’s Knowledge Base with CORAL](https://github.com/coral-erm/coral/wiki/Using-EBSCO's-Knowledge-Base-with-CORAL)
-* [Translation for CORAL](https://github.com/coral-erm/coral/wiki/Translation-for-CORAL)
 * [Glossary](https://github.com/coral-erm/coral/wiki/Glossary) 
 
 ## Technical documentation
@@ -25,7 +24,7 @@ You can find additional information on the project website (http://coral-erm.org
 ## Technical documentation for developers
 * [CORAL coding guideline](https://github.com/Coral-erm/Coral/wiki/Coding-guidelines)
 * [Releasing a new version](https://github.com/Coral-erm/Coral/wiki/Releasing-a-New-Version-of-a-Module) 
-* Translation/translating: https://github.com/Coral-erm/Coral/wiki/Translation-of-ERMS-CORAL
+* [Translation for CORAL](https://github.com/coral-erm/coral/wiki/Translation-for-CORAL)
 
 ## Various
 * Glossary: https://github.com/Coral-erm/Coral/wiki/Glossary-of-Terms-and-Fields
