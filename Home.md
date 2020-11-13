@@ -1,5 +1,7 @@
 Welcome to the CORAL-Main wiki!
 
+![CORAL logo](http://coral-erm.org/wp-content/uploads/2015/07/coral.png)
+
 You can find additional information on the project website (http://coral-erm.org/).
 
 ## The team
