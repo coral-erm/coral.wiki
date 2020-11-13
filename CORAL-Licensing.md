@@ -188,7 +188,7 @@ Using this tab it is possible to relate a specific license to the covered journa
 
 In this example, the Cambridge University Press License Agreement is being associated with the 'Cambridge University Press Journals Complete' target in SFX ('Cambridge University Press Journals Complete' is the SFX target public name). This SFX – License connection allows for the delivery of license terms through the SFX menu as detailed in the Terms Tool User Guide. This tab is meant to be used in conjunction with the Terms Tool and can be disabled for those who do not wish to use it.
 
-For more information on the Terms Tool, go to the [Terms Tool documentation](http://docs.coral-erm.org/en/latest/terms.html).  
+For more information on the Terms Tool, go to the [Terms Tool documentation](https://github.com/coral-erm/coral/wiki/CORAL-Terms-Tool). 
 
 #### Attachments
 
