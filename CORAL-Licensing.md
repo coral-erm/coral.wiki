@@ -161,12 +161,12 @@ The *Add/view Display Notes* link opens a window which allows you to enter multi
 through this same window. 
 
 
-![screenshot of internal notes window](img/licensing/licensingViewEditInternalNotes.png)
+[[https://github.com/coral-erm/wiki-images/blob/main/licensing/licensingViewEditInternalNotes.png]]
 
 
 In the below example, the Interlibrary Loan expression type has been set to use Display Notes and as such the expression is presented with an additional checkbox to the left of the Document Text. 
 
-![[screenshot of display notes window](img/licensing/licensingInternalversusDisplayNote.png)
+[[https://github.com/coral-erm/wiki-images/blob/main/licensing/licensingInternalversusDisplayNote.png]]
 
 Internal Notes do not receive this checkbox. When the licensing librarian or other
 appropriate personnel has finished editing the expression
@@ -179,11 +179,11 @@ finished and it makes the expression available through the Terms Tool. An email 
 Once the expressions or terms of the license are known, the next
 question to ask is ‘Which journals are covered by these terms?’.
 
-That’s where the *Terms Tool* tab comes into play. The Terms Tool works with the SFX, and EBSCO link resolvers with potentially options for integration with Ex Libris Serials Solutions.   
+That’s where the *Terms Tool* tab comes into play. The Terms Tool works with the SFX, Ex Libris and EBSCO link resolvers. 
 
 Using this tab it is possible to relate a specific license to the covered journals in a specific SFX target or package. 
 
-![screenshot of display notes window](img/licensing/licensingTermsTool.png)
+[[https://github.com/coral-erm/wiki-images/blob/main/licensing/licensingTermsTool.png]]
 
 
 In this example, the Cambridge University Press License Agreement is being associated with the 'Cambridge University Press Journals Complete' target in SFX ('Cambridge University Press Journals Complete' is the SFX target public name). This SFX – License connection allows for the delivery of license terms through the SFX menu as detailed in the Terms Tool User Guide. This tab is meant to be used in conjunction with the Terms Tool and can be disabled for those who do not wish to use it.
@@ -198,7 +198,7 @@ correspondence are two that may be the most common. The Attachments
 tab allows you to upload these additional documents to the license
 record. 
 
-![screen shot of attachments tab.](img/licensing/licensingAttachments.png)
+[[https://github.com/coral-erm/wiki-images/blob/main/licensing/licensingAttachments.png]]
 
 The date field is not automatically entered by the system. The intention of the date field was to be the date the
 attached document was received but since the date is manually chosen
@@ -207,7 +207,7 @@ open the uploaded file.
 
 #### Licenses in Progress
 
-![screenshot of Licenses in progress section.  There is a table of licenses in progress.](img/licensing/licensingLicensesinProgress.png)
+[[https://github.com/coral-erm/wiki-images/blob/main/licensing/licensingLicensesinProgress.png]]
 
 The *Licenses in Progress* page will show the licenses that are not
 yet complete. It is intended to be used by the licensing staff as a
@@ -224,7 +224,7 @@ view. The *Limit by Expression Type* dropdown allows the user to
 select from among all defined expression types. 
 
 
-![screenshot of expression comparison section](img/licensing/licensingExpressionComparison.png)
+[[https://github.com/coral-erm/wiki-images/blob/main/licensing/licensingExpressionComparison.png]]
 
 This allows licensing or relevant personnel to compare language for each expression type across all documents. It could be an immensely powerful tool when attempting to
 come up with recommended language during negotiations. The user may
@@ -239,7 +239,7 @@ particular page may be information overload.
 #### ONIX-PL File Import
 
 
-![screenshot of ONIX-PL File Import section](img/licensing/licensingONIX-PL.png)
+[[https://github.com/coral-erm/wiki-images/blob/main/licensing/licensingONIX-PL.png]]
 
 You can upload licensing terms using the *ONIX-PL File Import*. ONIX-PL is a standardized XML format used to express license terms.  The upload will create a new licenses with imported documents (in HTML format) and expressions.   You can find such files in [GOKb](http://gokb.org/), an open data platform that provides information about electronic resources.  
 
@@ -252,7 +252,7 @@ Each of these fields can have as many values as needed so that the system can be
 
 *Admin* is also where you will edit and manage user permissions. CORAL Licensing has been built with the ability to limit access to select individuals given the confidential nature of license agreements. Users may not access CORAL Licensing until they are first set up with an account by an administrator. The following figure shows the ‘add new user’ window available from the Admin page.
 
-![screenshot of the add new user window](img/licensing/licensingAddNewUser.png)
+[[https://github.com/coral-erm/wiki-images/blob/main/licensing/licensingAddNewUser.png]]
 
 **Login ID:**  The user’s unique ID.  If you're using your local campus's authentication system, the ID must match what is in there.  See the technical documentation for more
 details on authentication.
