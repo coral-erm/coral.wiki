@@ -10,7 +10,7 @@ direct access to CORAL Licensing. The tool allows authorized users to retrieve l
 
 The process of using the Terms Tool begins with the license record within [CORAL Licensing](http://coral-documentation.readthedocs.io/en/latest/licensing.html). The first step is for the licensing personnel to create a license record with completed expressions as in the following screenshot.
 
-![screenshot of Expressions table.](img/terms/termsCompletedExpressions.png)
+[[https://github.com/coral-erm/wiki-images/blob/main/terms/termsCompletedExpressions.png]]
 
 This license record  shows both the *Coursepacks* and *Interlibrary Loan *expressions for the license agreement titled "Cambridge University Press License Agreement". There are two important items to note about these expressions that directly impact the terms tool:
 
@@ -20,7 +20,7 @@ This license record  shows both the *Coursepacks* and *Interlibrary Loan *expres
  checkbox is selected.
 
 
-![screenshot of the update user information pop-up](img/terms/termsToolEmail.png)
+[[https://github.com/coral-erm/wiki-images/blob/main/terms/termsToolEmail.png]]
 
 ### Mapping License Terms to Resources
 
@@ -28,11 +28,11 @@ At this point there is a completed license record showing the terms for the lice
 
 The task is to identify which journals are covered by the "Cambridge University Press License Agreement" license agreement. This is accomplished by making a connection between the license agreement and the list of journals as entered in the library’s openURL resolver. In this example all of the journals that are covered by the terms of the agreement were activated and entered as a distinct group within the  library’s openURL resolver. 
 
-In SFX for example this is accomplished by  activating all the journals covered by the agreement within the same target. The target is then given a target public name of "Cambridge University Press Journals Complete" (serialsolutions calls this field databaseName). Then within the
+In SFX for example this is accomplished by  activating all the journals covered by the agreement within the same target. The target is then given a target public name of "Cambridge University Press Journals Complete" (SerialSolutions calls this field Database Name). Then within the
 Terms Tool tab of CORAL Licensing the link can be entered between
 the document "Cambridge University Press License Agreement" and the SFX target named "Cambridge University Press Journals Complete". The Terms Tool will now know that all journals available within the "Cambridge University Press Journals Complete" target are covered by the terms of this specific license agreement.
 
-![screenshot of table of terms tool resource links](img/terms/termsResourceLink.PNG)
+[[https://github.com/coral-erm/wiki-images/blob/main/terms/termsResourceLink.PNG]]
 
 The Terms Tool now has the information it needs to operate and can perform the query for license expressions. First the Terms Tool receives an ISSN via the url *https://{server name}/licensing/terms.php?issn={ISSN}*. The Terms Tool sends a query with the provided issn to the library’s openURL link resolver. The openURL link resolver returns an xml reply listing all of the provider names (SFX’s target public name, Ex Libris' Database Name, or EBSCO's equivalent) for the provided ISSN. The Terms Tool queries CORAL Licensing for all license agreements which have been mapped to each provider name and retrieves  all of the associated license terms from the identified license agreements. The terms are then displayed on screen to the user.
 
@@ -40,11 +40,11 @@ The Terms Tool now has the information it needs to operate and can perform the q
 
 The following screenshot shows the Terms Tool display for the journal "American Political Science Review" (issn 0003-0554).  This screenshot is taken from a live in-use terms tool instance that has customized expression types that differentiate between print and electronic.  
 
-![screenshot of terms tool display of links to terms.](img/terms/termsTermsDisplayLinks.png)
+[[https://github.com/coral-erm/wiki-images/blob/main/terms/TermsDisplayLinks.PNG]]
 
-At this point the Terms Tool has already queried both the openURL resolver and then CORAL Licensing and identified that Coursepack, Course Reserves, and Interlibrary Loan terms are available for this journal. The link for Interlibrary Loan leads to the following screenshot.  
+At this point the Terms Tool has already queried both the openURL resolver and then CORAL Licensing and identified that Coursepack, Course Reserves, and Interlibrary Loan terms are available for this journal. Below is a screenshot of the term setup for Interlibrary Loan. 
 
-![screenshot of terms tool display of terms](img/terms/termsTermsDisplay.png)
+[[https://github.com/coral-erm/wiki-images/blob/main/terms/TermsDisplayLinks.PNG]]
 
 And in the above screenshot the user now sees the specific interlibrary loan license terms for this journal. Access to this journal is available via Cambridge University Press and interlibrary loan use is *Not Clear* (note that this is fabricated data).  
 
@@ -53,7 +53,7 @@ The *Display Notes* from the license record detail how the interlibrary loan is 
 The Terms Tool will display terms for all providers when the library does have access through multiple providers.  In this example, access is also provided through Proquest Education Journals.  If no interlibrary loan license terms are available for a provider the Terms Tool will show that as well as in the
 following example:
 
-![screenshot of terms tool display of providers with no entered license terms](img/terms/termsProviderNoTerms.png)
+[[https://github.com/coral-erm/wiki-images/blob/main/terms/termsProviderNoTerms.PNG]]
 
 
 Again, please note that the license terms in these screenshots are all
