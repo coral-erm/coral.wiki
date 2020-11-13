@@ -20,11 +20,11 @@ You can find additional information on the project website (http://coral-erm.org
 ## Technical documentation
 * [CORAL Release Procedure](https://github.com/Coral-erm/Coral/wiki/Translation-of-ERMS-CORAL)
 * [Authentication Module Technical Doc](https://github.com/Coral-erm/Coral/wiki/Authentication-Module-Technical-Documentation)
-* [CORAL Technical Doc](https://github.com/Coral-erm/Coral/wiki/CORAL-Technical-Documentation): 
+* [CORAL Technical Doc](https://github.com/Coral-erm/Coral/wiki/CORAL-Technical-Documentation)
 
 ## Technical documentation for developers
-* Coral coding guidelines: https://github.com/Coral-erm/Coral/wiki/Coding-guidelines
-* Releasing a new version: https://github.com/Coral-erm/Coral/wiki/Releasing-a-New-Version-of-a-Module
+* [CORAL coding guideline](https://github.com/Coral-erm/Coral/wiki/Coding-guidelines)
+* [Releasing a new version](https://github.com/Coral-erm/Coral/wiki/Releasing-a-New-Version-of-a-Module) 
 * Translation/translating: https://github.com/Coral-erm/Coral/wiki/Translation-of-ERMS-CORAL
 
 ## Various
