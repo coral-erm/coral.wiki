@@ -268,7 +268,6 @@ details on authentication.
 - Restricted users can view all license information but are not allowed access to the uploaded documents nor access the actual license agreements that have been uploaded to the system.  
   
 
-**Terms Tool Email:** Enter email address if you wish the user to
+**Terms Tool Email:** Enter the email address if you wish the user to
 receive email notification when the terms tool box is checked for a
-given expression. Leave this blank for all others.
-
+given expression. 
