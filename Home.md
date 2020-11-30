@@ -29,6 +29,5 @@ You can find additional information on the project website (http://coral-erm.org
 ## Various
 * [Glossary](https://github.com/Coral-erm/Coral/wiki/Glossary-of-Terms-and-Fields)
 * [Import Tool](https://github.com/Coral-erm/Coral/wiki/Import-tool)
-* [FAQ](https://github.com/Coral-erm/Coral/wiki/FAQ(Frequently-Asked-Questions)
-
+* [FAQ](https://github.com/coral-erm/coral/wiki/FAQ-(Frequently-Asked-Questions)
 Please use the **"Pages" menu** to find other information/pages.
