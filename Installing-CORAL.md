@@ -21,7 +21,7 @@ CORAL 3.0 requires the following:
 
 #### Installing CORAL 2.1 
 
-See [Installing CORAL 2.0.1 Documentation](http://docs.coral-erm.org/en/2.0.1/install.html).
+See [Installing CORAL 2.0.1 Documentation](https://github.com/coral-erm/coral/wiki/Installing-CORAL-2.0.1-Documentation).
 
 #### Installing CORAL 3.0
 
