@@ -22,13 +22,13 @@ You can find additional information on the project website (http://coral-erm.org
 * [CORAL Technical Doc](https://github.com/Coral-erm/Coral/wiki/CORAL-Technical-Documentation)
 
 ## Technical documentation for developers
-* [CORAL coding guideline](https://github.com/Coral-erm/Coral/wiki/Coding-guidelines)
+* [CORAL coding guidelines](https://github.com/Coral-erm/Coral/wiki/Coding-guidelines)
 * [Releasing a new version](https://github.com/Coral-erm/Coral/wiki/Releasing-a-New-Version-of-a-Module) 
 * [Translation for CORAL](https://github.com/coral-erm/coral/wiki/Translation-for-CORAL)
 
 ## Various
-* Glossary: https://github.com/Coral-erm/Coral/wiki/Glossary-of-Terms-and-Fields
-* Import Tool: https://github.com/Coral-erm/Coral/wiki/Import-tool
-* FAQ: https://github.com/Coral-erm/Coral/wiki/FAQ-(Frequently-Asked-Questions)
+* [Glossary](https://github.com/Coral-erm/Coral/wiki/Glossary-of-Terms-and-Fields)
+* [Import Tool](https://github.com/Coral-erm/Coral/wiki/Import-tool)
+* [FAQ](https://github.com/Coral-erm/Coral/wiki/FAQ-(Frequently-Asked-Questions)
 
 Please use the **"Pages" menu** to find other informations/pages.
