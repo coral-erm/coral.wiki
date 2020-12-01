@@ -21,6 +21,8 @@ Affiliate Members:
 * Eric VanGorden, EBSCO (Product Manager)
 
 Past members:
+* Ben Heet, University of Note Dame (Original CORAL Project Manager, Founder of Steering Committee, Electronic Resources Librarian)
+* Robin Schaaf, University of Notre Dame (Original CORAL Developer, Sr. User Experience Analyst)
 * Scott Vieira, Rice University (Past Chair of Web Committee, Electronic Resources Librarian)
 * Remington Steed, Calvin College (Developer)
 * Mang Sun, Rice University (Systems Librarian)
