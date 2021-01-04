@@ -18,7 +18,7 @@ Affiliate Members:
 * Paul Poulain, BibLibre
 * Matthias Meusburger, BibLibre (Developer)
 * Andy Panayiotou, SirsiDynix (Product Manager)
-* Eric VanGorden, EBSCO (Product Manager)
+
 
 Past members:
 * Ben Heet, University of Note Dame (Original CORAL Project Manager, Founder of Steering Committee, Electronic Resources Librarian)
