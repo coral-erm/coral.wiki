@@ -17,7 +17,7 @@ You can find additional information on the project website (http://coral-erm.org
 * [Glossary](https://github.com/coral-erm/coral/wiki/Glossary) 
 
 ## Technical documentation
-* [CORAL Release Procedure](https://github.com/Coral-erm/Coral/wiki/Translation-of-ERMS-CORAL)
+* [CORAL Release Procedure](https://github.com/coral-erm/coral/wiki/CORAL-Release-Procedure)
 * [Authentication Module Technical Doc](https://github.com/Coral-erm/Coral/wiki/Authentication-Module-Technical-Documentation)
 * [CORAL Technical Doc](https://github.com/Coral-erm/Coral/wiki/CORAL-Technical-Documentation)
 
