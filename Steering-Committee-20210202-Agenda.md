@@ -1,0 +1,1 @@
+1. Feature request - cost formula: Issue #411, [pull request #522](https://github.com/coral-erm/coral/pull/522)
