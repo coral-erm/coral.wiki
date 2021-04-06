@@ -16,6 +16,7 @@ We also discussed a few other things related to the virtual event:
 * If we were to record the sessions, we may need to get presenters' permission. 
 * Session length: 30 minutes session and lightning sessions (10-15 minutes), leave out time for questions, no concurrent sessions
 * Offer both pre-recorded sessions and live sessions
+* The planning subgroup including LC, EH, SD, TK and XS will meet on April 20 11am-12pm EST to further discuss the event. 
 
 ### Discuss managing issues on Github
-XS brought this up to the group that there are over one hundred open issues on Github now. Some issues are created by SC members and other are created by the community. We need to come up with a plan to manage the issues. XS will send out a call for volunteers to tackle this. 
+XS brought this up to the group that there are over one hundred open issues on Github now. Some issues are created by SC members and other are created by the community. We need to come up with a plan to manage the issues. XS will send out a call for volunteers to tackle this. We'll continue the discussion at future SC meetings. 
