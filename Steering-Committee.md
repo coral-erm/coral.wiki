@@ -18,6 +18,7 @@ Affiliate Members:
 * Paul Poulain, BibLibre
 * Matthias Meusburger, BibLibre (Developer)
 * Andy Panayiotou, SirsiDynix (Product Manager)
+* Jennifer Weston, Equinox (Product and Education Specialist)
 
 
 Past members:
