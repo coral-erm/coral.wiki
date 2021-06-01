@@ -12,13 +12,13 @@ Nathan informed the group he had accepted a promotion at Anglia Ruskin Universit
 The group congratulated Nathan for the promotion and thanked him for his contribution to the CORAL community. 
 
 ## JQuery updates
-Mike updated the group with his findings on JQuery use in CORAL. There are several versions of jquery in various CORAL module/interfaces. This is to our benefit as we should be able to focus on one interface at a time and tackle them one by one. The biggest issue is finding a good replacement to work with various plugins. Thickbox which coral is using now uses outdated jquery and the it has not been updated over time. Needed to find an good option equivalent to Thickbox. 
+Mike updated the group with his findings on JQuery use in CORAL. There are several versions of JQuery in various CORAL modules/interfaces. This is to our benefit as we should be able to focus on one interface at a time and tackle them one by one. The biggest issue is finding a good replacement to work with various plugins. Thickbox which coral is using now uses outdated JQuery and the it has not been updated over time. Needed to find an good option equivalent to Thickbox. 
 
 * Mike will look for one that works best. 
 
-Mike provided an efforts estimate: if done slowly and steadiely, it'll take probably one week per module/interface. It's definitely doable. 
+Mike provided an efforts estimate: if done slowly and steadily, it'll take probably one week per module/interface. It's definitely doable. 
 
-Yan brought up the development resources. Lisa shared they'll talk to their development team about their development resources with a given timeline. The group felt the remaining 2021 calendar year or early 2022 is reasonable. Yan also shared that she's in touch with Biblibri and see if they have development resources. She'll update the group once she hear more about this. 
+Yan brought up the discussion for development resources. Lisa shared they'll talk to their development team about their development resources with a given timeline. The group felt the remaining 2021 calendar year or early 2022 is reasonable. Yan also shared that she's in touch with Biblibre and see if they have development resources. She'll update the group once she hear more about this. 
 
 The group also briefly touched on a possible strategy for JQuery updates. Mike commented from a developer's perspective, he would recommend starting with a simple interface, but he also sees the benefit of starting with a most heavy-use module. We'll have more discussion on this at a future meeting once we figure out the development resources. 
 
