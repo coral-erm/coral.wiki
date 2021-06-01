@@ -9,7 +9,7 @@ The group also discussed where to host the slides and the recordings. Lisa comme
 
 ## Nathan leaving SC
 Nathan informed the group he had accepted a promotion at Anglia Ruskin University and will be leaving the University of Greenwich on the 18th June 2021. His new title is Head of Content Delivery and Discovery and he will start at ARU on the 1st July. As Anglia Ruskin University are not Sirsi Dynix customers / CORAL eRM users - he will need to step down from the steering group. His colleague, Nadine Edwards who is Collections Manager at the University of Greenwich, will be joining the Steering Group. Yan had sent meeting invite to Nadine for future SC meetings. 
-The group congratulated Nathan for the promotion and thanks him for his contribution to the CORAL community. 
+The group congratulated Nathan for the promotion and thanked him for his contribution to the CORAL community. 
 
 ## JQuery updates
 Mike updated the group with his findings on JQuery use in CORAL. There are several versions of jquery in various CORAL module/interfaces. This is to our benefit as we should be able to focus on one interface at a time and tackle them one by one. The biggest issue is finding a good replacement to work with various plugins. Thickbox which coral is using now uses outdated jquery and the it has not been updated over time. Needed to find an good option equivalent to Thickbox. 
