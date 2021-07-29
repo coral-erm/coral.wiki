@@ -1,0 +1,1 @@
+1. CORAL JQuery upgrade (Mike/Equinox)
