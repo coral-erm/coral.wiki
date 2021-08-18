@@ -13,3 +13,5 @@
 * Based on survey results indicating an interest in sharing among attendees at next CORAL Summit, Yan will check with Equinox about the use of platform that will allow this interaction among attendees and presenters
 
 * Survey also suggested adding closed captioning or provide live captioning for the Summit. Yan will check Equinox about accessibility features in Goto meetings. 
+
+* Overall, positive feedback from summit participants. 
