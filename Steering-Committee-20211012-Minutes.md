@@ -1,6 +1,6 @@
 1. JQuery update (Mike)
 
-Mike (Equinox) reported that the jQuery upgrade has been completed in the Licensing module. Sarah from Texas A&M will work with developers to run the new version on a CORAL test server maintained at their institution. The committee discussed option to host code on CDN (Content Delivery Network) or store code in the repository. It was decided that hosting the code offered conveniences namely better security, potential for new versions to be pushed out to CORAL users and continued support for best practice updating JQuery. Equinox developers will begin jQuery work on Resources module followed by other modules in the next two months. 
+Mike (Equinox) reported that the jQuery upgrade has been completed in the Licensing module. Sarah from Texas A&M will work with developers to run the new version on a CORAL test server maintained at their institution. The committee discussed option to host code on CDN (Content Delivery Network) or store code in the repository. It was decided that hosting the code offered conveniences namely better security, potential for new versions to be pushed out to CORAL users and continued support for best practices updating jQuery. Equinox developers will begin jQuery work on Resources module followed by other modules in the next two months. 
 
 2. PHP 8.x compatibility and MySQL10 #688 (Andy) 
 
