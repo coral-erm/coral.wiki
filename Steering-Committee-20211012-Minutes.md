@@ -8,7 +8,7 @@ Brief report provided by Yan as Andy was not present. The committee determined t
 
 3. CORAL listserv hosting
 
-Biblibre is no longer on SC. SC needs to decide what to do with CORAL listserv hosting. Yan will reach out to Biblibre to inquire about number of users in the CORAL listserv community. She will see about reviving the CORAL Slack channel as a replacement. Mike (Equinox) can assist with options for archiving the Mailman list. 
+Biblibre is no longer on SC. SC needs to decide what to do with CORAL listserv hosting. Yan will reach out to Biblibre to inquire about number of users in the CORAL listserv community. She will see about reviving the CORAL Slack channel as a replacement. Mike (Equinox) can assist with options for the Mailman list if needed. 
 
 4. Updates from members
 
