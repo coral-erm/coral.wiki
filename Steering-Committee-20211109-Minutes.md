@@ -1,0 +1,2 @@
+1. Emma Shawn from Greenwich Unv. will join SC from now on. She's been added to the meeting invites. She'll join us at a future meeting. 
+2. PHP 8.0 compatibility: pull request [#691](https://github.com/coral-erm/coral/pull/691) was sent via listserv; SC need to review the pull request. Will discuss it at the Dec. meeting.  
