@@ -16,8 +16,11 @@ CORAL 3.0 requires the following:
 > 
 > Server space required 2 CPUs, 20GB of disk, and 2GB of RAM 
 
-**Note:** There are known issues with MySQL 5.7 and CORAL 3.0 (see [Issue #445](https://github.com/coral-erm/coral/issues/445)).  In order to use CORAL 3.0 with MySQL 5.7 you must disable the `ONLY_FULL_GROUP_BY ` option in MYSQL.  For help with this, see Stack Overflow for command line and phpMyAdmin instructions at [https://stackoverflow.com/a/36033983/4100024](https://stackoverflow.com/a/36033983/4100024).  The CORAL Steering Committee is prioritizing a fix for this in the CORAL 3.1 release.
+**Note:** There are known issues with MySQL 5.7 and CORAL 3.0 (see [Issue #445](https://github.com/coral-erm/coral/issues/445)).  In order to use CORAL 3.0 with MySQL 5.7 you must disable the `ONLY_FULL_GROUP_BY ` option in MYSQL.  For help with this, see Stack Overflow for command line and phpMyAdmin instructions at [https://stackoverflow.com/a/36033983/4100024](https://stackoverflow.com/a/36033983/4100024).  The CORAL Steering Committee is prioritizing a fix for this in the CORAL 3.1 release. There is also a known issue with CORAL and PHP 7.2. Fatal error: Cannot use 'Object' as class name as it is reserved in C:\xampp\htdocs\coral\resources\admin\classes\common\Object.php on line 20. A fix can be found here:
 
+This seems to be caused by PHP 7.2 changing the word "object" to a fully reserved classname, as explained here:
+
+https://wiki.php.net/rfc/object-typehint
 
 #### Installing CORAL 2.1 
 
