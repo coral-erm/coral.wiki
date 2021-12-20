@@ -5,7 +5,7 @@ The steering committee consists of the individuals and libraries that have decid
 ### Who is on the committee?
 
 Current members: [as of 7/24/2020]
-* **Xiaoyan Song**, North Carolina State University (Chair of Steering Committee, Electronic Resources Librarian)
+* Xiaoyan Song, North Carolina State University (Chair of Steering Committee, Electronic Resources Librarian)
 * Tommy Keswick, CalTech (Digital Technologies Development Librarian)
 * Michael Reese, East Carolina University (Lead Developer)
 * Rebecca Tatterson, East Carolina University (Electronic Resources Librarian)
