@@ -5,18 +5,16 @@ The steering committee consists of the individuals and libraries that have decid
 ### Who is on the committee?
 
 Current members: [as of 7/24/2020]
+
 * Xiaoyan Song, North Carolina State University (Chair of Steering Committee, Electronic Resources Librarian)
-* Tommy Keswick, CalTech (Digital Technologies Development Librarian)
 * Michael Reese, East Carolina University (Lead Developer)
 * Rebecca Tatterson, East Carolina University (Electronic Resources Librarian)
-* Eric Hartnett, Texas A&M (Electronic Resources Librarian)
+* Sarah Dennis, Texas A&M (Electronic Resources Librarian)
 * Doug Hahn, Texas A&M (Developer)
-* Nathan Newey, Stockwell Street Library, University of Greenwich (Collections Services Librarian)
+* Nadine Edwards, Stockwell Street Library, University of Greenwich (Collections Manager)
 
 Affiliate Members:
 
-* Paul Poulain, BibLibre
-* Matthias Meusburger, BibLibre (Developer)
 * Andy Panayiotou, SirsiDynix (Product Manager)
 * Lisa Carlucci, Equinox Open Library Initiative (Executive Director)
 
@@ -31,6 +29,12 @@ Past members:
 * Emma Cryer, Duke Medical Center Library (Associate Director)
 * Steve Oberg, Wheaton College (Past Chair of Steering Committee, Assistant Professor of Library Science)
 * Jeffrey Mudge, Wheaton College (Developer)
+* Eric Hartnett Texas A&M (Electronic Resources Librarian)
+* Tommy Keswick, CalTech (Digital Technologies Development Librarian)
+* Paul Poulain, BibLibre
+* Matthias Meusburger, BibLibre (Developer)
+
+
 
 Anyone with a desire to contribute, and the time to do so, is welcome to join. Just [email the Admin List](mailto:coral-admin@lists.coral-erm.org) and express your interest!
 
