@@ -1,6 +1,6 @@
 1. Two new SC members approved
 
-2. Review feedback and data from CORAL Online Summit
+2. Review feedback from CORAL Online Summit
 
 3. Github issue Nothing happens when clicking the button to add parents in Resources module
 
