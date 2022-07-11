@@ -1,6 +1,7 @@
 Agendas and Minutes for meetings of the CORAL Steering Committee.
 
 ## Meetings
+* 2022-7-12: [[Agenda|Steering Committee 20220712 Agenda]] [[Minutes|Steering Committee 20220712 Minutes]]
 * 2022-6-21: [[Agenda|Steering Committee 20220621 Agenda]] [[Minutes|Steering Committee 20220621 Minutes]]
 * 2022-5-10: [[Agenda|Steering Committee 20220510 Agenda]] [[Minutes|Steering Committee 20220510 Minutes]]
 * 2022-4-7: [[Agenda|Steering Committee 20220407 Agenda]] [[Minutes|Steering Committee 20220407 Minutes]]
