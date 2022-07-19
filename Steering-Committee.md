@@ -4,14 +4,15 @@ The steering committee consists of the individuals and libraries that have decid
 
 ### Who is on the committee?
 
-Current members: [as of 7/24/2020]
+Current members: [as of 7/19/2022]
 
-* Xiaoyan Song, North Carolina State University (Chair of Steering Committee, Electronic Resources Librarian)
-* Michael Reese, East Carolina University (Lead Developer)
-* Rebecca Tatterson, East Carolina University (Electronic Resources Librarian)
-* Sarah Dennis, Texas A&M (Electronic Resources Librarian)
-* Doug Hahn, Texas A&M (Developer)
+* Xiaoyan Song, Chair of Steering Committee, North Carolina State University (Electronic Resources Librarian)
 * Nadine Edwards, Stockwell Street Library, University of Greenwich (Collections Manager)
+* Doug Hahn, Texas A&M (Developer)
+* Jon McGowan, British Library (System Librarian)
+* Michael Reese, East Carolina University (Lead Developer)
+* Tim Streasick, University of Michigan - Dearborn (Electronic Resources Librarian)
+* Rebecca Tatterson, East Carolina University (Electronic Resources Librarian)
 
 Affiliate Members:
 
@@ -34,8 +35,6 @@ Past members:
 * Tommy Keswick, CalTech (Digital Technologies Development Librarian)
 * Paul Poulain, BibLibre
 * Matthias Meusburger, BibLibre (Developer)
-
-
 
 Anyone with a desire to contribute, and the time to do so, is welcome to join. Just [email the Admin List](mailto:coral-admin@lists.coral-erm.org) and express your interest!
 
