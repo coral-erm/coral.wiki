@@ -25,16 +25,17 @@ Demo could be recording for sharing with potential new developers
 
 **November Goal:**  We will have a new release and a docker for development testing
 
-**Documentation and Tutorial Project**
+**Documentation and Tutorial Project:**
 Rebecca is leading this effort
 Vimeo Account is now established (thanks to Yan & NCSU)
-Next Steps:
-Video creation
-Look at list of feedback suggestions
-Expect list of video content needs to be shared to ask for volunteers
-Jennifer will categorize current list and update steering committee
 
-**Security Update**
+Next Steps:
+* Video creation
+* Look at list of feedback suggestions
+* Expect list of video content needs to be shared to ask for volunteers
+* Jennifer will categorize current list and update steering committee
+
+**Security Update:**
 Andy: Confirmed vulnerable code is not on production and alerts have been dismissed in github – not an ongoing concern
 Response from Andy’s system security contact: "I checked the dependabot alerts and all the packages are dev dependencies that are used during running the unit tests. I checked the installation instructions and reviewed a production installation to confirm that those packages are not present on production systems. Action taken: alerts dismissed on github with this explanation as the vulnerable code isn't used as part of the Coral system." 
 Reviewed dependabot alerts during meeting
