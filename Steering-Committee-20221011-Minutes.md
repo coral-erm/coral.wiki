@@ -1,6 +1,6 @@
 Attendance: McGowan, Panayiotou, Rylander, Song, Tatterson
 
-**CORAL docker update/demo**: Mike Rylander: Docker demo not ready. jQuery pull request is almost ready and Mike will be creating on Github. 
+**CORAL docker update/demo**: Mike Rylander: Docker demo not ready. jQuery pull request is almost ready and Mike will be creating a pull request on Github. 
 
 Discussion about Jon’s students: these are post-grad students (coders) who want project work to add to their portfolios. They have knowledge that could assist in writing schemas and modules. Andy mentioned development work is available but they might need training. Students will need to have an understanding of PHP and MySQL. Who will mentor? Jon will schedule a meeting with students’ professor and include Yan, Andy and Mike to get more information and find out how they can be involved with CORAL.
 
