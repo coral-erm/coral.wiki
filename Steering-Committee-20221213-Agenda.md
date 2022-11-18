@@ -1,3 +1,3 @@
-1. Godaddy domain subscription
-2. Release update
-3. Tutorial update
+1. Godaddy domain subscription (Yan)
+2. Release update (all)
+3. Tutorial update (Rebecca/Jennifer)
