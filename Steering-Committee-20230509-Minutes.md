@@ -4,7 +4,7 @@ Andy/SirsiDynix's developer is working on CORAL now. Mike/Equinox planned to wor
 
 # SC Chair
 
-Yan will step down as SC Chair due to her job change. June will be her last SC meeting. Any ERLs serving on CORAL SC can be nominated by the group or self nominate for the chair role. 
+Yan will step down as SC Chair due to her job change. June will be her last SC meeting. Any ERLs serving on CORAL SC can be nominated by the group or self nominate for the chair role. Their will be voting among SC for nominated candidates. 
 
 # Other updates
 
