@@ -1,2 +1,3 @@
-1. CORAL SC leadership update
-2. New release update
+1. CORAL budget update
+2. CORAL SC leadership update
+3. New release update
