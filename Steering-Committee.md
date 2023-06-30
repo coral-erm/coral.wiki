@@ -7,9 +7,7 @@ The steering committee consists of the individuals and libraries that have decid
 Current members: [as of 7/19/2022]
 
 * Xiaoyan Song, Chair of Steering Committee, North Carolina State University (Electronic Resources Librarian)
-* Nadine Edwards, Stockwell Street Library, University of Greenwich (Collections Manager)
 * Doug Hahn, Texas A&M (Developer)
-* Jon McGowan, British Library (System Librarian)
 * Michael Reese, East Carolina University (Lead Developer)
 * Tim Streasick, University of Michigan - Dearborn (Electronic Resources Librarian)
 * Rebecca Tatterson, East Carolina University (Electronic Resources Librarian)
