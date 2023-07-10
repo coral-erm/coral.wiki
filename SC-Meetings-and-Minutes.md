@@ -1,7 +1,7 @@
 Agendas and Minutes for meetings of the CORAL Steering Committee.
 
 ## Meetings
-* 2023-07-11 [[Agenda Steering Committee 20230711 [Agenda ](https://github.com/coral-erm/coral/wiki/Steering-Committee-2023%E2%80%9007%E2%80%9011-Agenda)[[Minutes|Steering Committee 20230613 Minutes]]
+* 2023-07-11 [[Agenda|Steering Committee 20230711 [Agenda ](https://github.com/coral-erm/coral/wiki/Steering-Committee-2023%E2%80%9007%E2%80%9011-Agenda)[[Minutes|Steering Committee 20230613 Minutes]]
 * 2023-06-13: [[Agenda|Steering Committee 20230613 Agenda]] [[Minutes|Steering Committee 20230613 Minutes]]
 * 2023-05-09: [[Agenda|Steering Committee 20230509 Agenda]] [[Minutes|Steering Committee 20230509 Minutes]]
 * 2023-03-14: [[Agenda|Steering Committee 20230314 Agenda]] [[Minutes|Steering Committee 20230314 Minutes]]
