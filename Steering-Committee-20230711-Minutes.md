@@ -2,7 +2,7 @@
 
 Andy and Mike reported release is ready however there is a known issue with modal displays which we all agreed can be put on hold for now as developer time is not able to be devoted. Group decided the release can go forward. Mike will fix workflow editing bug and Mike and Angela will update the technical documentation to reflect PHP version update and jQuery update. Rebecca will update SUSHI documentation with minor changes. 
 
-# CORAL website
+# CORAL Website
 
 Rebecca will reach out to Yan about server access to coral-erm.org and work with Tim to upgrade to the latest version of WordPress on the website. 
 
