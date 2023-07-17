@@ -14,4 +14,4 @@ Group discussed a date and will plan for November. Angela, Tim and Rebecca will 
 
 # Call for new members
 
-Groups discussed sending out a call for participation in the CORAL Steering Committee and Andy suggested announcing on the SirsiDynix listservs to reach a wider audience of CORAL users. Rebecca will work on distributing a call as well as a call on CORAL’s Slack channel. 
+Group discussed sending out a call for participation in the CORAL Steering Committee and Andy suggested announcing on the SirsiDynix listservs to reach a wider audience of CORAL users. Rebecca will work on distributing a call as well as a call on CORAL’s Slack channel. 
