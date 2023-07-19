@@ -6,11 +6,9 @@ The steering committee consists of the individuals and libraries that have decid
 
 Current members: [as of 7/19/2022]
 
-* Xiaoyan Song, Chair of Steering Committee, North Carolina State University (Electronic Resources Librarian)
-* Doug Hahn, Texas A&M (Developer)
+* Rebecca Tatterson, Chair of Steering Committee, East Carolina University (Electronic Resources Librarian)
 * Michael Reese, East Carolina University (Lead Developer)
 * Tim Streasick, University of Michigan - Dearborn (Electronic Resources Librarian)
-* Rebecca Tatterson, East Carolina University (Electronic Resources Librarian)
 
 Affiliate Members:
 
@@ -20,6 +18,8 @@ Affiliate Members:
 
 
 Past members:
+* Xiaoyan Song, Past Chair of Steering Committee, North Carolina State University (Electronic Resources Librarian)
+* Doug Hahn, Texas A&M (Developer)
 * Ben Heet, University of Note Dame (Original CORAL Project Manager, Founder of Steering Committee, Electronic Resources Librarian)
 * Robin Schaaf, University of Notre Dame (Original CORAL Developer, Sr. User Experience Analyst)
 * Scott Vieira, Rice University (Past Chair of Web Committee, Electronic Resources Librarian)
