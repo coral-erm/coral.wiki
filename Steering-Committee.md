@@ -16,6 +16,7 @@ Affiliate Members:
 * Andy Panayiotou, SirsiDynix (Product Manager)
 * Lisa Carlucci, Equinox Open Library Initiative (Executive Director)
 * Mike Rylander, Equinox Open Library Initiative
+* Angela Kilsdonk, Equinox Open Library Initiative
 
 
 Past members:
