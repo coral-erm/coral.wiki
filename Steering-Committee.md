@@ -20,7 +20,7 @@ Affiliate Members:
 
 
 Past members:
-* Xiaoyan Song, Past Chair of Steering Committee, North Carolina State University (Electronic Resources Librarian)
+* Xiaoyan Song, (Past Chair of Steering Committee, North Carolina State University (Electronic Resources Librarian)
 * Doug Hahn, Texas A&M (Developer)
 * Ben Heet, University of Note Dame (Original CORAL Project Manager, Founder of Steering Committee, Electronic Resources Librarian)
 * Robin Schaaf, University of Notre Dame (Original CORAL Developer, Sr. User Experience Analyst)
