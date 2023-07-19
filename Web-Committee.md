@@ -1,4 +1,4 @@
-### What is the Web Committee?
+### What is the Web Committee? (Inactive)
 
 The web committee consists of the individuals and libraries that have decided to contribute their time to maintaining and improving the coral website. The committee has the authority to plan and manage coral's public web presence. The Steering Committee will offer advice and suggestions as the Web Committee does their work and will be required to sign off on major changes.
 
