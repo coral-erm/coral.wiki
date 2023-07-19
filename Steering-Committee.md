@@ -4,7 +4,7 @@ The steering committee consists of the individuals and libraries that have decid
 
 ### Who is on the committee?
 
-Current members: [as of 7/19/2022]
+Current members: [as of 7/19/2023]
 
 * Rebecca Tatterson, Chair of Steering Committee, East Carolina University (Electronic Resources Librarian)
 * Tim Streasick, Vice-Chair of Steering Committee, University of Michigan - Dearborn (Electronic Resources Librarian)
