@@ -9,6 +9,7 @@ Current members: [as of 7/19/2023]
 * Rebecca Tatterson, Chair of Steering Committee, East Carolina University (Electronic Resources Librarian)
 * Tim Streasick, Vice-Chair of Steering Committee, University of Michigan - Dearborn (Electronic Resources Librarian)
 * Michael Reese, East Carolina University (Lead Developer)
+* Beth Ashmore, North Carolina State University, (Associate Head, Acquisitions and Discovery)
 
 
 Affiliate Members:
