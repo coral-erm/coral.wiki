@@ -7,3 +7,4 @@ Andy reported that he and Randall fixed the workflow editing bug. There remains 
 # CORAL Event
 
 Angela, Beth, Tim and Rebecca met to begin planning for a CORAL community event. Planning is underway for a webinar in November. 
+
