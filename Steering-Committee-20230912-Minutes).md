@@ -6,7 +6,7 @@ Andy and Russell have fixed the workflow bug. Mike and Angela will test and repo
 
 # CORAL event
 
-Rebecca discussed the planning schedule with the SC. SC agreed to hold a CORAL Community gathering in November. SC members will present on workflows and the release a community discussion will follow. The planning committee meets next on 9/21 to confirm a date and the content proposal.  
+Rebecca discussed the planning schedule with the SC. SC agreed to hold a CORAL Community gathering in November. SC members will present on workflows and the release, a community discussion will follow. The planning committee meets next on 9/21 to confirm a date and the content proposal.  
 
 # Website hosting 
 
