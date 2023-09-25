@@ -54,7 +54,7 @@ Anyone with a desire to contribute, and the time to do so, is welcome to join. J
 
 CORAL Governance
 
-There are currently three groups that oversee the CORAL project; the Steering Committee, Web Committee, and Affiliates. The Steering Committee is comprised of the tech services and IT representatives from member libraries. The Affiliates group is the for-profit vendors or software development/hosting companies that participate in the CORAL project. The Web Committee has membership from both libraries and affiliates and oversees and makes recommendations for the project's public web presence including documentation, wiki space, and outreach.
+There are currently two groups that oversee the CORAL project; the Steering Committee and Affiliates. The Steering Committee is comprised of the tech services and IT representatives from member libraries. It makes recommendations for the project's public web presence including documentation, wiki space, and outreach. The Affiliates group is the for-profit vendors or software development/hosting companies that participate in the CORAL project. 
 
 Here is the proposed path for decision making authority.
 
