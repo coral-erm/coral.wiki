@@ -10,5 +10,5 @@ We had 55 registrants and 33 attendees for the CORAL Community Meeting. Jennifer
 
 3. Other
 
-The group discussed development of CORAL by individual libraries, possibly soliciting feedback from the community on any developments and areas of importance for the ERM. What do CORAL users need in an ERM, integrations with other systems? Accessibility, and security are areas of importance and priorities at present. Equinox has devoted developer time on accessibility work in the coming year. A survey will be created to gather feedback from the community on CORAL development occurring at libraries.
+The group discussed development of CORAL by individual libraries, possibly soliciting feedback from the community on any developments and areas of importance for the ERM. What do CORAL users need in an ERM, integrations with other systems? Accessibility and security are areas of importance and priorities at present. Equinox has devoted developer time on accessibility work in the coming year. A survey will be created to gather feedback from the community on CORAL development occurring at libraries.
 
