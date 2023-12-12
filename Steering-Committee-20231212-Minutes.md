@@ -2,7 +2,7 @@ Attendance: Rebecca Tatterson, Beth Ashmore, Jennifer Weston, Andy Panayiotou,  
 
 1. CORAL release
 
-Andy is working with a developer at SirsiDynix to address and fix a few issues with the Usage Statistics module specifically with bugs in SUSHI functionality. He expects developer will have time to devote to the project in December. Release has been pushed to January after issues are resolved. 
+Andy is working with a developer at SirsiDynix to address and fix a few issues in the Usage Statistics module specifically with bugs in SUSHI functionality. He expects developer will have time to devote to the project in December. Release has been pushed to January after issues are resolved. 
 
 2. CORAL Community Meeting
 
