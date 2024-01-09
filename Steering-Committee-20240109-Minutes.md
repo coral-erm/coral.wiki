@@ -14,4 +14,4 @@ Slack has updated pricing and changed features available on the free version. CO
 
 # CORAL and accessibility 
 
-Jennifer reported that Equinox has assigned a developer who will work on CORAL with regard to accessibility standards.
+Jennifer reported that Equinox has assigned a developer who will begin evaluating CORAL with regard to accessibility standards.
