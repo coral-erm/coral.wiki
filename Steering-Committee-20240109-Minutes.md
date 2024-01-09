@@ -4,7 +4,7 @@ Present: Beth, Tim, Jennifer, Rebecca
 
 Andy unable to attend but reported his developer is currently working on another assignment and should be able to continue working on the fix for the Usage Statistics module in the next few days. 
 
-# Survey on electronic resource management systems and development
+# Survey on evaluating or using software for electronic resource management
 
 The group reviewed the survey and made suggestions. The survey will be shared in the CORAL Slack channel and on listservs in the coming days.
 
