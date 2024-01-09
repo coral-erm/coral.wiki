@@ -12,6 +12,6 @@ The group reviewed the survey and made suggestions. The survey will be shared in
 
 Slack has updated pricing and changed features available on the free version. CORAL's trial of the Pro Plan has expired. The group discussed options should we not regain access to message history. Rebecca will write to Slack and a question will be added to the survey about communication platforms should we decide to move away from Slack.
 
-# Other
+# CORAL and accessibility 
 
 Jennifer reported that Equinox has assigned a developer who will work on CORAL with regard to accessibility standards.
