@@ -1,2 +1,2 @@
-* CORAL survey 
-* Equinox development proposal 
+1. CORAL survey 
+2. Equinox development proposal 
