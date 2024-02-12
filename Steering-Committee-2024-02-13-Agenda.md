@@ -1,3 +1,4 @@
-1. CORAL survey 
-2. Equinox development proposal 
-3. Slack 
+1. Release
+2. Equinox development proposal
+3. CORAL survey results 
+4. Slack 
