@@ -14,5 +14,4 @@ Rebecca will reach out to people who expressed interest in working with the CORA
 
 4. CORAL's Slack account
 
-Tim and Rebecca will explore options to move CORAL's community discussion to a new platform. One suggestion was Github Communications.  
-Jennifer will work on archiving history in Slack. 
+Tim and Rebecca will explore options to move CORAL's community discussion to a new platform. One suggestion was Github Communications. Jennifer will work on archiving history in Slack. 
