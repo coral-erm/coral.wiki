@@ -35,7 +35,7 @@ CORAL is released on a non-Friday weekday. CORAL releases are planned twice a ye
   * Appointed for each release
 * Developer (SC member or anyone from the community)
 * SC (see current membership on CORAL website)
-* Affiliate ( see current membership on CORAL website)
+* Affiliate (see current membership on CORAL website)
 * Documentation task group 
   * Work with developers to create release notes and documentation for users.
 * Users
