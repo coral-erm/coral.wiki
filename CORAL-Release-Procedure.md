@@ -12,7 +12,7 @@ CORAL is released on a non-Friday weekday. CORAL releases are planned twice a ye
    * Link pull requests to issues
    * Add milestone to pull request
    * Tag pull requests as bug or enhancement
-5. Developers (someone different from who created the pull request) comment, test, approve, and merge pull requests into the development branch. Anyone with access to the sandbox can test pull requests, but only developers can merge them. 
+5. Developers (someone different from who created the pull request) comment, test, approve, and merge pull requests into the development branch. Anyone with access to a sandbox can test pull requests, but only developers can merge them. 
 6. Steering Committee members create documentation on merged pull requests. Pull requests can be tested by developers on SC in a sandbox environment 
 7. Developers/Release Manager draft a release with release notes (new features, bug fixes, new system environment, known issues) and  tab version number
 8. Developers test pre-release of the development branch and fix any discovered issues
