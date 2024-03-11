@@ -26,7 +26,7 @@ CORAL is released on a non-Friday weekday. CORAL releases are planned twice a ye
 13. Developers/Release Manager publish the release with release notes	
 14. Documentation task group update website and announce release to users. Not needed for beta release.
     * Update download page https://coral-erm.org/download/
-    * Prepare social media posts and news section on website and any community communication platforms 
+    * Prepare announcement on social media, news section on website and any community communication platforms 
 
 ### Roles
 * Release manager
