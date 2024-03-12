@@ -18,5 +18,5 @@ Rebecca shared some information about Github Discussions as a replacement for Sl
 
 # CORAL Accessibility
 
-Stephanie Leary (Equinox) presented an accessibility audit of the CORAL database. HTML is outdated and needs to be converted to current version. Proposal to replace table structure in the interface with a navigation menus as part of improving accessibility. 
+Stephanie Leary (Equinox) presented an accessibility audit of the CORAL database. HTML is outdated and needs to be converted to current version. Proposal to replace table structure in the interface with navigation menus as part of improving accessibility. 
 
