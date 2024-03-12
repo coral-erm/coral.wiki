@@ -6,7 +6,7 @@ Committee welcomed two new members. Rich Wisneski, University of Miami and Micha
 
 # Release
 
-Andy (in Slack) and Mike provided an update on the release. Mike has a fix in place for the security issue reported by TU Braunschweig. He will merge https://github.com/coral-erm/coral/pull/749 and put a provisional sign off on the fixes completed by Andy Panayiotou and Balbinder Sumbria (SirsiDynix). Group will meet next week after Andy returns and has had a chance to test fixes completed by his developer. Release is expected to be ready in the coming weeks. 
+Andy (in Slack) and Mike provided an update on the release. Mike has a fix in place for the security issue reported by TU Braunschweig. He will merge https://github.com/coral-erm/coral/pull/749 and put a provisional sign off on the fixes completed by Andy Panayiotou and Balbinder Sumbria (SirsiDynix). Group will meet next week after Andy returns and has had a chance to test fixes completed by his developer. Release is expected to be ready by the end of the month.
 
 # CORAL website update
 
