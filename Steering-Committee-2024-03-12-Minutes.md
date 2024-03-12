@@ -1,4 +1,4 @@
-Attendance: Tim, Mike, Jennifer, Beth, Michael, Rich, Rebecca, Stephanie (guest)
+Attendance: Tim, Mike, Jennifer, Beth, Michael, Rich, Rebecca, Stephanie (Equinox)
 
 # Welcome Rich Wisneski and Michael Kares
 
