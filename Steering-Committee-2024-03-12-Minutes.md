@@ -1,8 +1,8 @@
-Attendance: Tim, Mike, Jennifer, Beth, Michael, Rich, Rebecca, Stephanie (Equinox)
+Attendance: Tim Streasick, Mike Rylander, Jennifer Weston, Beth Ashmore, Michael Kares, Rich Wisneski, Rebecca Tatterson, Stephanie Leary (Equinox)
 
 # Welcome Rich Wisneski and Michael Kares
 
-Committee welcomed two new members. Rich Wisneski, University of Miami and Michael Kares, Jessup University. 
+Committee welcomed new members Rich Wisneski, University of Miami and Michael Kares, Jessup University. 
 
 # Release
 
