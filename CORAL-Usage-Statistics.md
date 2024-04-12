@@ -60,6 +60,10 @@ cancel.
 
 [[https://github.com/coral-erm/wiki-images/blob/main/usage_stats/usageNewPlatform.png]]
 
+#### SUSHI Connection / SUSHI
+
+[[https://github.com/coral-erm/wiki-images/blob/main/usage_stats/UsageSUSHIconnection.png]]
+
 When a new file is loaded an entry for each Platform and Publisher
 combination listed in the file is created. It is through the Publisher /
 Platform page that the information about each Platform and Publisher is
