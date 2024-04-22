@@ -2,7 +2,7 @@
 
 CORAL Usage Statistics provides a solution for storing and managing usage reports for your electronic
 resources. The module allows you to import and store Counter 4 and 5 reports and also provides functionality to setup SUSHI harvesting. 
-You have the option to import Counter reports manually into CORAL, or set up SUSHI connections to run imports on a scheduled basis. 
+You have the option to import COUNTER reports manually into CORAL, or set up SUSHI connections to run imports on a scheduled basis. 
 
 ### Component Overview
 
@@ -25,7 +25,7 @@ navigation at the top of each page.
 
 New statistics reports are uploaded through the Home page. CORAL Usage
 Statistics currently supports JR1 and TR_J1 reports or any report that
-has been formatted according to Counter standards. All reports must first be
+has been formatted according to COUNTER standards. All reports must first be
 saved as tab delimited text files before being loaded into CORAL.
 
 On the left column of the page are the options for loading the
@@ -34,7 +34,7 @@ the Upload feature. Be sure to check the box indicating which type of file you a
 
 When processing a new file, CORAL will try and determine whether the
 statistics being loaded already exist in the system. For example, if
-January and February 2009 statistics for a specific publisher already
+January and February statistics for any given year for a specific publisher already
 exist in the system CORAL will not import those months again on
 subsequent loads. The ‘Override previous month verification’ checkbox is
 available if the user wishes to bypass this check and to re-import all
@@ -68,17 +68,13 @@ When a new file is loaded an entry for each Platform and Publisher
 combination listed in the file is created. It is through the Publisher /
 Platform page that the information about each Platform and Publisher is
 accessed. This includes the statistics data as well as the administrator
-login required to download new reports from the publishers’ website. As
-shown in the picture above, this information can be accessed at both the
-Publisher and Platform level. Platforms are listed first and the
-corresponding publishers are collapsed. The MetaPress example above has
-been expanded to show the corresponding publishers. The ‘view/edit’ link
+login required to download new reports from the publishers’ website. The ‘view/edit’ link
 brings the user to the following detailed information page for the
 publisher or platform selected.
 
 [[https://github.com/coral-erm/wiki-images/blob/main/usage_stats/usageLoginsTab.png]]
 
-Seen here is the platform record for MetaPress. The information is
+Seen here is the platform record. The information is
 separated among four tabs; Logins, Notes, Statistics and Titles. The
 Logins tab contains the administrator username/password login required
 to download new statistics reports. This information can be added in two
@@ -89,9 +85,9 @@ Alternatively, if the login already exists in the Organizations module a
 link to the Organization record can be added. This will then display any
 matching logins from the Organizations module here in CORAL Usage.
 
-In the above picture, a link to the MetaPress record in CORAL
+In the above picture, a link to the Organization record in CORAL
 Organizations has been entered. The ‘view organization’ link will bring
-the user directly to the MetaPress record within CORAL Organizations.
+the user directly to the record within CORAL Organizations.
 Any account logins that exist on the organization record will be
 displayed here within CORAL Usage Statistics. This allows for a single
 point of entry for all account logins within CORAL Organizations. Logins
@@ -112,17 +108,7 @@ public notes that give added context to the statistics.
 The Titles tab displays all of the titles that were included in the
 uploaded reports for each Platform and Publisher. A quick scan of this
 page after loading a new report will allow the user to check for any
-data problems such as duplicate titles or missing ISSN information. The
-Titles tab offers two links for each title entry. ‘View related titles’
-will open a window showing related titles with the same ISSN. Currently
-this is primarily for identifying when an online ISSN from one title
-matches the print ISSN from another. The ‘vew related titles’ link
-functionality will be changed in a later version of CORAL Usage so it is
-perhaps best to ignore the link at this time. ‘View in link resolver’
-offers a way to quickly open the link resolver menu for each title in
-order to see the full list of holdings. The link resolver base url is
-set in a configuration file. See the Usage Reporting Add-On Technical
-Documentation for instructions.
+data problems such as duplicate titles or missing ISSN information. 
 
 [[https://github.com/coral-erm/wiki-images/blob/main/usage_stats/usageStatsManagementTab.png]]
 
@@ -217,7 +203,7 @@ for only the relevant Platform and Publisher names to be included.
 
 #### Usage Reporting Add-On
 
-image example
+[[https://github.com/coral-erm/wiki-images/blob/main/usage_stats/UsageReportingAdd-On.png]]
 
 The Usage Reporting Add-On offers a clean and easy to navigate reporting
 page which library personnel can use to access and download the
