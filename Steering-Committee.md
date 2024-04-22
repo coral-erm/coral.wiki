@@ -4,12 +4,14 @@ The steering committee consists of the individuals and libraries that have decid
 
 ### Who is on the committee?
 
-Current members: [as of 7/19/2023]
+Current members: [as of 4/22/2024]
 
 * Rebecca Tatterson, Chair of Steering Committee, East Carolina University (Electronic Resources Librarian)
 * Tim Streasick, Vice-Chair of Steering Committee, University of Michigan - Dearborn (Electronic Resources Librarian)
 * Michael Reese, East Carolina University (Lead Developer)
 * Beth Ashmore, North Carolina State University, (Associate Head, Acquisitions and Discovery)
+* Michael Kares, Jessup University, (Electronic Resources Librarian)
+* Rich Wisneski, Miami University, (Electronic Resources Librarian)
 
 
 Affiliate Members:
@@ -17,7 +19,7 @@ Affiliate Members:
 * Andy Panayiotou, SirsiDynix (Product Manager)
 * Lisa Carlucci, Equinox Open Library Initiative (Executive Director)
 * Mike Rylander, Equinox Open Library Initiative
-* Angela Kilsdonk, Equinox Open Library Initiative
+* Jennifer Weston, Equinox Open Library Initiative
 
 
 Past members:
