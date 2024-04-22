@@ -4,7 +4,7 @@ Welcome to the CORAL-Main wiki!
 
 You can find additional information on the project website (http://coral-erm.org/).
 
-## The team
+## Meet the Team
 * [The Steering Committee ](https://github.com/Coral-erm/Coral/wiki/Steering-Committee)
 
 ## General Documentation and Help
