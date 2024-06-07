@@ -1,2 +1,2 @@
-* Bug fix for issue with Cost History
-* UI / Accessibility dev work to community for testing 
+* Bug fix for Cost History issue 
+* UI / Accessibility dev work to community for testing (Equinox)
