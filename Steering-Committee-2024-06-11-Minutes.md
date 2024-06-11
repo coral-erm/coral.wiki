@@ -2,7 +2,7 @@ Attendance: Rebecca, Jennifer, Tim, Andy, Beth, Michael, Rich, Stephanie
 
 1.  Bug fix for Cost History issue
 
-Jessup University reported a bug with Cost History. Equinox has a fix and will test on dev server. 
+Jessup University reported a bug with Cost History in 2024.04. Equinox has a fix and will test on dev server. 
 
 2.  UI / Accessibility dev work to community for testing (Equinox)
 
