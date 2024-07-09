@@ -10,4 +10,4 @@ Committee discussed some potential bugs in the module. Large files of data will 
 
 **Accessibility work**
 
-Stephanie Leary shared her work on the accessibility audit. Proposed changes include repositioning the modules menu and navigation within modules in the top navigation bar, removing much of the table structure in CORAL and improving remaining tables to better accommodate screen readers, adding additional help text on form fields with aria-describedby associations, addressing color contrast, and adding support for dark mode. Work will be released to the CORAL community for testing soon. 
+Stephanie Leary shared her work on the accessibility audit. Proposed changes include repositioning the modules menu and navigation within modules in the top navigation bar, removing much of the table structure in CORAL and improving remaining tables to better accommodate screen readers, adding additional help text on form fields with aria-describedby associations, addressing color contrast, and adding support for dark mode. Branch will be released for testing to the CORAL community soon.  
