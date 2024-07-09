@@ -6,7 +6,7 @@ ECU has offered to host a CORAL demo server. The Steering Committee discussed wa
 
 **CORAL Usage Statistics and SUSHI**
 
-Committee discussed some potential bugs in the module. Large files of data will occasionally time out due to PHP handling. Group will continue to investigate Usage Statistics and plan on future improvements to the module. 
+Committee discussed some potential bugs in the module. Large files of data will occasionally time out due to PHP handling. Group will continue to investigate Usage Statistics and plan on future work to improve the module. 
 
 **Accessibility work**
 
