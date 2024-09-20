@@ -11,7 +11,6 @@ Current members: [as of 4/22/2024]
 * Michael Reese, East Carolina University (Lead Developer)
 * Beth Ashmore, North Carolina State University, (Associate Head, Acquisitions and Discovery)
 * Michael Kares, Jessup University, (Electronic Resources Librarian)
-* Rich Wisneski, Miami University, (Electronic Resources Librarian)
 
 
 Affiliate Members:
