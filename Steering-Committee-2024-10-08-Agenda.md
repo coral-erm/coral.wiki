@@ -1,0 +1,1 @@
+1. Release update https://github.com/coral-erm/coral/releases/tag/v2024.10
