@@ -43,7 +43,7 @@ Anyone with a desire to contribute, and the time to do so, is welcome to join. J
 ### What does the committee do?
 
 1. CORAL development
-    * submit any planned development to the email lists
+    * submit any planned development to the Community Discussion in Slack 
     * share finished development publicly for comment
     * commit accepted features to CORAL module repositories on GitHub
 1. Community Tech Support
