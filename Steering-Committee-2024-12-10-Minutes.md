@@ -10,7 +10,7 @@ Stephanie reported that all issues tagged in the new branch except two, date pic
 
 3. Issues review in Github
 
-Tim assigned tags to target issues that need to be addressed and included in the next release, which is aimed for February. Group will update in Slack and as issues are resolved. 
+Tim assigned tags to target issues that need to be addressed and included in the next release, which is aimed for February. 22 issues have been tagged in Github and include mostly bug fixes. Group will update in Slack and as issues are resolved. 
 
 4. COUNTER 5.1 infrastructure changes
 
