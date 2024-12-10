@@ -1,6 +1,8 @@
+Attendance: Rebecca, Tim, Michael, Stephanie, Jennifer, Andy, Aravind 
+
 1. Welcome Aravind Nair, Bennett University
 
-Committee introductions and welcome of new member. 
+Committee members introduced themselves and welcomed new member Aravind Nair. 
 
 2. Accessibility branch
 
