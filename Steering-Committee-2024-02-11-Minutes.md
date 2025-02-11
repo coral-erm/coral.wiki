@@ -1,6 +1,6 @@
 Attendance: Beth Ashmore, Michael Kares, Stephanie Leary, Aravind Nair, Timothy Streasick, Rebecca Tatterson, Jennifer Weston
 
-1. Beta
+1. Beta accessibility branch
  
 Beta up on website. Tim developed a fix for [Issue #707](https://github.com/coral-erm/coral/issues/707). Michael is going to work with Tim on testing to ensure issue is not replicated in the accessibility branch before it goes live. 
 
