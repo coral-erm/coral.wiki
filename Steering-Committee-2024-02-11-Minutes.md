@@ -2,15 +2,15 @@ Attendance: Beth Ashmore, Michael Kares, Stephanie Leary, Aravind Nair, Timothy 
 
 1. Beta
  
-Beta up on website. Tim developed a fix for [Issue #707](https://github.com/coral-erm/coral/issues/707). Michael is going to work with Tim on testing to ensure will not be replicated in the accessibility branch. 
+Beta up on website. Tim developed a fix for [Issue #707](https://github.com/coral-erm/coral/issues/707). Michael is going to work with Tim on testing to ensure issue is not replicated in the accessibility branch before it goes live. 
 
 2. February release
 
-Planned for March. Tim created a project board to follow progress on a few bug fixes including cost history bug. New proposal is to release in March and include accessibility work and COUNTER 5.1 as well as various bug fixes. 
+Moved to March to include COUNTER 5.1 and accessibility update. Tim created a project board to follow progress on a few bug fixes including cost history bug. New proposal is to release in March and include accessibility work and COUNTER 5.1 as well as various bug fixes. 
 
 3. COUNTER 5.1
 
-Equinox and SirsiDynix are finalizing MOU. SirsiDynix developer Balbinder Sumbria will be working with a developer at Equinox on the COUNTER 5.1 update in CORAL. They will use the accessibility branch to build on. Jennifer Weston is the project manager for this work. The committee will be ready to release in March when this work is projected to be completed. 
+Equinox and SirsiDynix are finalizing MOU. SirsiDynix developer Balbinder Sumbria will be working with a developer at Equinox on the COUNTER 5.1 update in CORAL. They will use the accessibility branch to build on. Jennifer Weston is the project manager for this work. The committee is planning to release in March. 
  
 4. CORAL event
 
