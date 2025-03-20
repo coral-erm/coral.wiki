@@ -6,7 +6,7 @@ Andy announced plans by SirsiDynix to step down from CORAL development. The Stee
 
 2. March release and COUNTER 5.1 update
 
-The committee reviewed the project board for the March release created by Tim. Tim has almost finished work on revisions to code that will resolve several bugs and address some enhancement requests that were submitted in Github. Rebecca will coordinate with Tim on a date for the release which is estimated for later this month.
+The committee reviewed the project board for the March release created by Tim. Tim is in the final stages of revisions to the code that will resolve several bugs and address some enhancement requests that were submitted in Github. Rebecca will coordinate with Tim on a date for the release which is estimated for later this month.
  
 3. Proposal from Aravind Nair for a user group meeting in India
 
