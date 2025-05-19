@@ -68,8 +68,8 @@ You may place the Terms Tool in a different area of the web server or under your
 
 To use the terms tool there is some additional setup required in the CORAL Licensing Module.
 1. Verify that the CORAL Licensing config is set up to use Terms Tool – to do so, check the License record for a tab that says either ‘SFX Links’ or ‘Terms Tool’. If the tab is there you can continue to step 2. 
-1. > If it’s not there you will need to set the Licensing configuration.ini (located in /coral/licensing/admin/) to: useTermsToolFunctionality=Y
-1. > Note ‐ this may also be called useSFXTermsToolFunctionality depending on your version of CORAL Licensing – you can either leave it the same or rename it. It will still work if you are using a resolver other than SFX but you may wish to upgrade CORAL Licensing so that it no longer says SFX.
+> If it’s not there you will need to set the Licensing configuration.ini (located in /coral/licensing/admin/) to: useTermsToolFunctionality=Y
+> Note ‐ this may also be called useSFXTermsToolFunctionality depending on your version of CORAL Licensing – you can either leave it the same or rename it. It will still work if you are using a resolver other than SFX but you may wish to upgrade CORAL Licensing so that it no longer says SFX.
 1. Be sure to have Expression Types set up with the Note Type of ‘Display’. You can verify this on the Admin screen and make updates directly to the Expression Types, if needed. 
 1. Check the ‘Production Display’ checkboxes on the Expressions you wish to make publicly available – this is important or the term will not show up in the terms tool. Optionally, if you would like the checkbox to trigger an email (such that you notify the SFX/Serials Solutions administrator of the update in Licensing) you can set up your users with their email address in the Users section of the Admin screen.
 
