@@ -52,4 +52,7 @@ This wiki provides documentation for the main branch of CORAL, which may include
 * [CORAL 1.2 Update Resource Module Help](https://github.com/coral-erm/coral/wiki/CORAL-1.2-Update-Resource-Module-Help)
 * [CORAL 1.x Licensing Module Help](https://github.com/coral-erm/coral/wiki/CORAL-1.x-Licensing-Module-Help)
 * [CORAL 1.x Terms Tool Help](https://github.com/coral-erm/coral/wiki/CORAL-1.x-Terms-Tool-Help)
+* [CORAL 1.x Usage Statistics Module Help](https://github.com/coral-erm/coral/wiki/CORAL-1.x-Usage-Statistics-Module-Help)
+* [CORAL 1.x Licensing Module Term Tool Help](https://github.com/coral-erm/coral/wiki/CORAL-1.x-Licensing-Module-Term-Tool-Help)
+* [CORAL 1.x Usage Statistics Reporting Module Help](https://github.com/coral-erm/coral/wiki/CORAL-1.x-Usage-Statistics-Reporting-Module-Help)
 
