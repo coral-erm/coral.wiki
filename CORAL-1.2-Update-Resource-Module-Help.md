@@ -17,6 +17,7 @@ For the manual install refer to manual_upgrade_1_2.txt in the /install/ director
 
 ## Coral 1.2 Upgrade:
 These steps need to be performed if your current CORAL version is below 1.2. A quick way to check is to add a new resource and look for the Alt URL field.
+
 ![image](https://github.com/user-attachments/assets/4643158a-b482-483e-a820-1d8e2a101105)
 
 If you do not see this field then your version is below 1.2 and should be upgraded. This document will focus on the steps required to upgrade a Coral install that is NOT hooked directly into GitHub and requires manually downloading the updated files and copying them over to the web server. If your install is checked out from GitHub directly you should be able to do a git pull and receive the updated files. Also, this document is meant as a general
@@ -26,6 +27,7 @@ guideline. Coral can be setup mutiple ways and on mutiple servers. The steps her
 
 ### Step 1 – Get the new files
 Download current .zip of project: https://github.com/ndlibersa/resources/archive/master.zip
+
 ![image](https://github.com/user-attachments/assets/b929d21c-6d60-43c3-9011-a543de13c50b)
 
 This will give you a .zip file that contains the complete code for the resources module.
