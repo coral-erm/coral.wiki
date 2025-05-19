@@ -86,20 +86,20 @@ Update /admin/configuration.ini
 
 #### Under [settings]
 
-> For SFX:
->>  a. resolver=SFX
->>  b. open_url= enter your sfx open url, excluding the source id
->>  c. sid= enter your source id (optional)
+For SFX:
+* resolver=SFX
+* open_url= enter your sfx open url, excluding the source id
+* sid= enter your source id (optional)
 
-> For Serials Solutions:
->>  d. resolver=SerialsSolutions
->>  e. client_identifier= enter your Serials Solutions client identifier
+For Serials Solutions:
+* resolver=SerialsSolutions
+* client_identifier= enter your Serials Solutions client identifier
 
 #### Under [database]
-> a. type=mysql ‐currently only MySQL is supported but other database types could be supported if modifications to the generic database classes are made
-> b. host= – MySQL server ‐ could be localhost as well
-> c. name= – CORAL Licensing Database name (e.g. coral_licensing_prod)
-> d. username= – recommended to have a user with select access to your Licensing Database
-> e. password= ‐ password for above mentioned user
+* type=mysql ‐currently only MySQL is supported but other database types could be supported if modifications to the generic database classes are made
+* host= – MySQL server ‐ could be localhost as well
+* name= – CORAL Licensing Database name (e.g. coral_licensing_prod)
+* username= – recommended to have a user with select access to your Licensing Database
+* password= ‐ password for above mentioned user
 
 Also be sure to add .htaccess file and remove the /install/ directory once complete for security reasons
