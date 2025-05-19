@@ -30,3 +30,7 @@ You can find additional information on the project website (http://coral-erm.org
 * [Import Tool](https://github.com/Coral-erm/Coral/wiki/Import-tool)
 
 Please use the **"Pages" menu** to find other information/pages.
+
+## Older Documentation
+
+This wiki provides documentation for the main branch of CORAL, which may include documentation of features not present in every CORAL version. For documentation of specific CORAL releases, see also:
