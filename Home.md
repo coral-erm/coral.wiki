@@ -47,13 +47,13 @@ This wiki provides documentation for the main branch of CORAL, which may include
 * [CORAL 3.0 Licensing Module Help](https://github.com/coral-erm/coral/wiki/CORAL-3.0-Licensing-Module-Help)
 * [CORAL 3.0 Usage Statistics Module Help](https://github.com/coral-erm/coral/wiki/CORAL-3.0-Usage-Statistics-Module-Help)
 
-### CORAL 1.x Module Help
-* [CORAL 1.x Resource Module Help](https://github.com/coral-erm/coral/wiki/CORAL-1.x-Resource-Module-Help)
-* [CORAL 1.2 Update Resource Module Help](https://github.com/coral-erm/coral/wiki/CORAL-1.2-Update-Resource-Module-Help)
-* [CORAL 1.x Licensing Module Help](https://github.com/coral-erm/coral/wiki/CORAL-1.x-Licensing-Module-Help)
-* [CORAL 1.x Licensing Terms Tool Help](https://github.com/coral-erm/coral/wiki/CORAL-1.x-Terms-Tool-Help)
-* [CORAL 1.x Organizations Module Help](https://github.com/coral-erm/coral/wiki/CORAL-1.x-Organizations-Module-Help)
-* [CORAL 1.x Usage Statistics Module Help](https://github.com/coral-erm/coral/wiki/CORAL-1.x-Usage-Statistics-Module-Help)
-* [CORAL 1.x Licensing Module Term Tool Help](https://github.com/coral-erm/coral/wiki/CORAL-1.x-Licensing-Module-Term-Tool-Help)
-* [CORAL 1.x Usage Statistics Reporting Module Help](https://github.com/coral-erm/coral/wiki/CORAL-1.x-Usage-Statistics-Reporting-Module-Help)
+### CORAL 1.x Documentation
+* [CORAL 1.x Resource Module User Guide](https://github.com/coral-erm/coral/wiki/CORAL-1.x-Resource-Module-Help)
+* [CORAL 1.2 Update Notes](https://github.com/coral-erm/coral/wiki/CORAL-1.2-Update-Resource-Module-Help)
+* [CORAL 1.x Licensing Module User Guide](https://github.com/coral-erm/coral/wiki/CORAL-1.x-Licensing-Module-Help)
+* [CORAL 1.x Licensing Terms Tool User Guide](https://github.com/coral-erm/coral/wiki/CORAL-1.x-Terms-Tool-Help)
+* [CORAL 1.x Organizations Module User Guide](https://github.com/coral-erm/coral/wiki/CORAL-1.x-Organizations-Module-Help)
+* [CORAL 1.x Usage Statistics Module User Guide](https://github.com/coral-erm/coral/wiki/CORAL-1.x-Usage-Statistics-Module-Help)
+* [CORAL 1.x Licensing Terms Tool Add-On Technical Documentation](https://github.com/coral-erm/coral/wiki/CORAL-1.x-Licensing-Module-Term-Tool-Help)
+* [CORAL 1.x Usage Reporting Add-On Technical Documentation](https://github.com/coral-erm/coral/wiki/CORAL-1.x-Usage-Statistics-Reporting-Module-Help)
 
