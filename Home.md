@@ -28,6 +28,9 @@ You can find additional information on the project website (http://coral-erm.org
 ## Various
 * [Glossary](https://github.com/Coral-erm/Coral/wiki/Glossary-of-Terms-and-Fields)
 * [Import Tool](https://github.com/Coral-erm/Coral/wiki/Import-tool)
+* [Videos](https://vimeo.com/coralerm)
+* [SirsiDynix BLUECloud eRM help](https://js-erm-helps.bc.sirsidynix.net/Content/Home.htm)
+
 
 Please use the **"Pages" menu** to find other information/pages.
 
@@ -36,4 +39,14 @@ Please use the **"Pages" menu** to find other information/pages.
 This wiki provides documentation for the main branch of CORAL, which may include documentation of features not present in every CORAL version. For documentation of specific CORAL releases, see also:
 
 ### Installation
-[Installing CORAL 2.0.1 Documentation](https://github.com/coral-erm/coral/wiki/Installing-CORAL-2.0.1-Documentation).
+* [Installing CORAL 2.0.1 Documentation](https://github.com/coral-erm/coral/wiki/Installing-CORAL-2.0.1-Documentation).
+* [Installing CORAL 3.0](https://github.com/coral-erm/coral/wiki/Installing-CORAL)
+
+### CORAL 3.0 Module Help (Pre-2025.04 release)
+* [CORAL 3.0 Resources Module Help](https://github.com/coral-erm/coral/wiki/CORAL-3.0-Resources-Module-Help)
+* [CORAL 3.0 Organizations Module Help](https://github.com/coral-erm/coral/wiki/CORAL-3.0-Organizations-Module-Help)
+* [CORAL 3.0 Licensing Module Help](https://github.com/coral-erm/coral/wiki/CORAL-3.0-Licensing-Module-Help)
+* [CORAL 3.0 Usage Statistics Module Help](https://github.com/coral-erm/coral/wiki/CORAL-3.0-Usage-Statistics-Module-Help)
+
+### CORAL 1.x Module Help
+
