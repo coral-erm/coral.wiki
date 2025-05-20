@@ -70,7 +70,7 @@ Here is an organization record for 'American Chemical Society'. The information 
 
 The figure above shows the organization tab for 'American Chemical Society'. Notice that this screenshot does not display the *Account Details*, *Notes* or *Company URL* fields that were found on the New Organization window on the previous page. These three fields are not displayed because no data was entered into those fields when the record was added.
 
-The *edit organization details* link ![edit icon](img/general/editicon.png), will open up a window that allows you to edit the information originally entered in the New Organization’s window.
+The *edit organization details* link [[https://github.com/coral-erm/wiki-images/blob/main/general/2025.04%20Edit%20icon.png]], will open up a window that allows you to edit the information originally entered in the New Organization’s window.
 
 In this example 'Cambridge Scientific Abstracts' has been assigned ProQuest as the parent organization. The *view* link
 ![view icon](img/general/viewicon.png) next to ProQuest LLC will open the ProQuest organization record.
