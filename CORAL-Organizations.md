@@ -72,8 +72,8 @@ The figure above shows the organization tab for 'American Chemical Society'. Not
 
 The *edit organization details* link [[https://github.com/coral-erm/wiki-images/blob/main/general/2025.04%20Edit%20icon.png]], will open up a window that allows you to edit the information originally entered in the New Organization’s window.
 
-In this example 'Cambridge Scientific Abstracts' has been assigned ProQuest as the parent organization. The *view* link
-![view icon](img/general/viewicon.png) next to ProQuest LLC will open the ProQuest organization record.
+In this example 'American Chemical Society' has been assigned as the parent organization for CAS. The *view* link
+[[https://github.com/coral-erm/wiki-images/blob/main/general/2025.04%20Visit%20login%20URL.png]] next to CAS will open the CAS organization record.
 
 ##### Aliases
 
