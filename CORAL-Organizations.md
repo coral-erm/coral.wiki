@@ -52,7 +52,7 @@ Select *New Organization* from the main navigation to begin adding new organizat
 
 [[https://github.com/coral-erm/wiki-images/blob/main/organizations/2025_04_organizationsRecordView.png]]
 
-Here is an organization record for 'Cambridge Scientific Abstracts'. The information on the record is split among six tabs.
+Here is an organization record for 'American Chemical Society'. The information on the record is split among six tabs.
 
 * **Organization:** Displays the information found on the New Organizations screen explained on the previous page.
 
@@ -68,7 +68,7 @@ Here is an organization record for 'Cambridge Scientific Abstracts'. The informa
 
 ##### Organization
 
-The figure above shows the organization tab for 'Cambridge Scientific Abstracts'. Notice that this screenshot does not display the *Account Details*, *Notes* or *Company URL* fields that were found on the New Organization window on the previous page. These three fields are not displayed because no data was entered into those fields when the record was added.
+The figure above shows the organization tab for 'American Chemical Society'. Notice that this screenshot does not display the *Account Details*, *Notes* or *Company URL* fields that were found on the New Organization window on the previous page. These three fields are not displayed because no data was entered into those fields when the record was added.
 
 The *edit organization details* link ![edit icon](img/general/editicon.png), will open up a window that allows you to edit the information originally entered in the New Organization’s window.
 
