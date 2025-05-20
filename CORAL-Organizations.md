@@ -16,7 +16,7 @@ CORAL Organizations has three major components in the main navigation at the top
 
 The home screen contains a search on the left and a list of organizations on the right.  The up and down arrows in the table header can be used to sort the organizations by name, alias, parent, or role.
 
-  [[https://github.com/coral-erm/wiki-images/blob/main/organizations/organizationsHomePage.png]
+  organizations/2025_04_organizationsHomePage.png
 
 There are four facets for search.  These facets can be used in conjunction.
 
