@@ -50,7 +50,7 @@ Select *New Organization* from the main navigation to begin adding new organizat
 
 #### The Organization Record
 
-[[https://github.com/coral-erm/wiki-images/blob/main/organizations/organizationsRecordView.png]]
+[[https://github.com/coral-erm/wiki-images/blob/main/organizations/2025_04_organizationsRecordView.png]]
 
 Here is an organization record for 'Cambridge Scientific Abstracts'. The information on the record is split among six tabs.
 
