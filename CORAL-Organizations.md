@@ -32,7 +32,7 @@ There are four facets for search.  These facets can be used in conjunction.
 
 #### New Organization
 
-[[https://github.com/coral-erm/wiki-images/blob/main/organizations/organizationsAddNewOrganization.png]]
+[[https://github.com/coral-erm/wiki-images/blob/main/organizations/2025_04_organizationsAddNewOrganization.png]]
 
 Select *New Organization* from the main navigation to begin adding new organization records.
 
