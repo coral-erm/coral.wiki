@@ -77,7 +77,7 @@ In this example 'American Chemical Society' has been assigned as the parent orga
 
 ##### Aliases
 
-[[https://github.com/coral-erm/wiki-images/blob/main/organizations/organizationsAliasesView.png]]
+[[(https://github.com/coral-erm/wiki-images/blob/main/organizations/2025_04_organizationsAliasesView.png)]]
 
 The Aliases tab allows the user to add multiple aliases for the organization.  The default alias types are Alternative Name, Name Change, and Acronym.  These fields can be customized using the [Admin](https://github.com/coral-erm/coral/wiki/CORAL-Resources#admin) page
 
