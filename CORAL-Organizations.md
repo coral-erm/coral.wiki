@@ -30,7 +30,7 @@ There are four facets for search.  These facets can be used in conjunction.
 
 
 
-#### New Organization
+## New Organization
 
 [[https://github.com/coral-erm/wiki-images/blob/main/organizations/2025_04_organizationsAddNewOrganization.png]]
 
@@ -48,7 +48,7 @@ Select *New Organization* from the main navigation to begin adding new organizat
 
 * **Notes:** General notes.
 
-#### The Organization Record
+##  The Organization Record
 
 [[https://github.com/coral-erm/wiki-images/blob/main/organizations/2025_04_organizationsRecordView.png]]
 
@@ -66,7 +66,7 @@ Here is an organization record for 'American Chemical Society'. The information 
 
 * **Licenses:** Links to the records in CORAL Resources for all licenses from the organization. 
 
-##### Organization
+###  Organization
 
 The figure above shows the organization tab for 'American Chemical Society'. Notice that this screenshot does not display the *Account Details*, *Notes* or *Company URL* fields that were found on the New Organization window on the previous page. These three fields are not displayed because no data was entered into those fields when the record was added.
 
@@ -75,13 +75,13 @@ The *edit organization details* link [[https://github.com/coral-erm/wiki-images/
 In this example 'American Chemical Society' has been assigned as the parent organization for CAS. The *view* link
 [[https://github.com/coral-erm/wiki-images/blob/main/general/2025.04%20Visit%20login%20URL.png]] next to CAS will open the CAS organization record.
 
-##### Aliases
+### Aliases
 
 [[https://github.com/coral-erm/wiki-images/blob/main/organizations/2025_04_organizationsAliasesView.png]]
 
 The Aliases tab allows the user to add multiple aliases for the organization.  The default alias types are Alternative Name, Name Change, and Acronym.  These fields can be customized using the [Admin](https://github.com/coral-erm/coral/wiki/CORAL-Resources#admin) page
 
-##### Contacts
+### Contacts
 
 [[https://github.com/coral-erm/wiki-images/blob/main/organizations/2025_04_organizationsContactView.png]]
 
@@ -94,7 +94,7 @@ The values for the *Role(s)* field can be customized through the [Admin](https:/
 Contact information can be entered in either CORAL Organizations or CORAL Resources. Contact information which is resource specific may be entered in [CORAL Resources](http://coral-documentation.readthedocs.io/en/latest/resources.html#contacts). Information stored at the organization level will be inherited by individual resources within CORAL Resources.
 
 
-##### Accounts
+###  Accounts
 
 [[https://github.com/coral-erm/wiki-images/blob/main/organizations/2025_04_organizationsAccountView.png]]
 
@@ -123,11 +123,11 @@ The Issues tab is meant for recording general information about an organization 
 
 The Licenses tab provides links to the license records entered into [CORAL Licensing](http://coral-documentation.readthedocs.io/en/latest/licensing.html) for all licenses where the organization has been identified as the Publisher/Provider. The hyperlinked license name will open the license record in a new window.
 
-##### Admin
+## Admin
 
 The [Admin](https://github.com/coral-erm/coral/wiki/CORAL-Resources#admin) page is where you can manage the module's user privileges as well as edit the values for organization role, contact role, alias type, external login type, and issue type.
   
-#### Adding New Users
+###  Adding New Users
 The *add new user* link on the Admin page opens the following window.  
 
 
