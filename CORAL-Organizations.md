@@ -83,7 +83,7 @@ The Aliases tab allows the user to add multiple aliases for the organization.  T
 
 ##### Contacts
 
-[[https://github.com/coral-erm/wiki-images/blob/main/organizations/organizationsContactView.png]]
+[[https://github.com/coral-erm/wiki-images/blob/main/organizations/2025_04_organizationsContactView.png]]
 
 
 
