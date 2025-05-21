@@ -107,13 +107,13 @@ Add new login information by selecting the *Add New External Login* link.
 
 Most of the fields are self-explanatory, with the exception of
 
-* **Login Type:** Category of login.  Default values are Admin, FTP, Marc, Statistics, Support, Other. You create additional login types using through the [Admin](https://github.com/coral-erm/wiki-images/blob/main/resources/2025_04_resourcesAdmin.png) page
+* **Login Type:** Category of login.  Default values are Admin, FTP, Marc, Statistics, Support, Other. You create additional login types using through the [Admin] [[https://github.com/coral-erm/wiki-images/blob/main/resources/2025_04_resourcesAdmin.png]] page
 
 * **Local Account Email:** The address of the library personnel registered on the account.
 
 ### Issues
 
-[[https://github.com/coral-erm/wiki-images/blob/main/organizations/organizationsIssuesView.png]]
+[[https://github.com/coral-erm/wiki-images/blob/main/organizations/2025_04_organizationsIssuesView.png]]
 
 The Issues tab is meant for recording general information about an organization that may be valuable over time. One example would be recording when an organization has frequent breaks in access or significant server downtimes. Another example would be having an organization that is often slow when it comes to sending out renewal invoices. The *add new issue* link opens a new window which includes a date and notes field. This field can be handy for recording the institutional knowledge that exists among various personnel.
 
