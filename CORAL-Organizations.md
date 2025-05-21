@@ -119,7 +119,7 @@ The Issues tab is meant for recording general information about an organization 
 
 ###  Licenses
 
-[[https://github.com/coral-erm/wiki-images/blob/main/organizations/organizationsLicensesView.png]]
+[[https://github.com/coral-erm/wiki-images/blob/main/organizations/2025_04_organizationsLicensesView.png]]
 
 The Licenses tab provides links to the license records entered into [CORAL Licensing](http://coral-documentation.readthedocs.io/en/latest/licensing.html) for all licenses where the organization has been identified as the Publisher/Provider. The hyperlinked license name will open the license record in a new window.
 
@@ -131,7 +131,7 @@ The [Admin](https://github.com/coral-erm/coral/wiki/CORAL-Resources#admin) page 
 The *add new user* link on the Admin page opens the following window.  
 
 
-[[https://github.com/coral-erm/wiki-images/blob/main/organizations/organizationsAddNewUser.png]]
+[[https://github.com/coral-erm/wiki-images/blob/main/organizations/2025_04_organizationsAddNewUser.png]]
 
 If you utilize your institution's existing authentication system, the *Login ID* would be the user’s campus ID.
 
