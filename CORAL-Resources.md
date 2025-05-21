@@ -410,7 +410,7 @@ After the import is finally submitted, it'll take users to the final results pag
 
 #### Admin
 
-[[https://github.com/coral-erm/wiki-images/blob/main/resources/resourcesAdmin.PNG]]
+[[https://github.com/coral-erm/wiki-images/blob/main/resources/2025_04_resourcesAdmin.png]]
 
 The *Admin* page is available only to users with admin privileges. It is
 the page through which field values are customized and through which
