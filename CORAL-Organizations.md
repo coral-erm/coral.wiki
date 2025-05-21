@@ -4,7 +4,7 @@ CORAL Organizations provides a way to manage contact and account information for
 
 CORAL TIP: New installations pre-populate the Organizations module with numerous organization names.    
 
-### Component Overview
+##  Component Overview
 
 CORAL Organizations has three major components in the main navigation at the top of each page.
 
