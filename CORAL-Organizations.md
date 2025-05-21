@@ -107,7 +107,7 @@ Add new login information by selecting the *Add New External Login* link.
 
 Most of the fields are self-explanatory, with the exception of
 
-* **Login Type:** Category of login.  Default values are Admin, FTP, Marc, Statistics, Support, Other. You create additional login types using through the [Admin](https://github.com/coral-erm/wiki-images/blob/main/resources/2025_04_resourcesAdmin.png) page.
+* **Login Type:** Category of login.  Default values are Admin, FTP, Marc, Statistics, Support, Other. You create additional login types using through the [Admin](https://github.com/coral-erm/coral/wiki/CORAL-Resources#admin) page.
 
 * **Local Account Email:** The address of the library personnel registered on the account.
 
