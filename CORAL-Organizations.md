@@ -96,11 +96,11 @@ Contact information can be entered in either CORAL Organizations or CORAL Resour
 
 ##### Accounts
 
-[[https://github.com/coral-erm/wiki-images/blob/main/organizations/organizationsAccountView.png]]
+[[https://github.com/coral-erm/wiki-images/blob/main/organizations/2025_04_organizationsAccountView.png]]
 
 The Accounts tab is used for storing login information that library personnel use for site administration, gathering usage statistics, etc.
 
-Account login information can be entered in either CORAL Organizations or CORAL Resources. Account login information which is resource specific may be entered in [CORAL Resources](http://coral-documentation.readthedocs.io/en/latest/resources.html#account). Account login information that is not resource specific (ex. A single administrator login for all Gale databases) should be entered here in CORAL Organizations. Information stored at the organization level will be inherited by individual resources within CORAL Resources.
+Account login information can be entered in either CORAL Organizations or CORAL Resources. Account login information which is resource specific may be entered in [CORAL Resources](https://github.com/coral-erm/coral/wiki/CORAL-Resources). Account login information that is not resource specific (ex. A single administrator login for all Gale databases) should be entered here in CORAL Organizations. Information stored at the organization level will be inherited by individual resources within CORAL Resources.
 
 Add new login information by selecting the *Add New External Login* link.
 
