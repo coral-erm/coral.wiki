@@ -1,5 +1,5 @@
 
-### About CORAL Licensing ###
+#  About CORAL Licensing ###
 
 CORAL Licensing provides a way to store and access digital copies of current
 and expired license agreements and related documents as well as
@@ -11,14 +11,14 @@ CORAL Licensing is a flexible document management system, useful in
 anticipating a variety of agreements and institutional goals for
 managing agreements. The module allows users to identify license
 clauses most important to record and track from an institutional point
-of view. With related features like a clause comparison function, and functionality to integrate the Terms Tool with your library's resource discovery system or OpenURL link resolver, licensing terms can be setup to display in other systems such as SFX, or EBSCO Full Text Finder, and Ex Libris (formerly Serials Solutions). The CORAL Licensing module provides a way to make better use of permissions included in the
+of view. With related features like a clause comparison function, and functionality to integrate the Terms Tool with your library's resource discovery system or OpenURL link resolver, licensing terms can be setup to display in other systems such as SFX, or EBSCO Full Text Finder, and 360 Services. The CORAL Licensing module provides a way to make better use of permissions included in the
 license agreement.
 
 *Please note that screenshots and text in this document are just
 examples and do not necessarily reflect terms for a particular
 resource.*
 
-### Component Overview
+##  Component Overview
 
 CORAL Licensing has seven major components in the main navigation at
 the top of each page.
@@ -33,7 +33,7 @@ the top of each page.
 
 #### Home
 
-[[https://github.com/coral-erm/wiki-images/blob/main/licensing/licensingHome.png]]
+[[https://github.com/coral-erm/wiki-images/blob/main/licensing/2025_04_licensingHome.png]]
 
 The home screen contains a search on the left and a list of license records on the right. The search runs against the following fields: license name, publisher/provider, consortium, license status, document type, and expression type.   
 
@@ -41,7 +41,7 @@ The home screen contains a search on the left and a list of license records on t
 
 Select *New License* from the main navigation to begin adding new licensing records.  This will open the License pop-up window. 
 
-[[https://github.com/coral-erm/wiki-images/blob/main/licensing/licensingAddNewLicense.png]]
+[[https://github.com/coral-erm/wiki-images/blob/main/licensing/2025_04_licensingAddNewLicense.png]]
 
 - **License Name:** Name of the license record. A license record can group together all licenses that are either related to each other or related to the same resource. If you have licensed a package of electronic journals from Springer and have over the years collected several licenses and amendments for that package, you can place all of those documents on the same license record.  Then, you need to give the license record a name which gives some indication as to the documents found on that record. In this example ‘Springer Online Journals’ may be a valid license name. If you have license documents for Springer eBooks, you can rename the license to something like 'Springer Online Products'
 
@@ -53,7 +53,7 @@ Select *New License* from the main navigation to begin adding new licensing reco
 
 #### Adding / Editing New License Record
 
-[[https://github.com/coral-erm/wiki-images/blob/main/licensing/licensingLicenseRecord.png]]
+[[https://github.com/coral-erm/wiki-images/blob/main/licensing/2025_04_licensingLicenseRecord.png]]
 
 Here is a license record which has been created for
 'Cambridge University Press Online Journals'. To the right of the
@@ -96,7 +96,7 @@ document. Select *Upload New Document* to begin.
 
 The *Upload New Document* link opens the window in the below screenshot. Here you can fill out the initial details of the document and upload the actual file. Document Name is the only required field.
 
-[[https://github.com/coral-erm/wiki-images/blob/main/licensing/licensingUploadNewDocument.png]]
+[[https://github.com/coral-erm/wiki-images/blob/main/licensing/2025_04_licensingUploadNewDocument.png]]
 
 - **Effective date:**  The effective date of the agreement, if identified and available.
  
@@ -133,7 +133,7 @@ record.
 ##### Adding Expressions
 The *Add New Expression* link opens a pop-up window, where you can add expressions for the documents that have been previously loaded.
 
-[[https://github.com/coral-erm/wiki-images/blob/main/licensing/licensingAddNewExpression.png]]
+[[https://github.com/coral-erm/wiki-images/blob/main/licensing/2025_04_licensingAddNewExpression.png]]
 
 - **Document:** The document name for which you want to add a new expression. The drop-down is pre-populated from the existing document names in the specific license record. This is a required field.
  
@@ -161,12 +161,12 @@ The *Add/view Display Notes* link opens a window which allows you to enter multi
 through this same window. 
 
 
-[[https://github.com/coral-erm/wiki-images/blob/main/licensing/licensingViewEditInternalNotes.png]]
+[[https://github.com/coral-erm/wiki-images/blob/main/licensing/2025_04_licensingViewEditInternalNotes.png]]
 
 
 In the below example, the Interlibrary Loan expression type has been set to use Display Notes and as such the expression is presented with an additional checkbox to the left of the Document Text. 
 
-[[https://github.com/coral-erm/wiki-images/blob/main/licensing/licensingInternalversusDisplayNote.png]]
+[[https://github.com/coral-erm/wiki-images/blob/main/licensing/2025_04_licensingInternalversusDisplayNote.png]]
 
 Internal Notes do not receive this checkbox. When the licensing librarian or other
 appropriate personnel has finished editing the expression
@@ -183,7 +183,7 @@ That’s where the *Terms Tool* tab comes into play. The Terms Tool works with t
 
 Using this tab it is possible to relate a specific license to the covered journals in a specific SFX target or package. 
 
-[[https://github.com/coral-erm/wiki-images/blob/main/licensing/licensingTermsTool.png]]
+[[https://github.com/coral-erm/wiki-images/blob/main/licensing/2025_04_licensingTermsTool.png]]
 
 
 In this example, the Cambridge University Press License Agreement is being associated with the 'Cambridge University Press Journals Complete' target in SFX ('Cambridge University Press Journals Complete' is the SFX target public name). This SFX – License connection allows for the delivery of license terms through the SFX menu as detailed in the Terms Tool User Guide. This tab is meant to be used in conjunction with the Terms Tool and can be disabled for those who do not wish to use it.
@@ -198,7 +198,7 @@ correspondence are two that may be the most common. The Attachments
 tab allows you to upload these additional documents to the license
 record. 
 
-[[https://github.com/coral-erm/wiki-images/blob/main/licensing/licensingAttachments.png]]
+[[https://github.com/coral-erm/wiki-images/blob/main/licensing/2025_04_licensingAttachments.png]]
 
 The date field is not automatically entered by the system. The intention of the date field was to be the date the
 attached document was received but since the date is manually chosen
@@ -207,7 +207,7 @@ open the uploaded file.
 
 #### Licenses in Progress
 
-[[https://github.com/coral-erm/wiki-images/blob/main/licensing/licensingLicensesinProgress.png]]
+[[https://github.com/coral-erm/wiki-images/blob/main/licensing/2025_04_licensingLicensesinProgress.png]]
 
 The *Licenses in Progress* page will show the licenses that are not
 yet complete. It is intended to be used by the licensing staff as a
@@ -224,7 +224,7 @@ view. The *Limit by Expression Type* dropdown allows the user to
 select from among all defined expression types. 
 
 
-[[https://github.com/coral-erm/wiki-images/blob/main/licensing/licensingExpressionComparison.png]]
+[[https://github.com/coral-erm/wiki-images/blob/main/licensing/2025_04_licensingExpressionComparison.png]]
 
 This allows licensing or relevant personnel to compare language for each expression type across all documents. It could be an immensely powerful tool when attempting to
 come up with recommended language during negotiations. The user may
@@ -252,7 +252,7 @@ Each of these fields can have as many values as needed so that the system can be
 
 *Admin* is also where you will edit and manage user permissions. CORAL Licensing has been built with the ability to limit access to select individuals given the confidential nature of license agreements. Users may not access CORAL Licensing until they are first set up with an account by an administrator. The following figure shows the ‘add new user’ window available from the Admin page.
 
-[[https://github.com/coral-erm/wiki-images/blob/main/licensing/licensingAddNewUser.png]]
+[[https://github.com/coral-erm/wiki-images/blob/main/licensing/2025_04_licensingAddNewUser.png]]
 
 **Login ID:**  The user’s unique ID.  If you're using your local campus's authentication system, the ID must match what is in there.  See the technical documentation for more
 details on authentication.
