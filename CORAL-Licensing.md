@@ -1,5 +1,5 @@
 
-#  About CORAL Licensing ###
+##  About CORAL Licensing ###
 
 CORAL Licensing provides a way to store and access digital copies of current
 and expired license agreements and related documents as well as
@@ -18,7 +18,7 @@ license agreement.
 examples and do not necessarily reflect terms for a particular
 resource.*
 
-##  Component Overview
+###   Component Overview
 
 CORAL Licensing has seven major components in the main navigation at
 the top of each page.
