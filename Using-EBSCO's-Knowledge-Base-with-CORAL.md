@@ -31,7 +31,7 @@ After you have finished, an EBSCO KB option will display in the primary navigati
 
 Once you’ve set up the integration, you can search the EBSCO KB for titles, packages, and vendors. 
 
-![Screenshot of EBSCO KB Home Page](img/ebscokb/ebscokbHome.PNG)
+[[https://github.com/coral-erm/wiki-images/blob/main/ebscokb/ebscokbHome.PNG]]
 
 #### To search for titles in the EBSCO KB
 
