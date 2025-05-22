@@ -52,7 +52,7 @@ Once you’ve set up the integration, you can search the EBSCO KB for titles, pa
 6. Select the types of titles (e.g. Book Series or Newsletter) that you want to limit your search to from the Resource Type drop-down list.
 7. Click Go!.
 
-![Screenshot of title search in EBSCO KB](img/ebscokb/ebscokbTitleSearch.PNG)
+[[https://github.com/coral-erm/wiki-images/blob/main/ebscokb/ebscokbTitleSearch.PNG]]
 
 
 
@@ -76,7 +76,7 @@ After your search results are displayed, you can view the details for titles and
 5. Select the types of packages (e.g. Print or Aggregated Full Text) that you want to limit your search to from the Content Type drop-down list.
 6. Click Go!.
 
-![Screenshot of package search in EBSCO KB](img/ebscokb/ebscokbPackageSearch.PNG)
+[[https://github.com/coral-erm/wiki-images/blob/main/ebscokb/ebscokbPackageSearchCoral.PNG]]
  
 After your search results are displayed, you can view the details for packages and import them into CORAL. 
 
@@ -88,11 +88,11 @@ After your search results are displayed, you can view the details for packages a
 3. Type your search terms in the Name field.
 4. Click Go!.
 
-![Screenshot of vendor search in EBSCO KB](img/ebscokb/ebscokbVendorSearch.PNG)
+[[https://github.com/coral-erm/wiki-images/blob/main/ebscokb/ebscokbVendorSearch.PNG]]
 
 After your search results are displayed, you can view the packages associated with a vendor and then import an entire package or individual titles from a package.
 
-![Screenshot of vendor search results in EBSCO KB](img/ebscokb/ebscokbVendorPackageResults.PNG)
+[[https://github.com/coral-erm/wiki-images/blob/main/ebscokb/ebscokbVendorPackageResults.PNG]]
 
 ### Importing titles from the EBSCO KB
 
@@ -132,7 +132,7 @@ EBSCO KB ID (allows subsequent imports to update the resource information rather
 
 2. Type the name of the organization that will be the Provider for the resource that CORAL creates.
 
-![Screenshot of title import for EBSCO KB](img/ebscokb/ebscokbImportTitle.PNG)
+[[https://github.com/coral-erm/wiki-images/blob/main/ebscokb/ebscokbImportTitle.PNG]]
 
 3. Select a **Format** and **Acquisition Type**.
 4. Add any notes, as necessary.
@@ -206,7 +206,7 @@ Specifies the Resource Type that should be associated with the resource that COR
 1. From the list of EBSCO Kb search results, find the package you want to import and click Import.
 2.  Select the import options that you want, then click Import.
 
-![Screenshot of package import for EBSCO KB](img/ebscokb/ebscokbImportPackage.PNG)
+[[https://github.com/coral-erm/wiki-images/blob/main/ebscokb/ebscokbImportPackage.PNG]]
 
 After you start an import, a progress tracker displays. For large imports (greater than 1000 records) this process can take several minutes. If CORAL encounters any errors during the import, the title name and EBSCO KB ID are displayed for each title that had an error. You can use this information to import those titles individually, or you can re-import the package and its titles again.
 
@@ -242,4 +242,4 @@ Note: Selecting a package will select it and ALL of its titles. For a-la-carte t
 For packages that are Selected, you can either deselect the package, and if the package has a corresponding Resource record in CORAL, delete the record.
 Note: Deselecting a package will deselect it and ALL of its titles.
 
-![Screenshot of holdings update for EBSCO KB](img/ebscokb/ebscokbPackageHoldingsUpdatekb.PNG)
+[[https://github.com/coral-erm/wiki-images/blob/main/ebscokb/ebscokbPackageHoldingsUpdatekb.PNG]]
