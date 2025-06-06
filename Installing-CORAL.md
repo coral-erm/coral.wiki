@@ -1,6 +1,6 @@
 ### Installation 
 Installation can occur in one of two ways – either through the web installation script or manually. For a manual installation see [Installing CORAL Manually](https://github.com/coral-erm/coral/wiki/Installing-CORAL-Manually). The web 
-installation will provide advantages over manual installation because it will check MySQL privileges and PHP version and directory permissions.
+installation will provide advantages over manual installation because it will check MySQL privileges, PHP version, and directory permissions.
 
 #### Software Requirements
 
@@ -8,7 +8,7 @@ CORAL 3.0 requires the following:
 
 > PHP 5.5 or above
 > 
-> Required PHP extensions: gettext, mbstring, and mysqlnd
+> Required PHP extensions: gettext, mbstring, mysqli, and mysqlnd
 > 
 > MySQL 5.5 or above (Another alternative supported is MariaDB 10 or above)
 > 
