@@ -40,7 +40,7 @@ This wiki provides documentation for the main branch of CORAL, which may include
 
 ### Installation
 * [Installing CORAL 2.0.1 Documentation](https://github.com/coral-erm/coral/wiki/Installing-CORAL-2.0.1-Documentation).
-* [CORAL 3.0 Installation](https://github.com/coral-erm/coral/wiki/CORAL-3.0-Installation)
+* [CORAL 3.0 Installation Documentation](https://github.com/coral-erm/coral/wiki/CORAL-3.0-Installation)
 
 ### CORAL 3.0 Module Help (Pre-2025.04 release)
 * [CORAL 3.0 Resources Module Help](https://github.com/coral-erm/coral/wiki/CORAL-3.0-Resources-Module-Help)
