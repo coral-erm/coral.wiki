@@ -47,6 +47,7 @@ This wiki provides documentation for the main branch of CORAL, which may include
 * [CORAL 3.0 Organizations Module Help](https://github.com/coral-erm/coral/wiki/CORAL-3.0-Organizations-Module-Help)
 * [CORAL 3.0 Licensing Module Help](https://github.com/coral-erm/coral/wiki/CORAL-3.0-Licensing-Module-Help)
 * [CORAL 3.0 Usage Statistics Module Help](https://github.com/coral-erm/coral/wiki/CORAL-3.0-Usage-Statistics-Module-Help)
+* [CORAL 3.0 Using EBSCO's Knowledge Base with CORAL](https://github.com/coral-erm/coral/wiki/CORAL-3.0-Using-EBSCO's-Knowledge-Base-with-CORAL)
 
 ### CORAL 1.x Documentation
 * [CORAL 1.x Resource Module User Guide](https://github.com/coral-erm/coral/wiki/CORAL-1.x-Resource-Module-User-Guide)
