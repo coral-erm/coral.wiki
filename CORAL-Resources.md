@@ -65,7 +65,7 @@ another record with the same resource name already exists.
 #### The Resource Record
 ##### Product
 
-[[https://github.com/coral-erm/wiki-images/blob/main/resources/resourcesProduct.PNG]]
+![Resource Record](https://github.com/coral-erm/wiki-images/blob/main/resources/2025_04_resourcesProduct.PNG)
 
 The resource record contains nine tabs where the information about the
 resource is logically grouped. The first tab, *Product*, contains the
@@ -74,7 +74,7 @@ identifies and defines the resource.
 
 ##### Edit product details
 
-[[https://github.com/coral-erm/wiki-images/blob/main/resources/resourcesEditResource.PNG]]
+![Edit Resource Screen](https://github.com/coral-erm/wiki-images/blob/main/resources/2025_04_resourcesEditResource.PNG)
 
  The information on the *Product* tab can be edited by following the
  *Edit Product Details* link or by using the edit icon on the tab. The
@@ -105,8 +105,7 @@ that were no longer available but for which there was value in retaining
 a record in CORAL.
 
 ##### Add new note 
-[[https://github.com/coral-erm/wiki-images/blob/main/resources/resourcesAddNewNote.PNG]]
-
+![Add Note Pop-up](https://github.com/coral-erm/wiki-images/blob/main/resources/2025_04_resourcesAddNewNote.PNG)
 
 An additional notes feature has been added to the *Product*,
 *Acquisitions* and *Access* tab. The note will be visible only on the
