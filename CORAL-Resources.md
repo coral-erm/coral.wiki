@@ -503,6 +503,8 @@ the *Admin* page which needs to be described in more detail; Alert
 Settings.
 
 ##### Alert settings
+
+
  [[https://github.com/coral-erm/wiki-images/blob/main/resources/resourcesAdminAlertSettings.PNG]]
 
 These alert settings determine the functionality of the alert feature
