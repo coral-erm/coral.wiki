@@ -24,7 +24,7 @@
 
 #### Home
 
-[[![CORAL Resource Module Homepage](https://drive.google.com/file/d/1SHc2T6ATAJPXDL63B4Wt0axIulH9VMGE/view?usp=drive_link)]]
+[[![CORAL Resource Module Homepage](https://github.com/coral-erm/wiki-images/blob/main/resources/2025_04_Resources_Module_Home.png)]]
 
 Home provides both search and A-Z browse access to the resource records.
 The *Name (contains)* field searches against resource name, resource
@@ -34,7 +34,7 @@ results can be exported to a spreadsheet using the excel icon in the
 upper right corner. The exported file includes more fields than what are
 displayed on the search results page.
 
-[[https://github.com/coral-erm/wiki-images/blob/main/resources/resourcesAddNewResource .png]]
+[[https://github.com/coral-erm/wiki-images/blob/main/resources/resourcesAddNewResource.png]]
 
 
 All new resource records are added through this form. The form includes
