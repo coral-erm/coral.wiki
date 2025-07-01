@@ -34,7 +34,7 @@ results can be exported to a spreadsheet using the excel icon in the
 upper right corner. The exported file includes more fields than what are
 displayed on the search results page.
 
-[[https://github.com/coral-erm/wiki-images/blob/main/resources/resourcesAddNewResource.png]]
+![Add New Resource Form](https://github.com/coral-erm/wiki-images/blob/main/resources/2025_04_resourcesAddNewResource.png)
 
 
 All new resource records are added through this form. The form includes
