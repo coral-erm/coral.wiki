@@ -1,4 +1,4 @@
-### About CORAL Resources
+## About CORAL Resources
 
  CORAL Resources aids in the management of the electronic resource workflow
  from the initial request through the acquisition process and into
@@ -7,7 +7,7 @@
  queue in which automated email alerts indicate to staff when new tasks
  are available. There is an option to integrate the EBSCO KB if your library uses this product. For information on how to integrate the EBSCO KB see this help [document](https://github.com/coral-erm/coral/wiki/Using-EBSCO's-Knowledge-Base-with-CORAL).
 
-### Component Overview
+## Component Overview
 
  CORAL Resources has five major components in the primary navigation at
  the top of each page.
@@ -22,7 +22,7 @@
 
  • Admin
 
-#### Home
+## Home
 
 ![CORAL Resource Module Homepage](https://github.com/coral-erm/wiki-images/blob/main/resources/2025_04_Resources_Module_Home.png)
 
@@ -61,8 +61,8 @@ Please note that the system does allow duplicate records for the same
 resource to be entered. The form will however alert the user that
 another record with the same resource name already exists.
 
-#### The Resource Record
-##### Product
+## The Resource Record
+### Product
 
 ![Product Tab of the Resource Record](https://github.com/coral-erm/wiki-images/blob/main/resources/2025_04_resourcesProduct.PNG)
 
@@ -71,7 +71,7 @@ resource is logically grouped. The first tab, *Product*, contains the
 descriptive information such as name, alias, issn, publisher, etc which
 identifies and defines the resource.
 
-##### Edit product details
+### Edit product details
 
 ![Edit Resource Screen Pop-up Window](https://github.com/coral-erm/wiki-images/blob/main/resources/2025_04_resourcesEditResource.PNG)
 
@@ -103,7 +103,7 @@ status as ‘Archived’. This was intended to be used to identify resources
 that were no longer available but for which there was value in retaining
 a record in CORAL.
 
-##### Add new note 
+### Add new note 
 
 ![Add Note Pop-up Window](https://github.com/coral-erm/wiki-images/blob/main/resources/2025_04_resourcesAddNewNote.PNG)
 
@@ -113,13 +113,13 @@ tab on which it is added. The Note Type field has been included to
 provide context to the note. The values for the Note Type field can be
 customized through the *Admin* page.
 
-##### Orders
+### Orders
 
 ![Orders Tab of the Resource Record](https://github.com/coral-erm/wiki-images/blob/main/resources/2025_04_resourcesOrders.PNG)
 
 The Orders information allows for tracking of multiple orders for each resource.  Users can choose between "create new order," "clone order," and "edit order information."  
 
-##### Create and Edit order information
+### Create and Edit order information
 
 ![Edit Order Pop-up Window](https://github.com/coral-erm/wiki-images/blob/main/resources/2025_04_resourcesEditOrder.PNG)
 
@@ -149,14 +149,14 @@ The values can be customized through the *Admin* page. Order number and
 System Number fields are meant to provide match points with the ILS. 
 
 
-##### Acquisitions
+### Acquisitions
 
 ![Acquisitions Tab of the Resource Record](https://github.com/coral-erm/wiki-images/blob/main/resources/2025_04_resourcesAcquisition.PNG)
 
  The Acquisitions tab contains details of the libraries’ acquisition of
  the resource such as order number, cost, fund, license status, etc.
 
-##### Edit Cost History
+### Edit Cost History
 
 ![Edit Cost History Pop-up Window](https://github.com/coral-erm/wiki-images/blob/main/resources/2025_04_resourcesEditCostInformation.PNG)
 
@@ -165,7 +165,7 @@ Additional cost history can be added through the *Edit Cost History* link. This 
 Note: If enhanced cost history is enabled, then the user will see the following additional fields.
 ![Enhanced Cost History Pop-up Window](https://github.com/coral-erm/wiki-images/blob/main/resources/2025_04_resourcesEnhancedCostHistory.PNG)
 
-##### Edit license and status
+### Edit license and status
 
 ![Edit License Pop-up Window](https://github.com/coral-erm/wiki-images/blob/main/resources/2025_04_resourcesEditLicenses.PNG)
 
@@ -183,7 +183,7 @@ Note: If enhanced cost history is enabled, then the user will see the following 
  link to each associated license is added to the Helpful Links section
  of the resource record for quick navigation between modules.
 
-##### Access
+### Access
 
 ![Access Tab of the Resource Record](https://github.com/coral-erm/wiki-images/blob/main/resources/2025_04_resourcesAccess.PNG)
 
@@ -193,7 +193,7 @@ authentication, simultaneous user limits, authorized sites, etc. The
 access information can be edited by using the edit access information
 link or the matching edit icon.
 
-##### Edit access information
+### Edit access information
 
 ![Edit Access Pop-up Window](https://github.com/coral-erm/wiki-images/blob/main/resources/2025_04_resourcesEditAccess.PNG)
 
@@ -220,7 +220,7 @@ link or the matching edit icon.
  administration. Administrative logins are to be stored on the
  *Accounts* tab.
 
-##### Cataloging
+### Cataloging
 
 ![Cataloging Tab of the Resource Record](https://github.com/coral-erm/wiki-images/blob/main/resources/2025_04_resourcesCataloging.PNG)
 
@@ -231,7 +231,7 @@ link or the matching edit icon.
  information can be edited by using the *Edit Cataloging Details* link or
  the matching edit icon.
 
-##### Edit Cataloging Details
+### Edit Cataloging Details
 
 ![Edit Cataloging Pop-up Window](https://github.com/coral-erm/wiki-images/blob/main/resources/2025_04_resourcesEditCataloging.PNG)
 
@@ -245,7 +245,7 @@ link or the matching edit icon.
  Completed, Ongoing, and Rejected. Checking the OCLC Holdings checkbox indicates that the
  resource is made available in OCLC.
 
-##### Contacts
+### Contacts
 
 ![Contacts Tab of the Resource Record](https://github.com/coral-erm/wiki-images/blob/main/resources/2025_04_resourcesContacts.PNG)
 
@@ -261,7 +261,7 @@ Resources Module includes a Contact Role field for each contact
 (support, invoicing, etc). The values for Contact Role can be edited
 through the *Admin* page.
 
-##### Account
+### Account
 
 ![Account Tab of the Resource Record](https://github.com/coral-erm/wiki-images/blob/main/resources/2025_04_resourcesAccount.PNG)
 
@@ -277,7 +277,7 @@ will be inherited and displayed here on the *Accounts* tab. As with
 Organizations, the Resources Module includes a Login Type field. The
 values for Login Type can be edited through the *Admin* page.
 
-##### Issues
+### Issues
 
 ![Issues Tab of the Resource Record](https://github.com/coral-erm/wiki-images/blob/main/resources/2025_04_resourcesIssues.PNG)
 
@@ -301,7 +301,7 @@ Users can record downtime related to the resource record via the *Report New Dow
 
 The *View Current/Upcoming Downtime* will display all current or upcoming downtime reports, either organizational level or resource level. To archive/close a downtime report, click on the *resolve* link and the archived downtime should appear in the *View Archived Downtime* section. Please note, there is a bug here, resolved downtime reports are not displaying in the designated section. A bug fix is in progress. Organization related downtime should be entered in the *Organization* module. 
 
-##### Attachments
+### Attachments
 
 ![Attachments Tab of the Resource Record](https://github.com/coral-erm/wiki-images/blob/main/resources/2025_04_resourcesAttachments.PNG)
 
@@ -317,7 +317,7 @@ available through the *Attachments* tab. Multiple attachments are grouped and so
  etc) provides context and allows for a way to group the attachments.
  The values for attachment Type can be edited through the *Admin* page.
 
-##### Workflow
+### Workflow
 
 ![Workflow Tab of the Resource Record](https://github.com/coral-erm/wiki-images/blob/main/resources/2025_04_resourcesWorkflow.PNG)
 
@@ -369,8 +369,7 @@ entire workflow as complete even if there are unfinished tasks.
 The *Edit The Current Workflow* link will open a Edit Workflow window, where users can make changes to the workflow. Available edit options include: add a new step, delete a step, assign a group to a step, assign parent step, move a step up or down and configure the number of days for the email reminder for any step.
 Task reminders are often seen in task management software. The email reminder function will remind users after the configured number of days when the step is assigned to the assigned group/member. It's worth noting that the edits made here will not overwrite the workflow configuration in *Admin* tab. 
 
-
-#### My Queue
+### My Queue
 
 ![My Queue Tab CORAL Main Menu](https://github.com/coral-erm/wiki-images/blob/main/resources/2025_04_resourcesMyQueue.PNG)
 
@@ -391,14 +390,14 @@ on their association with a workflow group. Resources are removed from
 the user’s queue once the outstanding workflow task on the resource’s
 *Routing* tab is marked as complete.
 
-#### File Import
+## File Import
 
 ![File Import Tab of the CORAL Main Menu](https://github.com/coral-erm/wiki-images/blob/main/resources/2025_04_resourcesFileImport.PNG)
 
 File Import allows users to import a file into CORAL. Users may choose a file from a local drive. The file has to be a delimited CSV file with any of the three delimiter options: comma, semicolon or pipe delimited.
 The upload button loads the CSV into CORAL.  
 
-##### File Import Configuration
+### File Import Configuration
 
 ![Delimited File Import on the File Import CORAL Main Menu](https://github.com/coral-erm/wiki-images/blob/main/resources/2025_04_resourcesDelimitedFileImport.PNG)
 
@@ -407,7 +406,7 @@ Users can also map a set of order related fields in the Acquisitions section, wh
 
 Once submit, users will be taken to the import preview window. (shown in the screenshot below). 
 
-##### File Import Report Preview
+### File Import Report Preview
 
 ![Delimited File Import Results Page on the File Import CORAL Main Menu](https://github.com/coral-erm/wiki-images/blob/main/resources/2025_04_resourcesImportReportPreview.PNG)
 
@@ -415,7 +414,7 @@ The preview allows users to look at the import summary and choose to either proc
 
 After the import is finally submitted, it'll take users to the final results page. The import will be archived and users can access it again in Imports history. 
 
-#### Admin
+## Admin
 
 ![Users Tab on the Administration Page](https://github.com/coral-erm/wiki-images/blob/main/resources/2025_04_resourcesAdmin.PNG)
 
@@ -423,7 +422,7 @@ The *Admin* page is available only to users with admin privileges. It is
 the page through which field values are customized and through which
 user privilege and access is set.
 
-##### Edit User
+### Edit User
 
 ![Edit User Pop-up Window](https://github.com/coral-erm/wiki-images/blob/main/resources/2025_04_resourcesEditUser.PNG)
 
@@ -436,7 +435,7 @@ credentials that only a select few users need to see. Checking the ‘View
 Accounts’ box on the edit user form will allow the user to see the *Accounts* tab, for
 all other users the *Accounts* tab will be hidden.
 
-##### Workflow / User Group
+### Workflow / User Group
 
 ![Workflow / User Group tab on the Administration Page](https://github.com/coral-erm/wiki-images/blob/main/resources/2025_04_resourcesWorkflowUserGroup.PNG)
 
@@ -445,7 +444,7 @@ workflow routing features. The Resources Module allows for the creation
 of multiple workflow rules based on resource type. The figure above
 shows three workflows including one for paid electronic resources, one for free electronic resources and one for paid electronic monographs. New workflows are added using the add workflow link. Users can also copy any existing workflows by clicking on the yellow duplicate icon. 
 
-##### Edit workflow
+### Edit workflow
 
 ![Edit Workflow Pop-up Window](https://github.com/coral-erm/wiki-images/blob/main/resources/2025_04_resourcesAdminEditWorkflow.PNG)
 
@@ -472,7 +471,7 @@ parent step assigned will become active as soon as the new record is
 submitted. Workflow steps that have an assigned parent step will become
 active once the parent step is marked as complete.
 
-##### Edit user group
+### Edit user group
 
 ![Edit User Group Pop-up Window](https://github.com/coral-erm/wiki-images/blob/main/resources/2025_04_resourcesAdminEditUserGroup.PNG)
 
@@ -483,16 +482,15 @@ active. Users that are assigned to the group will then have the
 in-process resource appear on the *Outstanding Tasks* tabs of their *My
 Queue* pages.
 
-##### Import Configuration
+### Import Configuration
 
 ![Edit Import Configuration Pop-up Window](https://github.com/coral-erm/wiki-images/blob/main/resources/2025_04_resourcesAdminImportConfiguration.PNG)
 
 Here, users can add a new import configuration or edit an existing configuration. 
 
 The instruction for adding a new one or editing an existing one is similar to what's in File Import section described earlier and a configuration name can be entered here. The corresponding column number in the importing csv file can be entered for any field shown in the screenshot. 
-
  
-##### Other Admin Settings
+### Other Admin Settings
 
 There are many other fields which can be customized through the *Admin*
 page. Select the field you wish to edit in the left hand column and then
@@ -502,7 +500,7 @@ this document. There is however an additional setting managed here on
 the *Admin* page which needs to be described in more detail; Alert
 Settings.
 
-##### Alert settings
+### Alert settings
 
 ![Alert Settings Tab on the Administration Page](https://github.com/coral-erm/wiki-images/blob/main/resources/2025_04_resourcesAdminAlertSettings.PNG)
 
