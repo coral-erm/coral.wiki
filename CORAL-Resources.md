@@ -417,7 +417,7 @@ After the import is finally submitted, it'll take users to the final results pag
 
 #### Admin
 
-[[https://github.com/coral-erm/wiki-images/blob/main/resources/2025_04_resourcesAdmin.png]]
+![Users Tab on the Administration Page](https://github.com/coral-erm/wiki-images/blob/main/resources/2025_04_resourcesAdmin.PNG)
 
 The *Admin* page is available only to users with admin privileges. It is
 the page through which field values are customized and through which
@@ -425,8 +425,7 @@ user privilege and access is set.
 
 ##### Edit User
 
-
-[[https://github.com/coral-erm/wiki-images/blob/main/resources/resourcesEditUser.PNG]]
+![Edit User Pop-up Window](https://github.com/coral-erm/wiki-images/blob/main/resources/2025_04_resourcesEditUser.PNG)
 
 The first tab on the page is for editing user accounts. There are three
 privilege levels for the Resources Module; add/edit, view only, and
@@ -439,7 +438,7 @@ all other users the *Accounts* tab will be hidden.
 
 ##### Workflow / User Group
 
-[[https://github.com/coral-erm/wiki-images/blob/main/resources/resourcesWorkflowUserGroup.PNG]]
+![Workflow / User Group tab on the Administration Page](https://github.com/coral-erm/wiki-images/blob/main/resources/2025_04_resourcesWorkflowUserGroup.PNG)
 
 The *Workflow / User Group* tab contains the settings which control the
 workflow routing features. The Resources Module allows for the creation
@@ -448,7 +447,7 @@ shows three workflows including one for paid electronic resources, one for free 
 
 ##### Edit workflow
 
-[[https://github.com/coral-erm/wiki-images/blob/main/resources/resourcesAdminEditWorkflow.PNG]]
+![Edit Workflow Pop-up Window](https://github.com/coral-erm/wiki-images/blob/main/resources/2025_04_resourcesAdminEditWorkflow.PNG)
 
  The above figure shows the form through which workflows are created
  and edited. Here again the workflow being edited is for resources
@@ -474,7 +473,8 @@ submitted. Workflow steps that have an assigned parent step will become
 active once the parent step is marked as complete.
 
 ##### Edit user group
- [[https://github.com/coral-erm/wiki-images/blob/main/resources/resourcesAdminEditUserGroup.PNG]]
+
+![Edit User Group Pop-up Window](https://github.com/coral-erm/wiki-images/blob/main/resources/2025_04_resourcesAdminEditUserGroup.PNG)
 
 Each step or task in a workflow must be assigned to a user group. Enter
 a group name and a group email address. An email alert will be sent to
@@ -485,7 +485,7 @@ Queue* pages.
 
 ##### Import Configuration
 
-[[https://github.com/coral-erm/wiki-images/blob/main/resources/resourcesAdminImportConfiguration.PNG]]
+![Edit Import Configuration Pop-up Window](https://github.com/coral-erm/wiki-images/blob/main/resources/2025_04_resourcesAdminImportConfiguration.PNG)
 
 Here, users can add a new import configuration or edit an existing configuration. 
 
@@ -504,8 +504,7 @@ Settings.
 
 ##### Alert settings
 
-
- [[https://github.com/coral-erm/wiki-images/blob/main/resources/resourcesAdminAlertSettings.PNG]]
+![Alert Settings Tab on the Administration Page](https://github.com/coral-erm/wiki-images/blob/main/resources/2025_04_resourcesAdminAlertSettings.PNG)
 
 These alert settings determine the functionality of the alert feature
 associated with the subscription period end date on the *Acquisitions*
