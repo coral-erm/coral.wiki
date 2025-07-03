@@ -5,9 +5,8 @@ The steering committee consists of the individuals and libraries that have decid
 ### Who is on the committee?
 
 Current members: [as of 4/22/2024]
-
-* Rebecca Tatterson, Chair of Steering Committee, East Carolina University (Electronic Resources Librarian)
-* Tim Streasick, Vice-Chair of Steering Committee, University of Michigan - Dearborn (Electronic Resources Librarian)
+* Tim Streasick, Chair of Steering Committee, University of Michigan - Dearborn (Electronic Resources Librarian)
+* Rebecca Tatterson, East Carolina University (Electronic Resources Librarian)
 * Michael Reese, East Carolina University (Lead Developer)
 * Beth Ashmore, North Carolina State University, (Associate Head, Acquisitions and Discovery)
 * Michael Kares, Jessup University, (Electronic Resources Librarian)
@@ -38,7 +37,7 @@ Past members:
 * Paul Poulain, BibLibre
 * Matthias Meusburger, BibLibre (Developer)
 
-Anyone with a desire to contribute, and the time to do so, is welcome to join. Please [email Rebecca Tatterson, Chair of the Steering Committee](mailto:tattersonr17@ecu.edu) and express your interest!
+Anyone with a desire to contribute, and the time to do so, is welcome to join. Please [email Tim Streasick, Chair of the Steering Committee](mailto:streatim@umich.edu) and express your interest!
 
 ### What does the committee do?
 
