@@ -24,8 +24,8 @@ navigation at the top of each page.
 [[https://github.com/coral-erm/wiki-images/blob/main/usage_stats/2025_04_usageHomeScreen.png]]
 
 Reports can be uploaded through the homepage, or harvested via SUSHI. CORAL Usage
-Statistics currently supports COUNTER 4 and 5 and the various report formats, for example reports supported for COUNTER 4 are the JR1 and other formats and for COUNTER 5 the TR_J1, TR_B1, PR_P1, etc. or any report that
-has been formatted according to COUNTER standards. All reports must first be
+Statistics currently supports COUNTER 4 and 5 and the various report formats, for example, reports supported for COUNTER 4 are the JR1 and other standard formats and for COUNTER 5 the TR_J1, TR_B1, PR_P1, and other standard formats. Additionally, any report that
+has been formatted according to COUNTER standards is supported as well. All reports must first be
 saved as tab delimited text files before being loaded into CORAL.
 
 On the left column of the page are the options for loading the
