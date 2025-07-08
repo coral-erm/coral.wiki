@@ -28,7 +28,7 @@ Statistics currently supports COUNTER 4 and 5 and the various report formats, fo
 has been formatted according to COUNTER standards is supported as well. All reports must first be
 saved as tab delimited text files before being loaded into CORAL.
 
-[[https://github.com/coral-erm/wiki-images/blob/main/usage_stats/2025_04_usageimport.png]]
+[[https://github.com/coral-erm/wiki-images/blob/main/usage_stats/2025_04_usageImport.png]]
 
 On the left column of the page are the options for loading the
 statistics reports. Notice that there are two checkboxes which accompany
