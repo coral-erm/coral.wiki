@@ -54,15 +54,15 @@ it is committed to the database. This allows the user a chance to scan
 the data for errors before deciding to either confirm the upload or to
 cancel.
 
-[[https://github.com/coral-erm/wiki-images/blob/main/usage_stats/usageFileUploadSuccessful.png]]
+[[https://github.com/coral-erm/wiki-images/blob/main/usage_stats/2025_04_usageFileUploadSuccessful.png]]
 
 #### File Import / SUSHI
 
-[[https://github.com/coral-erm/wiki-images/blob/main/usage_stats/usageNewPlatform.png]]
+[[https://github.com/coral-erm/wiki-images/blob/main/usage_stats/2025_04_usageNewPlatform.png]]
 
 #### SUSHI Connection / SUSHI
 
-[[https://github.com/coral-erm/wiki-images/blob/main/usage_stats/UsageSUSHIconnection.png]]
+[[https://github.com/coral-erm/wiki-images/blob/main/usage_stats/2025_04_UsageSUSHIconnection.png]]
 
 When a new file is loaded an entry for each Platform and Publisher
 combination listed in the file is created. It is through the Publisher /
@@ -72,7 +72,7 @@ login required to download new reports from the publishers’ website. The ‘vi
 brings the user to the following detailed information page for the
 publisher or platform selected.
 
-[[https://github.com/coral-erm/wiki-images/blob/main/usage_stats/usageLoginsTab.png]]
+[[https://github.com/coral-erm/wiki-images/blob/main/usage_stats/2025_04_usageLoginsTab.png]]
 
 Seen here is the platform record. The information is
 separated among four tabs; Logins, Notes, Statistics and Titles. The
@@ -80,7 +80,7 @@ Logins tab contains the administrator username/password login required
 to download new statistics reports. This information can be added in two
 ways. First, the login can be added to the record using the ‘add new
 login’ link. This opens a new pop-up edit window where the login type,
-username, password, url and any pertinent notes are entered.
+username, password, URL and any pertinent notes are entered.
 Alternatively, if the login already exists in the Organizations module a
 link to the Organization record can be added. This will then display any
 matching logins from the Organizations module here in CORAL Usage.
@@ -94,7 +94,7 @@ point of entry for all account logins within CORAL Organizations. Logins
 can however still be entered directly within CORAL Usage Statistics if
 preferred.
 
-[[https://github.com/coral-erm/wiki-images/blob/main/usage_stats/usageInterfaceNotes.png]]
+[[https://github.com/coral-erm/wiki-images/blob/main/usage_stats/2025_04_usageInterfaceNotes.png]]
 
 The Notes tab allows the user to identify the years for which statistics
 are available as well as identifying which years are COUNTER compliant
@@ -103,14 +103,14 @@ field. This field is displayed to library personnel within the Usage
 Reporting Add-On page explained later in this document. It is meant for
 public notes that give added context to the statistics.
 
-[[https://github.com/coral-erm/wiki-images/blob/main/usage_stats/usageTitlesTab.png]]
+[[https://github.com/coral-erm/wiki-images/blob/main/usage_stats/2025_04_usageTitlesTab.png]]
 
 The Titles tab displays all of the titles that were included in the
 uploaded reports for each Platform and Publisher. A quick scan of this
 page after loading a new report will allow the user to check for any
 data problems such as duplicate titles or missing ISSN information. 
 
-[[https://github.com/coral-erm/wiki-images/blob/main/usage_stats/usageStatsManagementTab.png]]
+[[https://github.com/coral-erm/wiki-images/blob/main/usage_stats/2025_04_usageStatsManagementTab.png]]
 
 The Statistics tab shows all the statistics which have been loaded for
 the specific Platform or Publisher sorted with most recent year first.
@@ -140,7 +140,7 @@ and red with red being the worst and most extreme outliers.
 
 #### Admin
 
-[[https://github.com/coral-erm/wiki-images/blob/main/usage_stats/usageAdminMain.png]]
+[[https://github.com/coral-erm/wiki-images/blob/main/usage_stats/2025_04_usageAdminMain.png]]
 
 There are three sections on the CORAL Usage Statistics Admin page;
 Users, Email Addresses and Outlier Parameters. When adding new users to
@@ -174,7 +174,7 @@ of the percentage increase from the previous twelve month average.
 
 #### Report Options
 
-[[https://github.com/coral-erm/wiki-images/blob/main/usage_stats/usageReportUpdate.png]]
+[[https://github.com/coral-erm/wiki-images/blob/main/usage_stats/2025_04_usageReportUpdate.png]]
 
 If the Usage Reporting Add-on is installed, the Report Options page will
 appear. This page allows editing of the values that display in the
