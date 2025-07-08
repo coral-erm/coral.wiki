@@ -21,7 +21,7 @@ navigation at the top of each page.
 
 #### Home
 
-[[https://github.com/coral-erm/wiki-images/blob/main/usage_stats/usageHomeScreen.png]]
+[[https://github.com/coral-erm/wiki-images/blob/main/usage_stats/2025_04_usageHomeScreen.png]]
 
 New statistics reports are uploaded through the Home page. CORAL Usage
 Statistics currently supports JR1 and TR_J1 reports or any report that
