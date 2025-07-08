@@ -1,8 +1,8 @@
 ### About CORAL Usage Statistics
 
-CORAL Usage Statistics provides a solution for storing and managing usage reports for your electronic
-resources. The module allows you to import and store Counter 4 and 5 reports and also provides functionality to setup SUSHI harvesting. 
-You have the option to import COUNTER reports manually into CORAL, or set up SUSHI connections to run imports on a scheduled basis. 
+CORAL Usage Statistics provides a solution for storing and managing usage reports related to your electronic resources. The module supports the import of both COUNTER 4 and COUNTER 5 reports and includes functionality for configuring SUSHI harvesting.
+
+Users have the flexibility to either manually upload COUNTER reports into CORAL or automate the process by setting up SUSHI connections to retrieve reports on a scheduled basis.
 
 ### Component Overview
 
@@ -23,8 +23,8 @@ navigation at the top of each page.
 
 [[https://github.com/coral-erm/wiki-images/blob/main/usage_stats/2025_04_usageHomeScreen.png]]
 
-New statistics reports are uploaded through the Home page. CORAL Usage
-Statistics currently supports JR1 and TR_J1 reports or any report that
+Reports can be uploaded through the homepage. CORAL Usage
+Statistics currently supports COUNTER 4 and 5 and the various report formats, for example COUNTER 4 JR1 and other formats and COUNTER 5 TR_J1, TR_B1, PR_P1, etc. or any report that
 has been formatted according to COUNTER standards. All reports must first be
 saved as tab delimited text files before being loaded into CORAL.
 
