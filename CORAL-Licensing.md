@@ -11,7 +11,7 @@ CORAL Licensing is a flexible document management system, useful in
 anticipating a variety of agreements and institutional goals for
 managing agreements. The module allows users to identify license
 clauses most important to record and track from an institutional point
-of view. With related features like a clause comparison function, and functionality to integrate the Terms Tool with your library's resource discovery system or OpenURL link resolver, licensing terms can be setup to display in other systems such as SFX, or EBSCO Full Text Finder, and 360 Services. The CORAL Licensing module provides a way to make better use of permissions included in the
+of view. With related features like a clause comparison function, and functionality to integrate the Terms Tool with your library's resource discovery system or OpenURL link resolver, licensing terms can be setup to display in other systems such as SFX, or EBSCO Full Text Finder, and Ex Libris 360 Services. The CORAL Licensing module provides a way to make better use of permissions included in the
 license agreement.
 
 *Please note that screenshots and text in this document are just
