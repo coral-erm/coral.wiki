@@ -56,7 +56,7 @@ Select *New License* from the main navigation to begin adding new licensing reco
 [[https://github.com/coral-erm/wiki-images/blob/main/licensing/2025_04_licensingLicenseRecord.png]]
 
 Here is a license record which has been created for
-'Cambridge University Press Online Journals'. To the right of the
+'American Association for the Advancement of Science'. To the right of the
 license name are the options to remove the license or to edit the
 name, publisher/provider and consortia. Selecting *Edit Organization* next to the publisher/provider name takes you to the Cambridge University Press record within CORAL Organizations. To the far right is the *License Status* dropdown field where you can assign a license record status.  CORAL Licensing includes the following default statuses.
 
