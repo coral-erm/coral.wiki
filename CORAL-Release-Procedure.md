@@ -1,13 +1,13 @@
 ### CORAL Release Day
-CORAL is released on a non-Friday weekday. CORAL releases are planned twice a year: February and August. 
+CORAL is released on a non-Friday weekday. Major CORAL releases are planned twice a year: April and October. 
 ### CORAL Release Checklist
 1. Branches
-   * Master: reflect what’s in the production environment, only tagged release
-   * Develop: contain completed (and tested) upcoming features
+   * [Master](https://github.com/coral-erm/coral/tree/master) - Reflects what’s in the production environment, only tagged release
+   * [Development](https://github.com/coral-erm/coral/tree/development) - Contains completed (and tested) upcoming features
 2. Users/SC create issues on Github
    * Users report issues via Github or in the CORAL Community Discussion and SC member can create issues in Github for community members if necessary
    * Label Issues as bugs or enhancements or for SC review
-3. SC reviews issues and decides on milestone label. The milestone label follows the format [Year].[Month]. For example 2020.09
+3. SC reviews issues and decides on milestone label. The milestone label follows the format [Year].[Month].[Hotfix (if applicable)]. For example 2020.09 or 2024.04.03.
 4. Developers create pull requests targeting the development branch
    * Link pull requests to issues
    * Add milestone to pull request
@@ -25,7 +25,7 @@ CORAL is released on a non-Friday weekday. CORAL releases are planned twice a ye
     * Issue status need to be closed as they are merged. 
 13. Developers/Release Manager publish the release with release notes	
 14. Documentation task group update website and announce release to users. Not needed for beta release.
-    * Update download page https://coral-erm.org/download/
+    * Update download page [https://coral-erm.org/download/](https://coral-erm.org/download/)
     * Prepare announcement on social media, news section on website and any community communication platforms 
 
 ### Roles
