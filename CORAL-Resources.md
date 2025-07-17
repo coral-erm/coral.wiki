@@ -322,8 +322,7 @@ available through the *Attachments* tab. Multiple attachments are grouped and so
 ![Workflow Tab of the Resource Record](https://github.com/coral-erm/wiki-images/blob/main/resources/2025_04_resourcesWorkflow.PNG)
 
 The *Workflow* tab shows the workflow through which the resource needs to
-follow. The workflow and routing rules can be customized through the
-*Admin* page. That process is described later on in this document.
+follow. The workflow rules can be customized through the *Admin* page. That process is described later on in this document.
 
 The figure above shows a sample workflow. The first column ‘Step’ is the
 name of the task which needs to be performed. The second column ‘Group’
@@ -339,7 +338,7 @@ any unnecessary step. Please note the deleted steps only apply to this local res
 and it will not overwrite the workflow steps in *Admin* tab. 
 
 There are two additional steps which happen as part of each workflow
-that are not identified as tasks on the *Routing* tab. An email alert is
+that are not identified as tasks on the *Workflows* tab. An email alert is
 sent out by the system when a new record is added. The email is sent to
 a master email address that is specified in a configuration file
 (configuration.ini). The variable which sets the email address is named
@@ -356,8 +355,8 @@ As shown in the figure above, selecting a group from the dropdown list will assi
 The reassignment can apply to all later steps if the checkbox 
 "Apply to all later steps" is selected. 
  
-The *Routing* tab includes four additional features displayed as links on
-the bottom of the page as seen in the screenshot of Routing. The *restart
+The *Workflows* tab includes four additional features displayed as links on
+the bottom of the page as seen in the screenshot of Workflows. The *restart
 workflow* link allows anyone with admin privilege to restart the entire
 workflow process, either in-progress workflows or completed workflows. 
 All completed workflows will be archived automatically and can be viewed 
