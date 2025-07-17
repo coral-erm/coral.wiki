@@ -355,7 +355,7 @@ As shown in the figure above, selecting a group from the dropdown list will assi
 The reassignment can apply to all later steps if the checkbox 
 "Apply to all later steps" is selected. 
  
-The *Workflows* tab includes four additional features displayed as links on
+The *Workflow* tab includes four additional features displayed as links on
 the bottom of the page as seen in the screenshot of Workflows. The *restart
 workflow* link allows anyone with admin privilege to restart the entire
 workflow process, either in-progress workflows or completed workflows. 
@@ -363,7 +363,7 @@ All completed workflows will be archived automatically and can be viewed
 through the *Display Archived Workflows* link. The *mark entire workflow complete* link marks the
 entire workflow as complete even if there are unfinished tasks.
 
-[[https://github.com/coral-erm/wiki-images/blob/main/resources/resourcesRouting.PNG]]
+[[https://github.com/coral-erm/wiki-images/blob/main/resources/2025_04_resourcesRouting.PNG]]
 
 The *Edit The Current Workflow* link will open a Edit Workflow window, where users can make changes to the workflow. Available edit options include: add a new step, delete a step, assign a group to a step, assign parent step, move a step up or down and configure the number of days for the email reminder for any step.
 Task reminders are often seen in task management software. The email reminder function will remind users after the configured number of days when the step is assigned to the assigned group/member. It's worth noting that the edits made here will not overwrite the workflow configuration in *Admin* tab. 
@@ -387,7 +387,7 @@ yet been completed. Clicking on the resource name or ID number will open
 the full resource record. Resources are assigned to a user’s queue based
 on their association with a workflow group. Resources are removed from
 the user’s queue once the outstanding workflow task on the resource’s
-*Routing* tab is marked as complete.
+*Workflow* tab is marked as complete.
 
 ## File Import
 
@@ -439,7 +439,7 @@ all other users the *Accounts* tab will be hidden.
 ![Workflow / User Group tab on the Administration Page](https://github.com/coral-erm/wiki-images/blob/main/resources/2025_04_resourcesWorkflowUserGroup.PNG)
 
 The *Workflow / User Group* tab contains the settings which control the
-workflow routing features. The Resources Module allows for the creation
+workflow features. The Resources Module allows for the creation
 of multiple workflow rules based on resource type. The figure above
 shows three workflows including one for paid electronic resources, one for free electronic resources and one for paid electronic monographs. New workflows are added using the add workflow link. Users can also copy any existing workflows by clicking on the yellow duplicate icon. 
 
@@ -463,7 +463,7 @@ group to each step is required and as such it is necessary to create the
 groups before creating workflows.
 
 The blue arrows on the left side of the form determine the display order
-in which the workflow steps will appear on the *Routing* tab. The arrows
+in which the workflow steps will appear on the *Workflow* tab. The arrows
 do not determine the order in which the steps occur in the workflow.
 That order is determined by the Parent Step. Workflow steps that have no
 parent step assigned will become active as soon as the new record is
