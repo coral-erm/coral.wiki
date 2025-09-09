@@ -1,6 +1,6 @@
 * [Coding Guidelines](https://github.com/Coral-erm/Coral/wiki/Coding-Guidelines)
 * [Steering Committee](https://github.com/Coral-erm/Coral/wiki/Steering-Committee)
-  * [Recent Meetings and Minutes](https://github.com/coral-erm/coral/wiki/SC-Meetings-and-Minutes)
+  * [Recent Meetings and Minutes](https://github.com/coral-erm/coral/wiki/Recent-Meetings-and-Minutes)
   * [Pre-2023 Meetings and Minutes](https://github.com/coral-erm/coral/wiki/Pre%E2%80%902023-Meetings-and-Minutes)
 * [Web Committee](https://github.com/coral-erm/coral/wiki/Web-Committee)
   * [Meetings and Minutes](https://github.com/coral-erm/coral/wiki/WC-Meetings-and-Minutes)
