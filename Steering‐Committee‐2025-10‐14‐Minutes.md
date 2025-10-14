@@ -15,7 +15,7 @@
      * Q&A with Steering Committee Members
      * Discussion about how community members are using CORAL.
    * Rebecca will take the lead with Beth and Michael assisting. 
-3. Tutorial Videos 
+4. Tutorial Videos 
    * No present update.
    * Tim committed to recording an installation video for use. 
    
