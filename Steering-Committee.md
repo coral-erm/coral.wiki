@@ -14,7 +14,6 @@ Current members: [as of 4/22/2024]
 
 Affiliate Members:
 
-* Andy Panayiotou, SirsiDynix (Product Manager)
 * Lisa Carlucci, Equinox Open Library Initiative (Executive Director)
 * Mike Rylander, Equinox Open Library Initiative
 * Jennifer Weston, Equinox Open Library Initiative
@@ -36,6 +35,7 @@ Past members:
 * Tommy Keswick, CalTech (Digital Technologies Development Librarian)
 * Paul Poulain, BibLibre
 * Matthias Meusburger, BibLibre (Developer)
+* Andy Panayiotou, SirsiDynix (Product Manager)
 
 Anyone with a desire to contribute, and the time to do so, is welcome to join. Please [email Tim Streasick, Chair of the Steering Committee](mailto:streatim@umich.edu) and express your interest!
 
