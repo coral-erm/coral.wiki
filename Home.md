@@ -28,6 +28,7 @@ You can find additional information on the project website (http://coral-erm.org
 ## Various
 * [Glossary](https://github.com/Coral-erm/Coral/wiki/Glossary-of-Terms-and-Fields)
 * [Import Tool](https://github.com/Coral-erm/Coral/wiki/Import-tool)
+* [Videos Latest Release] (https://vimeo.com/library)
 * [Videos](https://vimeo.com/coralerm)
 * [SirsiDynix BLUECloud eRM help](https://js-erm-helps.bc.sirsidynix.net/Content/Home.htm)
 
