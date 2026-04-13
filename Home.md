@@ -33,7 +33,7 @@ You can find additional information on the project website (http://coral-erm.org
 * [CORAL ERM Usage Statistics Module Tutorial](https://vimeo.com/1153386951?fl=ip&fe=ec)
 * [CORAL Licensing Module Tutorial](https://vimeo.com/1153400637?fl=pl&fe=sh)
 * [CORAL Organizations Module Tutorial](https://vimeo.com/1153410011?fl=pl&fe=sh)
-* [Videos](https://vimeo.com/coralerm)
+* [CORAL 3.0 Videos](https://vimeo.com/coralerm)
 * [SirsiDynix BLUECloud eRM help](https://js-erm-helps.bc.sirsidynix.net/Content/Home.htm)
 
 
