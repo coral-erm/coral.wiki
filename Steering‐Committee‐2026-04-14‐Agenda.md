@@ -4,4 +4,3 @@
    - [Agenda](https://docs.google.com/document/d/14VBrtX__g2-Nc4R3vfauN5RHw-abKpKG4v6PYhxosSY/edit?usp=sharing)
    - Work through Logistics Questions
 4. Any other business?
-   - None reported.
