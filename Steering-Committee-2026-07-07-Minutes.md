@@ -6,10 +6,12 @@
 2. CORAL YouTube Account
    - Videos have been migrated!
    - [YouTube channel](https://www.youtube.com/@CORAL-ERM/videos)
+   - We need to update Wiki and website with new links to the YouTube channel. Rebecca will review both locations for that.
 3. CORAL Website Hosting
    - Two alternatives 
      - Tim's supervisor has approved him hosting the site on the library's webserver.
      - Still will be using Dreamhost to manage domain registration (and to have a backup account for hosting if institutional affiliation has to change).
+   - SC approved going with Dearborn for now. Tim will begin migrating and testing.
 4. CORAL Wiki Review
    - [Creating Releases](https://github.com/coral-erm/coral/wiki/Creating-Releases) - Tim
      - Initial review is to keep it on the Wiki.
@@ -26,3 +28,5 @@
      - Recommended moving to the website and ensuring it is more easy to find.
      - Not only update development priorities with our current priorities, but also outline where we might not currently have development priorities (Usage Statistics Module).
    - General consensus was to focus the Github Wiki on technical documentation. 
+5. Other Business
+   - Worked with ECSU on their installation of CORAL; Rebecca will follow up with them. 
