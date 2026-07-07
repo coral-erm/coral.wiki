@@ -28,12 +28,12 @@ You can find additional information on the project website (http://coral-erm.org
 ## Various
 * [Glossary](https://github.com/Coral-erm/Coral/wiki/Glossary-of-Terms-and-Fields)
 * [Import Tool](https://github.com/Coral-erm/Coral/wiki/Import-tool)
-* [CORAL ERM Installer Tutorial](https://vimeo.com/1151634046?fl=ip&fe=ec)
-* [CORAL ERM Resource Module Tutorial](https://vimeo.com/1151703585?fl=ip&fe=ec)
-* [CORAL ERM Usage Statistics Module Tutorial](https://vimeo.com/1153386951?fl=ip&fe=ec)
-* [CORAL Licensing Module Tutorial](https://vimeo.com/1153400637?fl=pl&fe=sh)
-* [CORAL Organizations Module Tutorial](https://vimeo.com/1153410011?fl=pl&fe=sh)
-* [CORAL 3.0 Videos](https://vimeo.com/coralerm)
+* [CORAL ERM Installer Tutorial](https://youtu.be/eOtJIa8OyM4?si=VpwY-vtsXSUwU3Xn)
+* [CORAL ERM Resource Module Tutorial](https://youtu.be/K1yNvbC1tEY?si=VB-wMpc2LIbHGTC3)
+* [CORAL ERM Usage Statistics Module Tutorial](https://youtu.be/uWgpDQ8Sb-c?si=95lVqDBZXFx4o290)
+* [CORAL Licensing Module Tutorial](https://youtu.be/n2gW2sXn5L0?si=NgdN0LIDbzlNWsFd)
+* [CORAL Organizations Module Tutorial](https://youtu.be/HubiuyBVBSY?si=UIfY9ivmh6j59D3M)
+* [CORAL 3.0 Videos](https://www.youtube.com/channel/UC61i8MkpIvEaf_JCQqEdYlg)
 * [SirsiDynix BLUECloud eRM help](https://js-erm-helps.bc.sirsidynix.net/Content/Home.htm)
 
 
