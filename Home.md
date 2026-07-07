@@ -29,7 +29,7 @@ You can find additional information on the project website (http://coral-erm.org
 * [Glossary](https://github.com/Coral-erm/Coral/wiki/Glossary-of-Terms-and-Fields)
 * [Import Tool](https://github.com/Coral-erm/Coral/wiki/Import-tool)
 * [CORAL ERM Installer Tutorial](https://youtu.be/eOtJIa8OyM4?si=VpwY-vtsXSUwU3Xn)
-* [CORAL ERM Resource Module Tutorial](https://youtu.be/K1yNvbC1tEY?si=VB-wMpc2LIbHGTC3)
+* [CORAL ERM Resource Module Tutorial](https://youtu.be/E8m-7RnUZHU?si=YUNPHivHu4g9Q4T0)
 * [CORAL ERM Usage Statistics Module Tutorial](https://youtu.be/uWgpDQ8Sb-c?si=95lVqDBZXFx4o290)
 * [CORAL Licensing Module Tutorial](https://youtu.be/n2gW2sXn5L0?si=NgdN0LIDbzlNWsFd)
 * [CORAL Organizations Module Tutorial](https://youtu.be/HubiuyBVBSY?si=UIfY9ivmh6j59D3M)
