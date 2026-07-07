@@ -9,7 +9,7 @@ You can find additional information on the project website (http://coral-erm.org
 
 ## General Documentation and Help
 * [Installation](https://github.com/coral-erm/coral/wiki/Installing-CORAL)
-* [Resources Module Help](https://github.com/coral-erm/coral/wiki/CORAL-Resources)
+* [Resources Module Help](https://youtu.be/E8m-7RnUZHU?si=fG3KqlmJ-6IMRS8P)
 * [Organizations Module Help](https://github.com/coral-erm/coral/wiki/CORAL-Organizations)
 * [Licensing Module Help](https://github.com/coral-erm/coral/wiki/CORAL-Licensing)
 * [Usage Statistics Module Help](https://github.com/coral-erm/coral/wiki/CORAL-Usage-Statistics)
