@@ -1,8 +1,8 @@
 Welcome to the CORAL-Main wiki!
 
-![CORAL logo](http://coral-erm.org/wp-content/uploads/2015/07/coral.png)
+![CORAL logo](https://coral-erm.org/wp-content/uploads/2015/07/coral.png)
 
-You can find additional information on the project website (http://coral-erm.org/).
+You can find additional information on the project website (https://coral-erm.org/).
 
 ## Meet the Team
 * [The Steering Committee ](https://github.com/Coral-erm/Coral/wiki/Steering-Committee)
