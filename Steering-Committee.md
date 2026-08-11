@@ -1,6 +1,6 @@
 ### What is the Steering Committee?
 
-The steering committee consists of the individuals and libraries that have decided to contribute their time to developing CORAL and with assisting others by answering questions on this list. There is a level of commitment made for this work which in turn gives the group members the chance to help plan and manage CORAL's future development. It is our attempt at sharing ownership among interested and motivated parties without having to rely on just one institution to manage the product.
+The Steering Committee is made up of individuals and libraries that have chosen to dedicate their time and expertise to the development of CORAL and to supporting the community by answering questions and sharing knowledge. This commitment provides members with the opportunity to help guide, plan, and manage CORAL's future direction. The committee reflects a shared ownership model, bringing together invested and motivated partners to ensure CORAL's continued success without relying on a single institution for leadership and oversight.
 
 ### Who is on the committee?
 
