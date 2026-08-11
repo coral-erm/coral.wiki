@@ -4,4 +4,4 @@
 4. Update the [CORAL website Meet the Team page](http://coral-erm.org/meet-the-team/).  
 5. Update the [wiki list](https://github.com/Coral-erm/Coral/wiki/Steering-Committee) of members: 
 6. Make sure new user is aware of the guidelines shown on the wiki page: https://github.com/Coral-erm/Coral/wiki/Steering-Committee
-7. Share the [CORAL Steering Committee Google Folder](https://drive.google.com/drive/folders/1_0AAXLKTgY_S35gXqjfhwoA8mS-esAdC?usp=drive_link) with the new member and, if necessary, add them as a contributor to the YouTube Channel. 
+7. Share the [CORAL Steering Committee Google Folder](https://drive.google.com/drive/folders/1_0AAXLKTgY_S35gXqjfhwoA8mS-esAdC?usp=drive_link) with the new member and, if necessary, add them as a contributor to the [CORAL ERM YouTube Channel](https://www.youtube.com/@CORAL-ERM). 
