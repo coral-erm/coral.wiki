@@ -41,12 +41,16 @@ Anyone with a desire to contribute, and the time to do so, is welcome to join. P
 
 ### What does the committee do?
 
-1. CORAL development
-    * submit any planned development to the Community Discussion in Slack 
-    * share finished development publicly for comment
-    * commit accepted features to CORAL module repositories on GitHub
-1. Community Tech Support
-    * respond to technical emails so asker knows they are heard
-    * answer the question, or begin discussion on Admin list
-    * help answer questions posted on the forums
+1. CORAL Development
+* Share proposed enhancements and development plans with the community through the Community Discussion channel in Slack.
+* Make completed development work available for community review and feedback.
+* Commit approved features and enhancements to the appropriate CORAL module repositories on GitHub.
+
+2. Community Technical Support
+* Respond to technical inquiries in a timely manner.
+* Provide guidance, answer questions, or initiate broader community discussions as needed.
+* Contribute expertise and support through the CORAL forums and other community communication channels.
+
+
+
 
