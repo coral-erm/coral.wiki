@@ -1,6 +1,7 @@
 Agendas and Minutes for meetings of the CORAL Steering Committee.
 
 ## Meetings
+* 2026-11-10 [[Agenda|Steering-Committee-2026-11-10-Agenda]] [[Minutes|Steering-Committee-2026-11-10-Minutes]]
 * 2026-10-13 [[Agenda|Steering-Committee-2026-10-13-Agenda]] [[Minutes|Steering-Committee-2026-10-13-Minutes]]
 * 2026-09-08 [[Agenda|Steering-Committee-2026-09-08-Agenda]] [[Minutes|Steering-Committee-2026-09-08-Minutes]]
 * 2026-08-11 [[Agenda|Steering-Committee-2026-08-11-Agenda]] [[Minutes|Steering-Committee-2026-08-11-Minutes]]
